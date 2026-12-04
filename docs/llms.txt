@@ -1,0 +1,38 @@
+# Monimentor
+
+> Monimentor is een Nederlandse gezinsapp voor kinderen van 7 tot 12 jaar en hun ouders. Met een knikkerpot van 100 energieknikkers en 3D-gids Moni leren kinderen zelf hun schermtijd te reguleren, samen met het hele gezin en vóór de eerste eigen smartphone. Beschikbaar voor iOS (iPhone, iPad, Mac) en Android.
+
+## Kernfeiten
+
+- Doelgroep: gezinnen met kinderen van 7 tot 12 jaar. Drie fasen: Verkenner (7–8), Navigator (9–10), Mentor (11–12).
+- Geen eigen telefoon nodig: werkt op de gedeelde familie-iPad, op de telefoon van een ouder (iOS of Android) of op een Mac.
+- Aanpak: zelfregulatie in plaats van blokkeren. Iedereen in huis, ook de ouders, heeft een eigen pot van 100 knikkers. Bij een volle pot gaat het scherm niet op zwart; Moni wordt moe en doorspelen kost knikkers van morgen.
+- Ouder-dashboard met een weekoverzicht per gezinslid, bedoeld als startpunt voor een gesprek, niet om stiekem mee te kijken. Er worden geen berichten, foto's of screenshots gelezen; alleen domeinnamen worden gemeten.
+- Prijs: 2 maanden gratis, daarna €47,88 per jaar (€3,99 per maand) voor het hele gezin, ongeacht het aantal kinderen of apparaten. Geen reclame, geen dataverkoop.
+- Abonnement: staat los van de App Store en Google Play. Afsluiten, beheren en opzeggen gaat via my.monimentor.com en is platformonafhankelijk (iOS en Android onder één gezinsabonnement).
+- Onderbouwing: onderzoek door een TU Delft-afstudeerder naar zelfregulatie en ouder-kinddynamiek, getoetst met pedagogen en mediacoaches. Aangesloten bij Netwerk Mediawijsheid.
+- Aanvullend: Cloud Surfers, een gezinsbordspel over schermtijd, en gratis downloads (checklist eerste smartphone, gesprekskaarten, Apple Schermtijd-gids).
+
+## Belangrijke pagina's
+
+- [Home](https://monimentor.com/): wat Monimentor is en hoe het werkt
+- [Veelgestelde vragen](https://monimentor.com/faq): knikkerpot, Moni, privacy, apparaten, prijs
+- [Prijzen](https://monimentor.com/prijzen): gezinsabonnement en proefperiode
+- [Over ons](https://monimentor.com/about): oprichters, ontstaan en verdienmodel
+- [Gratis downloads](https://monimentor.com/downloads): checklists en gidsen voor digitale opvoeding
+- [Blog](https://monimentor.com/blog): artikelen over schermtijd, de eerste smartphone en mediawijsheid thuis
+- [Voor scholen](https://monimentor.com/school), [mediacoaches](https://monimentor.com/mediacoach) en [JGZ](https://monimentor.com/jgz)
+
+## Downloaden
+
+- [App Store](https://apps.apple.com/nl/app/monimentor/id6757859986)
+- [Google Play](https://play.google.com/store/apps/details?id=com.monimentor.android)
+
+## English
+
+- [English homepage](https://monimentor.com/en): Monimentor is a Dutch family app for children ages 7 to 12 that teaches screen time self-regulation with a 100-marble jar and guide Moni, before the first smartphone.
+- [FAQ (English)](https://monimentor.com/en/faq)
+
+## Contact
+
+hi@monimentor.com
