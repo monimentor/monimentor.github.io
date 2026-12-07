@@ -113,7 +113,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/kleurplaat"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/kleurplaat"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/kleurplaat"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -122,7 +122,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/kleurplaat"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/kleurplaat"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/kleurplaat"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -203,7 +203,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/partners"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/partners"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/partners"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -212,7 +212,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/partners"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/partners"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/partners"/>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -375,6 +375,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/blog/iedereen-heeft-het-verbonden-zonder-eigen-telefoon"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/blog/iedereen-heeft-het-verbonden-zonder-eigen-telefoon"/>
     <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://monimentor.com/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://monimentor.com/en/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/blog/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen"/>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
