@@ -14,547 +14,547 @@
   "\u0000vite/modulepreload-polyfill.js": [],
   "\u0000vite/preload-helper.js": [],
   "../../../../../images/monimentor-cloudsurfers-boardgame.webp": [
-    "./assets/CloudSurfersPage-DElTARi-.js"
+    "./assets/CloudSurfersPage-Cj4xisZS.js"
   ],
   "../../../../../images/monimentor-family-playing-cloudsurfers.webp": [
-    "./assets/CloudSurfersPage-DElTARi-.js"
+    "./assets/CloudSurfersPage-Cj4xisZS.js"
   ],
   "../monimentor-3d/node_modules/@dimforge/rapier3d-compat/rapier.es.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/browser/build/npm/esm/prod/helpers.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/browser/build/npm/esm/prod/integrations/browserapierrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/api.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/attributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/breadcrumbs.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/carrier.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/checkin.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/client.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/currentScopes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/debug-build.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/defaultScopes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/eventProcessors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/exports.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/feedback.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/fetch.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/instrument/console.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/instrument/fetch.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/instrument/globalError.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/instrument/globalUnhandledRejection.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/instrument/handlers.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integration.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/captureconsole.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/consola.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/console.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/dedupe.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/eventFilters.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/extraerrordata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/featureFlags/featureFlagsIntegration.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/featureFlags/growthbook.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/functiontostring.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/linkederrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/attributeExtraction.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/attributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/correlation.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/errorCapture.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/handlers.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/methodConfig.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/piiFiltering.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/resultExtraction.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/sessionExtraction.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/sessionManagement.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/spans.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/transport.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/mcp-server/validation.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/moduleMetadata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/requestdata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/rewriteframes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/supabase.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/third-party-errors-filter.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/integrations/zoderrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/logs/console-integration.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/logs/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/logs/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/logs/internal.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/logs/public-api.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/logs/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/metadata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/metrics/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/metrics/internal.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/metrics/public-api.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/profiling.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/scope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/sdk.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/semanticAttributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/server-runtime-client.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/session.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/ai/gen-ai-attributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/ai/messageTruncation.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/ai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/streaming.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/dynamicSamplingContext.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/errors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/google-genai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/google-genai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/google-genai/streaming.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/google-genai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/idleSpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/langchain/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/langchain/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/langchain/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/langgraph/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/langgraph/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/langgraph/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/logSpans.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/measurement.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/openai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/openai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/openai/streaming.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/openai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/sampling.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/sentryNonRecordingSpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/sentrySpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/trace.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/vercel-ai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/vercel-ai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/vercel-ai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/tracing/vercel-ai/vercel-ai-attributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/transports/base.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/transports/multiplexed.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/transports/offline.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/transports/userAgent.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/trpc.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/aggregate-errors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/ai/providerSkip.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/anr.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/baggage.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/breadcrumb-log-level.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/browser.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/clientreport.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/cookie.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/debounce.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/debug-ids.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/dsn.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/env.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/error.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/eventUtils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/eventbuilder.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/exports.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/featureFlags.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/flushIfServerless.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/handleCallbackErrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/ipAddress.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/is.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/isSentryRequestUrl.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/lru.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/merge.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/meta.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/misc.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/node-stack-trace.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/node.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/normalize.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/object.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/parameterize.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/parseSampleRate.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/path.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/promisebuffer.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/ratelimit.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/request.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/scopeData.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/sdkMetadata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/severity.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/should-ignore-span.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/stacktrace.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/string.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/supports.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/syncpromise.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/time.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/trace-info.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/traceData.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/tracing.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/transactionEvent.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/url.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/vercelWaitUntil.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/version.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/vendor/escapeStringForRegex.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/@sentry/core/build/esm/vendor/getIpAddress.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/gsap/CSSPlugin.js": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -576,7 +576,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/node_modules/gsap/gsap-core.js": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -598,7 +598,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/node_modules/gsap/index.js": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -620,25 +620,69 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/node_modules/three/build/three.core.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/three/build/three.module.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/three/examples/jsm/controls/OrbitControls.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/three/examples/jsm/loaders/DRACOLoader.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/three/examples/jsm/loaders/GLTFLoader.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
+  ],
+  "../monimentor-3d/src/three-objects/attachLooseBones.ts": [
+    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-oJGMwZ7u.css",
+    "./assets/jar-DY-esj36.glb",
+    "./assets/rocket-D6Rtk7R6.glb",
+    "./assets/Moni--rlofoea.glb",
+    "./assets/text-H_PYhNLD.glb",
+    "./assets/telescope-9piW7RrV.glb",
+    "./assets/monimentor-ouder-C7-jEHWb.mp4",
+    "./assets/monimentor-family-C1UBztdo.webp",
+    "./assets/monimentor-family-0ka256M8.avif",
+    "./assets/user-selection-QfwoDsDZ.webp",
+    "./assets/user-selection-CqkqBXxT.avif",
+    "./assets/knikkerpot-filling-C9UxBI0P.webp",
+    "./assets/knikkerpot-filling-C34L_Fan.avif",
+    "./assets/knikkerpot-overflow-CnM4AwvS.webp",
+    "./assets/knikkerpot-overflow-wsaK6DJk.avif",
+    "./assets/dashboard-insights-CtdNg9TA.webp",
+    "./assets/dashboard-insights-BjK6elDj.avif",
+    "./assets/appstore-download-EjIN3eJ6.webp",
+    "./assets/appstore-download-CLzx7qMg.avif"
+  ],
+  "../monimentor-3d/src/three-objects/createChristmasHat.ts": [
+    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-oJGMwZ7u.css",
+    "./assets/jar-DY-esj36.glb",
+    "./assets/rocket-D6Rtk7R6.glb",
+    "./assets/Moni--rlofoea.glb",
+    "./assets/text-H_PYhNLD.glb",
+    "./assets/telescope-9piW7RrV.glb",
+    "./assets/monimentor-ouder-C7-jEHWb.mp4",
+    "./assets/monimentor-family-C1UBztdo.webp",
+    "./assets/monimentor-family-0ka256M8.avif",
+    "./assets/user-selection-QfwoDsDZ.webp",
+    "./assets/user-selection-CqkqBXxT.avif",
+    "./assets/knikkerpot-filling-C9UxBI0P.webp",
+    "./assets/knikkerpot-filling-C34L_Fan.avif",
+    "./assets/knikkerpot-overflow-CnM4AwvS.webp",
+    "./assets/knikkerpot-overflow-wsaK6DJk.avif",
+    "./assets/dashboard-insights-CtdNg9TA.webp",
+    "./assets/dashboard-insights-BjK6elDj.avif",
+    "./assets/appstore-download-EjIN3eJ6.webp",
+    "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createJar.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -660,7 +704,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createMoni.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -682,7 +726,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createOrb.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -704,7 +748,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createPlatform.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -726,7 +770,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createPlatformOverflow.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -748,7 +792,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createRocket.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -770,7 +814,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createSmoke.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -792,7 +836,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createSnow.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -814,7 +858,29 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createTelescope.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-oJGMwZ7u.css",
+    "./assets/jar-DY-esj36.glb",
+    "./assets/rocket-D6Rtk7R6.glb",
+    "./assets/Moni--rlofoea.glb",
+    "./assets/text-H_PYhNLD.glb",
+    "./assets/telescope-9piW7RrV.glb",
+    "./assets/monimentor-ouder-C7-jEHWb.mp4",
+    "./assets/monimentor-family-C1UBztdo.webp",
+    "./assets/monimentor-family-0ka256M8.avif",
+    "./assets/user-selection-QfwoDsDZ.webp",
+    "./assets/user-selection-CqkqBXxT.avif",
+    "./assets/knikkerpot-filling-C9UxBI0P.webp",
+    "./assets/knikkerpot-filling-C34L_Fan.avif",
+    "./assets/knikkerpot-overflow-CnM4AwvS.webp",
+    "./assets/knikkerpot-overflow-wsaK6DJk.avif",
+    "./assets/dashboard-insights-CtdNg9TA.webp",
+    "./assets/dashboard-insights-BjK6elDj.avif",
+    "./assets/appstore-download-EjIN3eJ6.webp",
+    "./assets/appstore-download-CLzx7qMg.avif"
+  ],
+  "../monimentor-3d/src/three-objects/fixedTimestep.ts": [
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -836,7 +902,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/Moni.glb?url": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -858,7 +924,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/jar.glb?url": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -880,7 +946,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/platform.glb?url": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -902,7 +968,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/platform_overflow.glb?url": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -924,7 +990,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/rocket.glb?url": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -946,7 +1012,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/telescope.glb?url": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -968,7 +1034,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/text.glb?url": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -990,7 +1056,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniAnimationManager.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1012,7 +1078,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniBlinkController.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1034,7 +1100,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniIdleBreakController.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1056,7 +1122,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniWorld.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1078,7 +1144,29 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/orbManager.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-oJGMwZ7u.css",
+    "./assets/jar-DY-esj36.glb",
+    "./assets/rocket-D6Rtk7R6.glb",
+    "./assets/Moni--rlofoea.glb",
+    "./assets/text-H_PYhNLD.glb",
+    "./assets/telescope-9piW7RrV.glb",
+    "./assets/monimentor-ouder-C7-jEHWb.mp4",
+    "./assets/monimentor-family-C1UBztdo.webp",
+    "./assets/monimentor-family-0ka256M8.avif",
+    "./assets/user-selection-QfwoDsDZ.webp",
+    "./assets/user-selection-CqkqBXxT.avif",
+    "./assets/knikkerpot-filling-C9UxBI0P.webp",
+    "./assets/knikkerpot-filling-C34L_Fan.avif",
+    "./assets/knikkerpot-overflow-CnM4AwvS.webp",
+    "./assets/knikkerpot-overflow-wsaK6DJk.avif",
+    "./assets/dashboard-insights-CtdNg9TA.webp",
+    "./assets/dashboard-insights-BjK6elDj.avif",
+    "./assets/appstore-download-EjIN3eJ6.webp",
+    "./assets/appstore-download-CLzx7qMg.avif"
+  ],
+  "../monimentor-3d/src/three-objects/random.ts": [
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1100,7 +1188,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/useRocketController.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1122,7 +1210,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/visibilityRules.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1144,31 +1232,31 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue": [
-    "./assets/Button-BbvjDQoY.js"
+    "./assets/Button-xZ83BM7j.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Button-BbvjDQoY.js"
+    "./assets/Button-xZ83BM7j.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=style&index=0&scoped=51823b0c&lang.css": [],
   "../monimentor-ui/packages/components/src/base/GlassCard.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-BIAfs6-c.js"
+    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-JOeShHj8.js"
   ],
   "../monimentor-ui/packages/components/src/base/MoniLogo.vue?vue&type=script&setup=true&lang.ts": [],
   "index.html": [],
   "node_modules/@heroicons/vue/24/outline/esm/AcademicCapIcon.js": [
-    "./assets/AcademicCapIcon-CUnsFtpl.js"
+    "./assets/AcademicCapIcon-ClwJxhW3.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowDownTrayIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Bj-_Qzo1.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowRightIcon.js": [
-    "./assets/ArrowRightIcon-B4YFojXx.js"
+    "./assets/ArrowRightIcon-eTykt2rR.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowTopRightOnSquareIcon.js": [
-    "./assets/ArrowTopRightOnSquareIcon-DG5p3lI5.js"
+    "./assets/ArrowTopRightOnSquareIcon-q1ZDqC6s.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BoltIcon.js": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1190,25 +1278,25 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BookOpenIcon.js": [
-    "./assets/BookOpenIcon-CBkPx3aZ.js"
+    "./assets/BookOpenIcon-CEBiZKg8.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BuildingLibraryIcon.js": [
-    "./assets/BuildingLibraryIcon-DzQWrlcO.js"
+    "./assets/BuildingLibraryIcon-DFIsviXr.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChatBubbleBottomCenterTextIcon.js": [
-    "./assets/MediacoachPage-QCPNHono.js"
+    "./assets/MediacoachPage-Di1fAa4N.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CheckCircleIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Bj-_Qzo1.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChevronRightIcon.js": [
-    "./assets/InstagramPage-C6JMs3Ae.js"
+    "./assets/InstagramPage-RxPUWJFW.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ClipboardDocumentCheckIcon.js": [
-    "./assets/ClipboardDocumentCheckIcon-bfAkl8Fm.js"
+    "./assets/ClipboardDocumentCheckIcon-O6PZ0ZS_.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CurrencyEuroIcon.js": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1217,26 +1305,26 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/DevicePhoneMobileIcon.js": [
-    "./assets/DevicePhoneMobileIcon-Bg0ifx4S.js"
+    "./assets/DevicePhoneMobileIcon-CShahOLJ.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/DocumentArrowDownIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Bj-_Qzo1.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/EnvelopeIcon.js": [
-    "./assets/EnvelopeIcon-DGCLVMSe.js"
+    "./assets/EnvelopeIcon-BfyKLdKH.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/HeartIcon.js": [
-    "./assets/HeartIcon-BwCpv60T.js"
+    "./assets/HeartIcon-BOufxNGD.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/MoonIcon.js": [
-    "./assets/JGZPage-ZF_oXABO.js"
+    "./assets/JGZPage-DJfDCMVw.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/PhoneIcon.js": [
-    "./assets/BlogPostPage-2plGCRFX.js",
+    "./assets/BlogPostPage-BQpLrEZ2.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ScaleIcon.js": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1245,17 +1333,17 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ShieldCheckIcon.js": [
-    "./assets/ShieldCheckIcon-BQpaHB1d.js"
+    "./assets/ShieldCheckIcon-BwC8NmOJ.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/SparklesIcon.js": [
-    "./assets/SparklesIcon-DshLlL6L.js"
+    "./assets/SparklesIcon-CZYVJra8.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/UserCircleIcon.js": [],
   "node_modules/@heroicons/vue/24/outline/esm/UserGroupIcon.js": [
-    "./assets/UserGroupIcon-kDVXC3H_.js"
+    "./assets/UserGroupIcon-DYP9l4Qg.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/UsersIcon.js": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1264,7 +1352,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/XMarkIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Bj-_Qzo1.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
   ],
   "node_modules/@intlify/core-base/dist/core-base.mjs": [],
   "node_modules/@intlify/message-compiler/dist/message-compiler.mjs": [],
@@ -1364,11 +1452,11 @@
   "node_modules/@sentry/browser/build/npm/esm/prod/eventbuilder.js": [],
   "node_modules/@sentry/browser/build/npm/esm/prod/feedbackSync.js": [],
   "node_modules/@sentry/browser/build/npm/esm/prod/helpers.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/build/npm/esm/prod/integrations/breadcrumbs.js": [],
   "node_modules/@sentry/browser/build/npm/esm/prod/integrations/browserapierrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/build/npm/esm/prod/integrations/browsersession.js": [],
   "node_modules/@sentry/browser/build/npm/esm/prod/integrations/culturecontext.js": [],
@@ -1388,556 +1476,556 @@
   "node_modules/@sentry/browser/build/npm/esm/prod/transports/fetch.js": [],
   "node_modules/@sentry/browser/build/npm/esm/prod/utils/detectBrowserExtension.js": [],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/api.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/asyncContext/tracing-channel-binding.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/attributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/breadcrumbs.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/browser.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/carrier.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/checkin.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/client.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/currentScopes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/debug-build.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/defaultScopes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/eventProcessors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/exports.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/feedback.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/fetch.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/console.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/fetch.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/globalError.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/globalUnhandledRejection.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/handlers.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integration.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/captureconsole.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/consola.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/console.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/conversationId.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/dedupe.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/eventFilters.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/extraerrordata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/featureFlags/featureFlagsIntegration.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/featureFlags/growthbook.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/functiontostring.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/linkederrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/moduleMetadata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/requestdata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/rewriteframes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/spanStreaming.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/supabase.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/third-party-errors-filter.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/zoderrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/console-integration.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/internal.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/public-api.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metadata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metrics/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metrics/internal.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metrics/public-api.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/profiling.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/scope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/sdk.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/semanticAttributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/session.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/spanKind.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/ai/gen-ai-attributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/ai/mediaStripping.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/ai/messageTruncation.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/ai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/streaming.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/anthropic-ai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/bindScopeToEmitter.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/dynamicSamplingContext.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/errors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/google-genai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/google-genai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/google-genai/streaming.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/google-genai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/idleSpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/langchain/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/langchain/embeddings.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/langchain/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/langchain/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/langgraph/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/langgraph/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/langgraph/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/logSpans.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/measurement.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/openai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/openai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/openai/streaming.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/openai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sampling.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sentryNonRecordingSpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sentrySpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/beforeSendSpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/captureSpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/estimateSize.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/extractGenAiSpans.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/hasSpanStreamingEnabled.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/scopeContextAttributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/spanBuffer.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/spanJsonToStreamedSpan.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/trace.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/vercel-ai/constants.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/vercel-ai/index.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/vercel-ai/utils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/vercel-ai/vercel-ai-attributes.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/transports/base.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/transports/multiplexed.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/transports/offline.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/aggregate-errors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/ai/providerSkip.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/baggage.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/breadcrumb-log-level.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/browser.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/clientreport.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/cookie.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/defaultPiiToCollectionOptions.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/filterCookies.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/filterKeyValueData.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/filterQueryParams.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/filtering-snippets.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/resolveDataCollectionOptions.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/debounce.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/debug-ids.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/dsn.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/env.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/envToBool.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/envelope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/error.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/eventUtils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/eventbuilder.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/exports.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/featureFlags.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/handleCallbackErrors.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/ipAddress.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/is.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/isSentryRequestUrl.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/lru.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/merge.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/meta.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/misc.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/node.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/normalizationHints.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/normalize.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/object.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/parameterize.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/parseSampleRate.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/path.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/promisebuffer.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/ratelimit.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/request.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/scopeData.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/sdkMetadata.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/severity.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/should-ignore-span.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/stacktrace.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/string.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/supports.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/syncpromise.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/time.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/timer.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/timestampSequence.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/trace-info.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/traceData.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/tracePropagationTargets.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/tracing.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/transactionEvent.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/tunnel.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/url.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/version.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/weakRef.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/vendor/escapeStringForRegex.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/vendor/getIpAddress.js": [
-    "./assets/three-vendor-DD70jpMi.js"
+    "./assets/three-vendor-DSgdKb1r.js"
   ],
   "node_modules/@sentry/feedback/build/npm/esm/index.js": [],
   "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/asyncContext/index.js": [],
@@ -2015,7 +2103,7 @@
   "node_modules/@vueuse/head/node_modules/@unhead/vue/dist/shared/vue.ziyDaVMR.mjs": [],
   "node_modules/@vueuse/head/node_modules/unhead/dist/index.mjs": [],
   "node_modules/fuse.js/dist/fuse.mjs": [
-    "./assets/FAQPage-JX9olq9F.js"
+    "./assets/FAQPage-BPKyuVAu.js"
   ],
   "node_modules/hookable/dist/index.mjs": [],
   "node_modules/klaro/dist/klaro.js": [
@@ -2260,7 +2348,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/about-family-living.avif": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2269,7 +2357,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-living.webp": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2278,7 +2366,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.avif": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2287,7 +2375,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.webp": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2296,7 +2384,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/familie.png": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2305,7 +2393,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/image-partners.webp": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2314,7 +2402,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/monimentor-family.avif": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2336,7 +2424,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-family.webp": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2358,7 +2446,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-team.webp": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2367,7 +2455,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/screenshots/appstore-download.avif": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2389,7 +2477,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/appstore-download.webp": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2411,7 +2499,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.avif": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2433,7 +2521,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.webp": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2455,7 +2543,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.avif": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2477,7 +2565,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.webp": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2499,7 +2587,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.avif": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2521,7 +2609,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.webp": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2543,7 +2631,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.avif": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2565,7 +2653,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.webp": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2599,7 +2687,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/webp/familie.avif": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2608,7 +2696,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/webp/familie.webp": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2617,7 +2705,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_Zelfstandig.svg": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2626,7 +2714,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_connectie.svg": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2635,7 +2723,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_toekomst.svg": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2644,7 +2732,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/videos/monimentor-ouder.mp4": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2666,18 +2754,18 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/ActiviteitenAanmeldForm.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-2plGCRFX.js",
+    "./assets/BlogPostPage-BQpLrEZ2.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/components/AppleAppStoreButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/AppleAppStoreButton.vue_vue_type_script_setup_true_lang-DzM0DAjA.js"
+    "./assets/AppleAppStoreButton.vue_vue_type_script_setup_true_lang-BR0ZjHx3.js"
   ],
   "src/components/BlogShareBar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-2plGCRFX.js",
+    "./assets/BlogPostPage-BQpLrEZ2.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/components/DeviceVideoFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2699,19 +2787,19 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/DownloadButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-C5xA2-zQ.js"
+    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-D_Xkzb8H.js"
   ],
   "src/components/DownloadModal.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Bj-_Qzo1.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
   ],
   "src/components/FAQItem.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-JX9olq9F.js"
+    "./assets/FAQPage-BPKyuVAu.js"
   ],
   "src/components/Footer.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-BmN3Fnrs.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-Sjwlpq4l.js"
   ],
   "src/components/GooglePlayButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2733,7 +2821,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/GooglePlayIcon.vue": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2756,7 +2844,7 @@
   ],
   "src/components/LanguageSwitcher.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/MoniScene.vue": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2778,7 +2866,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2800,7 +2888,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=style&index=0&scoped=2c395d43&lang.css": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2823,7 +2911,7 @@
   ],
   "src/components/NavigationHeader.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/PhoneScreenshotFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2845,7 +2933,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2867,7 +2955,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2889,7 +2977,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=style&index=0&scoped=ec420967&lang.css": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2911,7 +2999,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2933,7 +3021,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2955,7 +3043,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue?vue&type=style&index=0&scoped=e6bfa89b&lang.css": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2977,7 +3065,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/SectionSidebar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2999,7 +3087,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/WaveSection.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-BmN3Fnrs.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-Sjwlpq4l.js"
   ],
   "src/config/pricing.ts": [],
   "src/data/blog/authors.ts": [
@@ -3094,7 +3182,7 @@
   ],
   "src/data/blog/slugs.ts": [],
   "src/data/downloads.ts": [
-    "./assets/DownloadsPage-Cnzc5I-K.js"
+    "./assets/DownloadsPage-Bbe2k_pK.js"
   ],
   "src/i18n/index.ts": [],
   "src/klaro-config.ts": [
@@ -3105,7 +3193,7 @@
   "src/locales/nl.json": [],
   "src/main.ts": [],
   "src/pages/AboutPage.vue": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -3114,7 +3202,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/AboutPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/AboutPage-CHRNzAOH.js",
+    "./assets/AboutPage-BbYy7sFO.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -3123,49 +3211,49 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/BlogPage.vue": [
-    "./assets/BlogPage-c8zZHdQw.js"
+    "./assets/BlogPage-xb2EYrCs.js"
   ],
   "src/pages/BlogPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPage-c8zZHdQw.js"
+    "./assets/BlogPage-xb2EYrCs.js"
   ],
   "src/pages/BlogPostPage.vue": [
-    "./assets/BlogPostPage-2plGCRFX.js",
+    "./assets/BlogPostPage-BQpLrEZ2.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/pages/BlogPostPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-2plGCRFX.js",
+    "./assets/BlogPostPage-BQpLrEZ2.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/pages/BlogPostPage.vue?vue&type=style&index=0&lang.css": [
-    "./assets/BlogPostPage-2plGCRFX.js",
+    "./assets/BlogPostPage-BQpLrEZ2.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/pages/CloudSurfersPage.vue": [
-    "./assets/CloudSurfersPage-DElTARi-.js"
+    "./assets/CloudSurfersPage-Cj4xisZS.js"
   ],
   "src/pages/CloudSurfersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/CloudSurfersPage-DElTARi-.js"
+    "./assets/CloudSurfersPage-Cj4xisZS.js"
   ],
   "src/pages/ContactPage.vue": [
-    "./assets/ContactPage-tTE0aKwR.js"
+    "./assets/ContactPage-BgNJoJQ6.js"
   ],
   "src/pages/ContactPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/ContactPage-tTE0aKwR.js"
+    "./assets/ContactPage-BgNJoJQ6.js"
   ],
   "src/pages/DownloadsPage.vue": [
-    "./assets/DownloadsPage-Cnzc5I-K.js"
+    "./assets/DownloadsPage-Bbe2k_pK.js"
   ],
   "src/pages/DownloadsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadsPage-Cnzc5I-K.js"
+    "./assets/DownloadsPage-Bbe2k_pK.js"
   ],
   "src/pages/FAQPage.vue": [
-    "./assets/FAQPage-JX9olq9F.js"
+    "./assets/FAQPage-BPKyuVAu.js"
   ],
   "src/pages/FAQPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-JX9olq9F.js"
+    "./assets/FAQPage-BPKyuVAu.js"
   ],
   "src/pages/HomePage.vue": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3187,7 +3275,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/HomePage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3209,49 +3297,49 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/InstagramPage.vue": [
-    "./assets/InstagramPage-C6JMs3Ae.js"
+    "./assets/InstagramPage-RxPUWJFW.js"
   ],
   "src/pages/InstagramPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/InstagramPage-C6JMs3Ae.js"
+    "./assets/InstagramPage-RxPUWJFW.js"
   ],
   "src/pages/JGZPage.vue": [
-    "./assets/JGZPage-ZF_oXABO.js"
+    "./assets/JGZPage-DJfDCMVw.js"
   ],
   "src/pages/JGZPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/JGZPage-ZF_oXABO.js"
+    "./assets/JGZPage-DJfDCMVw.js"
   ],
   "src/pages/KleurplaatPage.vue": [
-    "./assets/KleurplaatPage-D4GpThwG.js"
+    "./assets/KleurplaatPage-CQPLmunb.js"
   ],
   "src/pages/KleurplaatPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/KleurplaatPage-D4GpThwG.js"
+    "./assets/KleurplaatPage-CQPLmunb.js"
   ],
   "src/pages/MediacoachPage.vue": [
-    "./assets/MediacoachPage-QCPNHono.js"
+    "./assets/MediacoachPage-Di1fAa4N.js"
   ],
   "src/pages/MediacoachPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/MediacoachPage-QCPNHono.js"
+    "./assets/MediacoachPage-Di1fAa4N.js"
   ],
   "src/pages/PartnersPage.vue": [
-    "./assets/PartnersPage-CWaXs10D.js"
+    "./assets/PartnersPage-BHcT-nfR.js"
   ],
   "src/pages/PartnersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PartnersPage-CWaXs10D.js"
+    "./assets/PartnersPage-BHcT-nfR.js"
   ],
   "src/pages/PricingPage.vue": [
-    "./assets/PricingPage-Chebq3zS.js"
+    "./assets/PricingPage-COhpZrqk.js"
   ],
   "src/pages/PricingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PricingPage-Chebq3zS.js"
+    "./assets/PricingPage-COhpZrqk.js"
   ],
   "src/pages/SchoolPage.vue": [
-    "./assets/SchoolPage-CbHeRFeD.js"
+    "./assets/SchoolPage-BoqLBIbP.js"
   ],
   "src/pages/SchoolPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/SchoolPage-CbHeRFeD.js"
+    "./assets/SchoolPage-BoqLBIbP.js"
   ],
   "src/pages/StickerPage.vue": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -3260,7 +3348,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/pages/StickerPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/StickerPage-C_DOrf3V.js",
+    "./assets/StickerPage-ItdCgHRv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -3272,7 +3360,7 @@
   "src/router/route-definitions.ts": [],
   "src/style.css": [],
   "src/utils/device.ts": [
-    "./assets/HomePage-UcVgXFTT.js",
+    "./assets/HomePage-xiXvVkFL.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3295,16 +3383,16 @@
   ],
   "src/utils/domain-shim.ts": [],
   "src/utils/download.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Bj-_Qzo1.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
   ],
   "src/utils/faq-synonyms.ts": [
-    "./assets/FAQPage-JX9olq9F.js"
+    "./assets/FAQPage-BPKyuVAu.js"
   ],
   "src/utils/lead-submission.ts": [
     "./assets/lead-submission-vmCn3UMc.js"
   ],
   "src/utils/seo.ts": [],
   "src/utils/wave-data.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-BmN3Fnrs.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-Sjwlpq4l.js"
   ]
 }
