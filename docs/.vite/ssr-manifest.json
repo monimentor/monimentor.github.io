@@ -14,10 +14,10 @@
   "\u0000vite/modulepreload-polyfill.js": [],
   "\u0000vite/preload-helper.js": [],
   "../../../../../images/monimentor-cloudsurfers-boardgame.webp": [
-    "./assets/CloudSurfersPage-Cj4xisZS.js"
+    "./assets/CloudSurfersPage-CXXivqa7.js"
   ],
   "../../../../../images/monimentor-family-playing-cloudsurfers.webp": [
-    "./assets/CloudSurfersPage-Cj4xisZS.js"
+    "./assets/CloudSurfersPage-CXXivqa7.js"
   ],
   "../monimentor-3d/node_modules/@dimforge/rapier3d-compat/rapier.es.js": [
     "./assets/three-vendor-DSgdKb1r.js"
@@ -554,7 +554,7 @@
     "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/node_modules/gsap/CSSPlugin.js": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -576,7 +576,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/node_modules/gsap/gsap-core.js": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -598,7 +598,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/node_modules/gsap/index.js": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -638,7 +638,7 @@
     "./assets/three-vendor-DSgdKb1r.js"
   ],
   "../monimentor-3d/src/three-objects/attachLooseBones.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -660,7 +660,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createChristmasHat.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -682,7 +682,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createJar.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -704,7 +704,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createMoni.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -726,7 +726,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createOrb.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -748,7 +748,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createPlatform.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -770,7 +770,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createPlatformOverflow.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -792,7 +792,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createRocket.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -814,7 +814,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createSmoke.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -836,7 +836,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createSnow.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -858,7 +858,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/createTelescope.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -880,7 +880,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/fixedTimestep.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -902,7 +902,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/Moni.glb?url": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -924,7 +924,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/jar.glb?url": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -946,7 +946,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/platform.glb?url": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -968,7 +968,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/platform_overflow.glb?url": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -990,7 +990,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/rocket.glb?url": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1012,7 +1012,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/telescope.glb?url": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1034,7 +1034,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/models/text.glb?url": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1056,7 +1056,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniAnimationManager.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1078,7 +1078,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniBlinkController.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1100,7 +1100,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniIdleBreakController.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1122,7 +1122,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/moniWorld.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1144,7 +1144,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/orbManager.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1166,7 +1166,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/random.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1188,7 +1188,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/useRocketController.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1210,7 +1210,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-3d/src/three-objects/visibilityRules.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1232,31 +1232,31 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue": [
-    "./assets/Button-xZ83BM7j.js"
+    "./assets/Button-BV0nuIMq.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Button-xZ83BM7j.js"
+    "./assets/Button-BV0nuIMq.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=style&index=0&scoped=51823b0c&lang.css": [],
   "../monimentor-ui/packages/components/src/base/GlassCard.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-JOeShHj8.js"
+    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-DkHMyq4P.js"
   ],
   "../monimentor-ui/packages/components/src/base/MoniLogo.vue?vue&type=script&setup=true&lang.ts": [],
   "index.html": [],
   "node_modules/@heroicons/vue/24/outline/esm/AcademicCapIcon.js": [
-    "./assets/AcademicCapIcon-ClwJxhW3.js"
+    "./assets/AcademicCapIcon-DqXP4vYZ.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowDownTrayIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-9r4pF5mp.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowRightIcon.js": [
-    "./assets/ArrowRightIcon-eTykt2rR.js"
+    "./assets/ArrowRightIcon-CSC_tzV5.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowTopRightOnSquareIcon.js": [
-    "./assets/ArrowTopRightOnSquareIcon-q1ZDqC6s.js"
+    "./assets/ArrowTopRightOnSquareIcon-C-IoGF3c.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BoltIcon.js": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -1278,25 +1278,25 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BookOpenIcon.js": [
-    "./assets/BookOpenIcon-CEBiZKg8.js"
+    "./assets/BookOpenIcon-Bcap62Gb.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BuildingLibraryIcon.js": [
-    "./assets/BuildingLibraryIcon-DFIsviXr.js"
+    "./assets/BuildingLibraryIcon-BZm6Q5WR.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChatBubbleBottomCenterTextIcon.js": [
-    "./assets/MediacoachPage-Di1fAa4N.js"
+    "./assets/MediacoachPage-BWsecPM_.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CheckCircleIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-9r4pF5mp.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChevronRightIcon.js": [
-    "./assets/InstagramPage-RxPUWJFW.js"
+    "./assets/InstagramPage-Bjredhnx.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ClipboardDocumentCheckIcon.js": [
-    "./assets/ClipboardDocumentCheckIcon-O6PZ0ZS_.js"
+    "./assets/ClipboardDocumentCheckIcon-DMaVVTzx.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CurrencyEuroIcon.js": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1305,26 +1305,26 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/DevicePhoneMobileIcon.js": [
-    "./assets/DevicePhoneMobileIcon-CShahOLJ.js"
+    "./assets/DevicePhoneMobileIcon-CQ9cyKin.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/DocumentArrowDownIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-9r4pF5mp.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/EnvelopeIcon.js": [
-    "./assets/EnvelopeIcon-BfyKLdKH.js"
+    "./assets/EnvelopeIcon-BmcoMItE.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/HeartIcon.js": [
-    "./assets/HeartIcon-BOufxNGD.js"
+    "./assets/HeartIcon-B6hUw9Sr.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/MoonIcon.js": [
-    "./assets/JGZPage-DJfDCMVw.js"
+    "./assets/JGZPage-O3szQDUq.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/PhoneIcon.js": [
-    "./assets/BlogPostPage-BQpLrEZ2.js",
+    "./assets/BlogPostPage-TFACyChw.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ScaleIcon.js": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1333,17 +1333,17 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ShieldCheckIcon.js": [
-    "./assets/ShieldCheckIcon-BwC8NmOJ.js"
+    "./assets/ShieldCheckIcon-s5HkIpqd.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/SparklesIcon.js": [
-    "./assets/SparklesIcon-CZYVJra8.js"
+    "./assets/SparklesIcon-DC3J9n3Q.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/UserCircleIcon.js": [],
   "node_modules/@heroicons/vue/24/outline/esm/UserGroupIcon.js": [
-    "./assets/UserGroupIcon-DYP9l4Qg.js"
+    "./assets/UserGroupIcon-CP06L8Dk.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/UsersIcon.js": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1352,7 +1352,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/XMarkIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-9r4pF5mp.js"
   ],
   "node_modules/@intlify/core-base/dist/core-base.mjs": [],
   "node_modules/@intlify/message-compiler/dist/message-compiler.mjs": [],
@@ -2103,7 +2103,7 @@
   "node_modules/@vueuse/head/node_modules/@unhead/vue/dist/shared/vue.ziyDaVMR.mjs": [],
   "node_modules/@vueuse/head/node_modules/unhead/dist/index.mjs": [],
   "node_modules/fuse.js/dist/fuse.mjs": [
-    "./assets/FAQPage-BPKyuVAu.js"
+    "./assets/FAQPage-DykmmaNr.js"
   ],
   "node_modules/hookable/dist/index.mjs": [],
   "node_modules/klaro/dist/klaro.js": [
@@ -2348,7 +2348,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/about-family-living.avif": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2357,7 +2357,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-living.webp": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2366,7 +2366,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.avif": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2375,7 +2375,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.webp": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2384,7 +2384,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/familie.png": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2393,7 +2393,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/image-partners.webp": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2402,7 +2402,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/monimentor-family.avif": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2424,7 +2424,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-family.webp": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2446,7 +2446,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-team.webp": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2455,7 +2455,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/screenshots/appstore-download.avif": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2477,7 +2477,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/appstore-download.webp": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2499,7 +2499,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.avif": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2521,7 +2521,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.webp": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2543,7 +2543,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.avif": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2565,7 +2565,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.webp": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2587,7 +2587,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.avif": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2609,7 +2609,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.webp": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2631,7 +2631,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.avif": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2653,7 +2653,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.webp": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2687,7 +2687,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/webp/familie.avif": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2696,7 +2696,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/webp/familie.webp": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2705,7 +2705,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_Zelfstandig.svg": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2714,7 +2714,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_connectie.svg": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2723,7 +2723,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_toekomst.svg": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2732,7 +2732,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/videos/monimentor-ouder.mp4": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2754,18 +2754,18 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/ActiviteitenAanmeldForm.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-BQpLrEZ2.js",
+    "./assets/BlogPostPage-TFACyChw.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/components/AppleAppStoreButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/AppleAppStoreButton.vue_vue_type_script_setup_true_lang-BR0ZjHx3.js"
+    "./assets/AppleAppStoreButton.vue_vue_type_script_setup_true_lang-CsSG3w24.js"
   ],
   "src/components/BlogShareBar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-BQpLrEZ2.js",
+    "./assets/BlogPostPage-TFACyChw.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/components/DeviceVideoFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2787,19 +2787,19 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/DownloadButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-D_Xkzb8H.js"
+    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-FPmmMFca.js"
   ],
   "src/components/DownloadModal.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-9r4pF5mp.js"
   ],
   "src/components/FAQItem.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-BPKyuVAu.js"
+    "./assets/FAQPage-DykmmaNr.js"
   ],
   "src/components/Footer.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-Sjwlpq4l.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-Cq_Ag-Ez.js"
   ],
   "src/components/GooglePlayButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2821,7 +2821,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/GooglePlayIcon.vue": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2844,7 +2844,7 @@
   ],
   "src/components/LanguageSwitcher.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/MoniScene.vue": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2866,7 +2866,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2888,7 +2888,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=style&index=0&scoped=2c395d43&lang.css": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2911,7 +2911,7 @@
   ],
   "src/components/NavigationHeader.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/PhoneScreenshotFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2933,7 +2933,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2955,7 +2955,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2977,7 +2977,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=style&index=0&scoped=ec420967&lang.css": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -2999,7 +2999,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3021,7 +3021,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3043,7 +3043,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue?vue&type=style&index=0&scoped=e6bfa89b&lang.css": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3065,7 +3065,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/SectionSidebar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3087,7 +3087,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/WaveSection.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-Sjwlpq4l.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-Cq_Ag-Ez.js"
   ],
   "src/config/pricing.ts": [],
   "src/data/blog/authors.ts": [
@@ -3182,7 +3182,7 @@
   ],
   "src/data/blog/slugs.ts": [],
   "src/data/downloads.ts": [
-    "./assets/DownloadsPage-Bbe2k_pK.js"
+    "./assets/DownloadsPage-rgDryOFv.js"
   ],
   "src/i18n/index.ts": [],
   "src/klaro-config.ts": [
@@ -3193,7 +3193,7 @@
   "src/locales/nl.json": [],
   "src/main.ts": [],
   "src/pages/AboutPage.vue": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -3202,7 +3202,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/AboutPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/AboutPage-BbYy7sFO.js",
+    "./assets/AboutPage-rE3D_AcS.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -3211,49 +3211,49 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/BlogPage.vue": [
-    "./assets/BlogPage-xb2EYrCs.js"
+    "./assets/BlogPage-D2aoqxGn.js"
   ],
   "src/pages/BlogPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPage-xb2EYrCs.js"
+    "./assets/BlogPage-D2aoqxGn.js"
   ],
   "src/pages/BlogPostPage.vue": [
-    "./assets/BlogPostPage-BQpLrEZ2.js",
+    "./assets/BlogPostPage-TFACyChw.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/pages/BlogPostPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-BQpLrEZ2.js",
+    "./assets/BlogPostPage-TFACyChw.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/pages/BlogPostPage.vue?vue&type=style&index=0&lang.css": [
-    "./assets/BlogPostPage-BQpLrEZ2.js",
+    "./assets/BlogPostPage-TFACyChw.js",
     "./assets/BlogPostPage-CGdK4y-A.css"
   ],
   "src/pages/CloudSurfersPage.vue": [
-    "./assets/CloudSurfersPage-Cj4xisZS.js"
+    "./assets/CloudSurfersPage-CXXivqa7.js"
   ],
   "src/pages/CloudSurfersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/CloudSurfersPage-Cj4xisZS.js"
+    "./assets/CloudSurfersPage-CXXivqa7.js"
   ],
   "src/pages/ContactPage.vue": [
-    "./assets/ContactPage-BgNJoJQ6.js"
+    "./assets/ContactPage-ByBKGSBC.js"
   ],
   "src/pages/ContactPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/ContactPage-BgNJoJQ6.js"
+    "./assets/ContactPage-ByBKGSBC.js"
   ],
   "src/pages/DownloadsPage.vue": [
-    "./assets/DownloadsPage-Bbe2k_pK.js"
+    "./assets/DownloadsPage-rgDryOFv.js"
   ],
   "src/pages/DownloadsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadsPage-Bbe2k_pK.js"
+    "./assets/DownloadsPage-rgDryOFv.js"
   ],
   "src/pages/FAQPage.vue": [
-    "./assets/FAQPage-BPKyuVAu.js"
+    "./assets/FAQPage-DykmmaNr.js"
   ],
   "src/pages/FAQPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-BPKyuVAu.js"
+    "./assets/FAQPage-DykmmaNr.js"
   ],
   "src/pages/HomePage.vue": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3275,7 +3275,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/HomePage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3297,49 +3297,49 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/InstagramPage.vue": [
-    "./assets/InstagramPage-RxPUWJFW.js"
+    "./assets/InstagramPage-Bjredhnx.js"
   ],
   "src/pages/InstagramPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/InstagramPage-RxPUWJFW.js"
+    "./assets/InstagramPage-Bjredhnx.js"
   ],
   "src/pages/JGZPage.vue": [
-    "./assets/JGZPage-DJfDCMVw.js"
+    "./assets/JGZPage-O3szQDUq.js"
   ],
   "src/pages/JGZPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/JGZPage-DJfDCMVw.js"
+    "./assets/JGZPage-O3szQDUq.js"
   ],
   "src/pages/KleurplaatPage.vue": [
-    "./assets/KleurplaatPage-CQPLmunb.js"
+    "./assets/KleurplaatPage-Cn1sFyBC.js"
   ],
   "src/pages/KleurplaatPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/KleurplaatPage-CQPLmunb.js"
+    "./assets/KleurplaatPage-Cn1sFyBC.js"
   ],
   "src/pages/MediacoachPage.vue": [
-    "./assets/MediacoachPage-Di1fAa4N.js"
+    "./assets/MediacoachPage-BWsecPM_.js"
   ],
   "src/pages/MediacoachPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/MediacoachPage-Di1fAa4N.js"
+    "./assets/MediacoachPage-BWsecPM_.js"
   ],
   "src/pages/PartnersPage.vue": [
-    "./assets/PartnersPage-BHcT-nfR.js"
+    "./assets/PartnersPage-BDf5_bD_.js"
   ],
   "src/pages/PartnersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PartnersPage-BHcT-nfR.js"
+    "./assets/PartnersPage-BDf5_bD_.js"
   ],
   "src/pages/PricingPage.vue": [
-    "./assets/PricingPage-COhpZrqk.js"
+    "./assets/PricingPage-CSjUc39p.js"
   ],
   "src/pages/PricingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PricingPage-COhpZrqk.js"
+    "./assets/PricingPage-CSjUc39p.js"
   ],
   "src/pages/SchoolPage.vue": [
-    "./assets/SchoolPage-BoqLBIbP.js"
+    "./assets/SchoolPage-PkIFIU8-.js"
   ],
   "src/pages/SchoolPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/SchoolPage-BoqLBIbP.js"
+    "./assets/SchoolPage-PkIFIU8-.js"
   ],
   "src/pages/StickerPage.vue": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -3348,7 +3348,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/pages/StickerPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/StickerPage-ItdCgHRv.js",
+    "./assets/StickerPage-lCyuZb1k.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -3360,7 +3360,7 @@
   "src/router/route-definitions.ts": [],
   "src/style.css": [],
   "src/utils/device.ts": [
-    "./assets/HomePage-xiXvVkFL.js",
+    "./assets/HomePage-CyfpgQBS.js",
     "./assets/HomePage-oJGMwZ7u.css",
     "./assets/jar-DY-esj36.glb",
     "./assets/rocket-D6Rtk7R6.glb",
@@ -3383,16 +3383,16 @@
   ],
   "src/utils/domain-shim.ts": [],
   "src/utils/download.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-CIxOaPn8.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-9r4pF5mp.js"
   ],
   "src/utils/faq-synonyms.ts": [
-    "./assets/FAQPage-BPKyuVAu.js"
+    "./assets/FAQPage-DykmmaNr.js"
   ],
   "src/utils/lead-submission.ts": [
     "./assets/lead-submission-vmCn3UMc.js"
   ],
   "src/utils/seo.ts": [],
   "src/utils/wave-data.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-Sjwlpq4l.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-Cq_Ag-Ez.js"
   ]
 }

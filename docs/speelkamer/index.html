@@ -177,6 +177,9 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 .rqa button small{position:absolute;left:8px;top:4px;font-size:11px;opacity:.6;font-family:Nunito,sans-serif}.rqa button.ok{background:#3fc4a0;box-shadow:0 4px 0 #2a9479}.rqa button.no{background:#ff6b4a;box-shadow:0 4px 0 #c94a2e}
 @media (max-width:480px){.rqa{grid-template-columns:1fr 1fr}}
 .gpop{position:absolute;z-index:2;transform:translate(-50%,-50%);font-family:Fredoka,sans-serif;font-size:26px;font-weight:700;pointer-events:none;text-shadow:0 2px 0 rgba(0,0,0,.25),0 0 6px rgba(255,255,255,.6);animation:gpop 1s ease-out forwards}@keyframes gpop{0%{opacity:0;transform:translate(-50%,-30%) scale(.6)}15%{opacity:1;transform:translate(-50%,-60%) scale(1.15)}100%{opacity:0;transform:translate(-50%,-180%) scale(1)}}
+.schbt{display:flex;gap:6px;flex-wrap:wrap}.schbt .btn{min-height:38px;padding:0 14px;font-size:14px}
+.schkl{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;width:min(100%,640px)}.schkl .hill{min-height:62px}
+.sledov .small{font-size:13px;opacity:.85;margin:0}
 .gentle{position:fixed;z-index:40;left:50%;bottom:16px;transform:translate(-50%,140%);width:min(560px,calc(100% - 24px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:14px 16px;border-radius:22px;background:#fffdf7;color:#23214a;box-shadow:0 10px 0 rgba(0,0,0,.15),0 0 0 2px #ffe3a3;transition:transform .35s cubic-bezier(.3,.1,.4,1.3)}
 .gentle.in{transform:translate(-50%,0)}.gentle p{flex:1 1 260px;margin:0;line-height:1.4}.gentle div{display:flex;gap:8px;flex-wrap:wrap}.gentle .cta{min-height:44px;font-size:16px;padding:0 18px}
 @media (prefers-reduced-motion:reduce){.gentle{transition:none}}
@@ -308,7 +311,8 @@ const art={
  rekenen:`<defs><linearGradient id="rr1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120b33"/><stop offset="1" stop-color="#8a5cf0"/></linearGradient></defs><rect width="320" height="200" fill="url(#rr1)"/>${[[30,30],[90,60],[280,40],[250,110],[40,150],[300,170],[200,20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2" fill="#fff"/>`).join('')}<circle cx="262" cy="44" r="30" fill="#ff8f6b"/><ellipse cx="262" cy="44" rx="46" ry="9" fill="none" stroke="#ffc23c" stroke-width="5" transform="rotate(-18 262 44)"/><g transform="translate(150 40)"><path d="M0 70c0-40 12-62 22-70 10 8 22 30 22 70z" fill="#fff8ee"/><path d="M8 4a16 20 0 0 1 28 0" fill="#cfeeff" opacity=".8"/><circle cx="22" cy="40" r="7" fill="#7fd4ff" stroke="#ffc23c" stroke-width="3"/><path d="M0 52l-12 22h12zM44 52l12 22H44z" fill="#ff4d5a"/><path d="M10 72l12 40 12-40z" fill="#ffa32b"/></g><rect x="40" y="92" width="96" height="40" rx="12" fill="#fffdf7"/><text x="88" y="120" font-size="22" font-weight="700" fill="#23214a" text-anchor="middle" font-family="Fredoka,Nunito,sans-serif">7×6=?</text>`,
  kleuren:`<defs><linearGradient id="dl1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b2bc4"/><stop offset="1" stop-color="#ffc9dc"/></linearGradient></defs><rect width="320" height="200" fill="url(#dl1)"/><ellipse cx="160" cy="176" rx="156" ry="34" fill="#2b2366"/>${[[52,164,'#ff5a5f'],[124,178,'#ffc23c'],[196,178,'#4fb0ec'],[268,164,'#3fc4a0']].map(([x,y,c],i)=>`<ellipse cx="${x}" cy="${y}" rx="32" ry="11" fill="${c}" ${i==1?'':'opacity=".75"'}/>`).join('')}<path d="M124 178L110 40h28z" fill="#ffc23c" opacity=".25"/><circle cx="160" cy="34" r="20" fill="#e8ecff"/><path d="M146 26h28M142 36h36M148 46h24" stroke="#b9c2e8" stroke-width="2"/>${[0,1,2,3,4,5,6,7].map(i=>`<circle cx="${30+i*37}" cy="${196-((i%2)*4)}" r="3" fill="#ffe066"/>`).join('')}`,
  slinger:`<defs><linearGradient id="slg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d26c1"/><stop offset=".55" stop-color="#a17fe0"/><stop offset="1" stop-color="#f96d80"/></linearGradient></defs><rect width="320" height="200" fill="url(#slg)"/>${[[0,0],[1,0],[2,0],[3,0],[3,1],[3,2],[2,2],[1,2],[0,2],[0,1]].map(([a,b])=>`<rect x="${92+a*36}" y="${46+b*36}" width="32" height="32" rx="8" fill="#f4edff"/>`).join('')}<path d="M108 62h108v72H108v-36" stroke="#FF91B4" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="108" cy="98" r="15" fill="#E946FF"/><circle cx="103" cy="93" r="4" fill="#fff"/><circle cx="113" cy="93" r="4" fill="#fff"/>`,
- boter:`<rect width="320" height="200" fill="#ffd6a8"/><rect x="70" y="24" width="180" height="150" rx="10" fill="#6d3fd1"/><rect x="60" y="168" width="200" height="18" rx="6" fill="#ffc23c"/>${Array.from({length:42},(_,i)=>{const c=i%7,r=Math.floor(i/7),f=[[0,0,'j'],[1,0,'m'],[2,0,'j'],[3,0,'m'],[2,1,'j'],[3,1,'j'],[3,2,'j'],[4,0,'m'],[4,1,'m'],[1,1,'m']].find(x=>x[0]==c&&x[1]==r);return `<circle cx="${88+c*24}" cy="${158-r*23}" r="9.5" fill="${f?(f[2]=='j'?'#ff6b4a':'#b35bd9'):'#5530ad'}"/>`}).join('')}<circle cx="184" cy="10" r="10" fill="#ff6b4a"/>`
+ boter:`<rect width="320" height="200" fill="#ffd6a8"/><rect x="70" y="24" width="180" height="150" rx="10" fill="#6d3fd1"/><rect x="60" y="168" width="200" height="18" rx="6" fill="#ffc23c"/>${Array.from({length:42},(_,i)=>{const c=i%7,r=Math.floor(i/7),f=[[0,0,'j'],[1,0,'m'],[2,0,'j'],[3,0,'m'],[2,1,'j'],[3,1,'j'],[3,2,'j'],[4,0,'m'],[4,1,'m'],[1,1,'m']].find(x=>x[0]==c&&x[1]==r);return `<circle cx="${88+c*24}" cy="${158-r*23}" r="9.5" fill="${f?(f[2]=='j'?'#ff6b4a':'#b35bd9'):'#5530ad'}"/>`}).join('')}<circle cx="184" cy="10" r="10" fill="#ff6b4a"/>`,
+ schaak:`<defs><linearGradient id="sc1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9b2ff"/><stop offset="1" stop-color="#ffe9c7"/></linearGradient></defs><rect width="320" height="200" fill="url(#sc1)"/><path d="M40 170 L280 170 L250 110 L70 110Z" fill="#6d3fd1"/>${Array.from({length:24},(_,i)=>{const c=i%8,r=Math.floor(i/8),y0=110+r*20,y1=y0+20,w0=180+r*20*1.5*2,x0=160-(180+r*60)/2,x1=160-(180+(r+1)*60)/2,a=(180+r*60)/8,b=(180+(r+1)*60)/8;return `<path d="M${x0+c*a} ${y0} L${x0+(c+1)*a} ${y0} L${x1+(c+1)*b} ${y1} L${x1+c*b} ${y1}Z" fill="${(c+r)%2?'#b48cf5':'#fff4de'}"/>`}).join('')}<g fill="#fff8ee" stroke="#e0c99c" stroke-width="2"><path d="M96 150 q-14 0 -14 -8 q0 -6 8 -8 l4 -30 q-8 -4 -6 -12 l20 0 q2 8 -6 12 l4 30 q8 2 8 8 q0 8 -14 8z"/></g><g fill="#6d3fd1" stroke="#4b2a9c" stroke-width="2"><path d="M212 146 q-16 0 -16 -8 q0 -6 8 -8 l2 -18 q-12 -10 -4 -26 q8 -12 22 -8 l6 -14 l4 16 q10 8 6 22 l-14 0 l4 18 q8 2 8 8 q0 8 -16 8z"/><path d="M213 84 l-6 -18 l10 12z M227 82 l4 -18 l2 16z" fill="#ff8fb1"/></g><circle cx="216" cy="96" r="2.6" fill="#fff4de"/><circle cx="252" cy="36" r="14" fill="#ffc23c"/><path d="M246 36 l4 4 l8 -9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>`
 };
 const games=[
  {id:'slee',t:"Moni's Arrensleerit",cat:'kerst',d:'Ontwijk de kerstballen en pak de knikkers. Hoe ver kom jij?',age:'5+',nieuw:1},
@@ -317,6 +321,7 @@ const games=[
  {id:'sterren',t:'Orb-tikken',cat:'snel',d:'Tik de goede orbs, laat de nep-orbs staan.',age:'7+'},
  {id:'rekenen',t:'Rekenraket',cat:'rekenen',d:'Goede sommen geven brandstof voor Monis raket.',age:'7+'},
  {id:'kleuren',t:"Moni's dansles",cat:'denken',d:'Kijk goed hoe Moni danst en doe hem na.',age:'7+'},
+ {id:'schaak',t:'Schaken met Moni',cat:'denken',d:'Speel schaak tegen Moni en een echte schaakcomputer. Jij kiest hoe sterk.',age:'7+',nieuw:1},
  {id:'boter',t:'Vier op een rij',cat:'denken',d:'Wie heeft er als eerste vier op een rij: jij of Moni?',age:'7+'},
  {id:'slinger',t:'Knikkerslinger',cat:'denken',d:'Schuif de slinger tot hij botst. Vul elk vakje!',age:'6+'}
 ];
@@ -805,6 +810,33 @@ G.boter=(el)=>{
  ui.ov.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lvl=+b.dataset.l;ui.ov.hidden=true;M.start(lvl)});ui.ov.querySelector('[data-l="1"]').focus();
  return()=>{M?.dispose();ui.close()};
 };
+/* Schaken met Moni */
+G.schaak=(el)=>{
+ const ui=shell3d(el,`<span>Aan zet: <b id="tn">jij</b></span><span>Zet <b id="mvn">0</b></span><span class="schbt"><button class="btn" id="hint" type="button">Tip</button><button class="btn" id="und" type="button">Zet terug</button><button class="btn" id="nw" type="button">Nieuw</button></span>`);
+ let M=null,me='w',lvl=1;
+ const hud=({turn,moves})=>{if(!el.isConnected)return;ui.$$('#tn').textContent=turn;ui.$$('#mvn').textContent=moves};
+ const promo=()=>new Promise(res=>{ui.ov.hidden=false;ui.ov.innerHTML=`<h3>Je pion is aan de overkant!</h3><p>Waar wil je hem in veranderen?</p><div class="hills">${[['q','Dame','Het sterkste stuk'],['r','Toren','Recht vooruit'],['b','Loper','Schuin'],['n','Paard','Springt in een L']].map(([k,n,d])=>`<button class="hill" data-p="${k}"><b>${n}</b><small>${d}</small></button>`).join('')}</div>`;
+  ui.ov.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{ui.ov.hidden=true;res(b.dataset.p)});ui.ov.querySelector('[data-p]').focus()});
+ const done=({res,why,moves})=>{
+  const T={gewonnen:['Schaakmat! Jij wint!',3,'Moni zegt: "Wauw, wat een slimme zetten! Ik zag het niet aankomen."'],
+   verloren:['Moni zet schaakmat',1,'Moni zegt: "Goed gespeeld! Van elk potje leer je iets." Probeer het nog eens, of kies een makkelijker niveau.'],
+   remise:['Remise!',2,`Niemand wint${why?` (${why})`:''}. Dat telt als een gelijkspel.`]}[res];
+  roundEnd(ui.ov,{title:T[0],stars:T[1],body:`${T[2]}<br>Jullie speelden ${moves} ${moves==1?'zet':'zetten'}.`,nextLabel:'Nog een potje',next:()=>menu()})};
+ try{M=window.Moni?.games?.schaak(ui.wrap,{hud,done,promo,say:ui.say,onFail:ui.fail})||null}catch(e){console.error(e)}
+ if(!M){ui.fail();return}
+ function menu(){
+  ui.ov.hidden=false;ui.ov.innerHTML=`<h3>Schaken met Moni</h3><p>Zet de koning van Moni schaakmat. Tik een stuk aan om te zien waar het heen mag.</p>
+  <div class="ovrow schkl"><button class="hill${me=='w'?' cur':''}" data-c="w"><b>Wit</b><small>Jij begint</small></button><button class="hill${me=='b'?' cur':''}" data-c="b"><b>Paars</b><small>Moni begint</small></button></div>
+  <div class="hills">${M.levels.map((n,i)=>`<button class="hill${i==lvl?' cur':''}" data-l="${i}"><b>${n.n}</b><small>${n.d}</small></button>`).join('')}</div><p class="small">Moni speelt met de schaakcomputer Stockfish.</p>`;
+  ui.ov.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{me=b.dataset.c;ui.ov.querySelectorAll('[data-c]').forEach(x=>x.classList.toggle('cur',x==b))});
+  ui.ov.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lvl=+b.dataset.l;ui.ov.hidden=true;window.KL?.track?.('schaak_niveau',{niveau:M.levels[lvl].n});M.start(me,lvl)});
+  ui.ov.querySelector(`[data-l="${lvl}"]`).focus()}
+ ui.$$('#hint').onclick=()=>M?.hint();
+ ui.$$('#und').onclick=()=>{if(!M?.undo())ui.say('Zet terug','Er is nog niets om terug te zetten.','#8a5cf0')};
+ ui.$$('#nw').onclick=()=>menu();
+ menu();
+ return()=>{M?.dispose();ui.close()};
+};
 
 }
 </script>
@@ -812,6 +844,7 @@ G.boter=(el)=>{
 <script type="module">
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {Chess} from './vendor/chess/chess.js';
 const $=s=>document.querySelector(s);
 const load=$('#moniLoad'),hero=$('#heroSlot');
 const fail=e=>{console.warn('Moni kon niet laden',e);if(load)load.remove()};
@@ -2180,7 +2213,179 @@ function boter3d(wrap,L){
  fit();
  return{start(l){lvl=l;reset()},next(){reset()},dispose(){dead=true;timers.forEach(clearTimeout);document.removeEventListener('keydown',kd);S.dispose()}};
 }
-window.Moni={place,react,feel,dance,home,openWorld,closeWorld,board,sled,games:{memory:memory3d,vanger:vanger3d,sterren:sterren3d,rekenen:rekenen3d,kleuren:kleuren3d,boter:boter3d},worldOpen:()=>worldOn};
+/* ---------- Schaken met Moni (3D, Stockfish) ---------- */
+const SCH_LV=[
+ {n:'Beginner',d:'Moni maakt soms een foutje',skill:0,go:'depth 1',rnd:.38},
+ {n:'Leerling',d:'Moni let al beter op',skill:1,go:'depth 2',rnd:.15},
+ {n:'Gevorderd',d:'Een echte uitdaging',skill:5,go:'depth 5',rnd:0},
+ {n:'Sterk',d:'Moni denkt ver vooruit',skill:12,go:'movetime 500',rnd:0},
+ {n:'Kampioen',d:'Volle kracht van de schaakcomputer',skill:20,go:'movetime 1000',rnd:0}
+];
+const SCH_TIP={p:['De pion','loopt één vakje vooruit (de eerste keer mag het twee). Slaan doet hij schuin.'],
+ n:['Het paard','springt in een L: twee vakjes rechtdoor en één opzij. Het mag over andere stukken heen!'],
+ b:['De loper','gaat schuin, zo ver als hij wil. Hij blijft altijd op dezelfde kleur.'],
+ r:['De toren','gaat recht vooruit, achteruit of opzij, zo ver als hij wil.'],
+ q:['De dame','is het sterkste stuk: recht én schuin, zo ver als ze wil.'],
+ k:['De koning','zet één stapje in elke richting. Pas goed op hem!']};
+function schaakEngine(){
+ let w=null,ok=false,q=null;
+ try{w=new Worker('vendor/stockfish/stockfish-19-lite-single.js');
+  w.onmessage=e=>{const l=String(e.data);if(l=='uciok')ok=true;if(l.startsWith('bestmove')&&q){const r=q;q=null;r(l.split(' ')[1])}};
+  w.onerror=()=>{ok=false;try{w.terminate()}catch(e){}w=null};w.postMessage('uci')}catch(e){w=null}
+ return{ready:()=>ok,
+  best(fen,lv){return new Promise(res=>{if(!w||!ok)return res(null);q=res;w.postMessage('setoption name Skill Level value '+lv.skill);w.postMessage('position fen '+fen);w.postMessage('go '+lv.go);
+   setTimeout(()=>{if(q===res){q=null;try{w.postMessage('stop')}catch(e){}res(null)}},9000)})},
+  quit(){try{w?.postMessage('quit');w?.terminate()}catch(e){}}};
+}
+/* reserve-tegenstander als de schaakcomputer niet laadt: 2 zetten vooruit op materiaal */
+function schaakSimpel(ch){
+ const V={p:1,n:3,b:3.2,r:5,q:9,k:0};
+ const ev=()=>{let s=0;for(const row of ch.board())for(const p of row)if(p)s+=(p.color=='w'?1:-1)*V[p.type];return s};
+ const side=ch.turn()=='w'?1:-1;
+ function nm(d,a,b){if(ch.isCheckmate())return -999;if(ch.isDraw())return 0;if(d==0)return (ch.turn()=='w'?1:-1)*ev();
+  let best=-1e9;const ms=ch.moves({verbose:true}).sort((x,y)=>(y.captured?V[y.captured]:0)-(x.captured?V[x.captured]:0));
+  for(const m of ms){ch.move(m);const v=-nm(d-1,-b,-a);ch.undo();if(v>best)best=v;if(v>a)a=v;if(a>=b)break}return best}
+ let bm=null,bv=-1e9;const ms=ch.moves({verbose:true}).sort(()=>Math.random()-.5);
+ for(const m of ms){ch.move(m);const v=-nm(2,-1e9,1e9);ch.undo();if(v>bv){bv=v;bm=m}}return bm?bm.from+bm.to+(bm.promotion||''):null;
+}
+function schaak3d(wrap,L){
+ let S=null,dead=false,ch=new Chess(),me='w',lvl=1,sel=null,legal=[],busy=false,anims=[],tipSeen={},timers=[],eng=schaakEngine(),hintSq=null,ended=false;
+ S=stage(wrap,{bg:0xfbe7c8,fov:36,frame,onFail:L.onFail,resize:()=>fit()});if(!S)return null;
+ const {sc,cm}=S;
+ sc.background=canvasTex(8,256,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#c9b2ff');gr.addColorStop(1,'#ffe9c7');g.fillStyle=gr;g.fillRect(0,0,w,h)});
+ // tafel en bord
+ const table=new THREE.Mesh(new THREE.CylinderGeometry(9,9.4,.5,56),new THREE.MeshStandardMaterial({color:0xffe3b3,roughness:.9}));table.position.y=-.5;table.receiveShadow=true;sc.add(table);
+ const frameM=new THREE.MeshStandardMaterial({color:0x6d3fd1,roughness:.45}),goldM=new THREE.MeshStandardMaterial({color:0xffc23c,metalness:.55,roughness:.3});
+ const fr=new THREE.Mesh(new THREE.BoxGeometry(9.2,.36,9.2),frameM);fr.position.y=-.2;fr.castShadow=true;fr.receiveShadow=true;sc.add(fr);
+ const rim=new THREE.Mesh(new THREE.BoxGeometry(8.24,.06,8.24),goldM);rim.position.y=-.1;sc.add(rim);
+ const LIGHT=new THREE.Color(0xfff4de),DARK=new THREE.Color(0xb48cf5),tileG=new THREE.BoxGeometry(1,.12,1),tiles={};
+ const files='abcdefgh';
+ const sqPos=(sq,y=0)=>{const f=files.indexOf(sq[0]),r=+sq[1]-1;return new THREE.Vector3(f-3.5,y,3.5-r)};
+ for(let f=0;f<8;f++)for(let r=0;r<8;r++){const sq=files[f]+(r+1),dark=(f+r)%2==0;const m=new THREE.Mesh(tileG,new THREE.MeshStandardMaterial({color:dark?DARK:LIGHT,roughness:.55,emissive:0xffc23c,emissiveIntensity:0}));
+  m.position.copy(sqPos(sq,-.06));m.receiveShadow=true;m.userData={sq,base:(dark?DARK:LIGHT).clone()};sc.add(m);tiles[sq]=m}
+ // letters en cijfers op de rand
+ for(let i=0;i<8;i++)for(const [txt,x,z] of [[files[i],i-3.5,4.32],[files[i],i-3.5,-4.32],[String(i+1),-4.32,3.5-i],[String(i+1),4.32,3.5-i]]){
+  const t=canvasTex(64,64,(g,w,h)=>{g.fillStyle='#fff4de';g.font='700 44px Fredoka, Nunito, sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(txt,w/2,h/2+2)});
+  const p=new THREE.Mesh(new THREE.PlaneGeometry(.36,.36),new THREE.MeshBasicMaterial({map:t,transparent:true}));p.rotation.x=-Math.PI/2;p.position.set(x,-.015,z);sc.add(p)}
+ // stukken
+ const WM=new THREE.MeshStandardMaterial({color:0xfff8ee,roughness:.32,metalness:.04}),BM=new THREE.MeshStandardMaterial({color:0x6d3fd1,roughness:.3,metalness:.05});
+ const trimW=new THREE.MeshStandardMaterial({color:0xffc23c,metalness:.6,roughness:.25}),trimB=new THREE.MeshStandardMaterial({color:0xff8fb1,metalness:.3,roughness:.3});
+ const lathe=(pts)=>new THREE.LatheGeometry(pts.map(([a,b])=>new THREE.Vector2(a,b)),32);
+ const G={
+  base:lathe([[0,0],[.34,0],[.36,.04],[.32,.1],[.24,.14],[.2,.16]]),
+  p:lathe([[0,.15],[.2,.15],[.15,.24],[.11,.36],[.14,.4],[0,.42]]),
+  r:lathe([[0,.15],[.24,.15],[.2,.28],[.19,.55],[.25,.6],[.25,.72],[0,.72]]),
+  b:lathe([[0,.15],[.21,.15],[.14,.3],[.11,.55],[.15,.62],[.15,.68],[0,.7]]),
+  q:lathe([[0,.15],[.23,.15],[.15,.32],[.12,.62],[.19,.7],[.22,.82],[0,.84]]),
+  k:lathe([[0,.15],[.24,.15],[.16,.32],[.13,.66],[.2,.74],[.2,.86],[0,.88]]),
+  ball:new THREE.SphereGeometry(1,20,14),cone:new THREE.ConeGeometry(1,1,16),box:new THREE.BoxGeometry(1,1,1)
+ };
+ function makePiece(type,color){
+  const g=new THREE.Group(),M=color=='w'?WM:BM,T=color=='w'?trimW:trimB,add=(geo,m,x,y,z,sx,sy,sz)=>{const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);if(sx!=null)o.scale.set(sx,sy??sx,sz??sx);o.castShadow=true;g.add(o);return o};
+  add(G.base,M,0,0,0);add(new THREE.TorusGeometry(.2,.025,8,24),T,0,.15,0).rotation.x=Math.PI/2;
+  if(type=='p'){add(G.p,M,0,0,0);add(G.ball,M,0,.5,0,.13)}
+  else if(type=='r'){add(G.r,M,0,0,0);for(let i=0;i<4;i++){const a=i/4*Math.PI*2;add(G.box,M,Math.cos(a)*.18,.78,Math.sin(a)*.18,.1,.12,.1)}}
+  else if(type=='b'){add(G.b,M,0,0,0);add(G.ball,M,0,.8,0,.13).scale.y=.17;add(G.ball,T,0,.97,0,.045)}
+  else if(type=='q'){add(G.q,M,0,0,0);for(let i=0;i<8;i++){const a=i/8*Math.PI*2;add(G.ball,T,Math.cos(a)*.18,.88,Math.sin(a)*.18,.04)}add(G.ball,M,0,.92,0,.09)}
+  else if(type=='k'){add(G.k,M,0,0,0);add(G.box,T,0,1.02,0,.06,.24,.06);add(G.box,T,0,1.04,0,.18,.06,.06)}
+  else if(type=='n'){ // het paard heeft Moni-oren
+   add(G.r,M,0,0,0).scale.set(1,.62,1);const h=new THREE.Group();h.position.y=.5;g.add(h);
+   const hd=new THREE.Mesh(G.ball,M);hd.scale.set(.2,.24,.2);hd.position.y=.12;hd.castShadow=true;h.add(hd);
+   const sn=new THREE.Mesh(G.ball,M);sn.scale.set(.12,.1,.17);sn.position.set(0,.05,.16);sn.castShadow=true;h.add(sn);
+   for(const s of [-1,1]){const e=new THREE.Mesh(G.cone,M);e.scale.set(.08,.2,.05);e.position.set(s*.13,.36,-.02);e.rotation.z=-s*.35;e.castShadow=true;h.add(e);
+    const ei=new THREE.Mesh(G.cone,T);ei.scale.set(.045,.13,.03);ei.position.set(s*.13,.35,.01);ei.rotation.z=-s*.35;h.add(ei);
+    const ey=new THREE.Mesh(G.ball,new THREE.MeshBasicMaterial({color:color=='w'?0x23214a:0xfff4de}));ey.scale.setScalar(.035);ey.position.set(s*.09,.17,.16);h.add(ey)}
+   g.userData.head=h}
+  return g;
+ }
+ const pieces={};// vak -> mesh
+ const tray={w:[],b:[]};
+ function place(){for(const k in pieces)sc.remove(pieces[k]);for(const k in pieces)delete pieces[k];
+  for(const row of ch.board())for(const p of row)if(p){const m=makePiece(p.type,p.color);m.position.copy(sqPos(p.square));m.rotation.y=p.color=='w'?Math.PI:0;m.userData={sq:p.square,type:p.type,color:p.color};sc.add(m);pieces[p.square]=m}
+  for(const c of ['w','b']){for(const m of tray[c])sc.remove(m);tray[c]=[]}}
+ // markeringen
+ const dotG=new THREE.CylinderGeometry(.14,.14,.04,20),ringG=new THREE.TorusGeometry(.38,.05,8,32),markM=new THREE.MeshBasicMaterial({color:0x3fc4a0,transparent:true,opacity:.85}),capM=new THREE.MeshBasicMaterial({color:0xff6b4a,transparent:true,opacity:.9}),hintM=new THREE.MeshBasicMaterial({color:0xffc23c,transparent:true,opacity:.9});
+ const marks=[];const clearMarks=()=>{for(const m of marks)sc.remove(m);marks.length=0};
+ function markSq(sq,kind){const p=sqPos(sq,.03);let m;if(kind=='cap'||kind=='hint'||kind=='sel'){m=new THREE.Mesh(ringG,kind=='cap'?capM:kind=='hint'?hintM:markM);m.rotation.x=Math.PI/2;m.position.copy(p)}else{m=new THREE.Mesh(dotG,markM);m.position.copy(p)}m.userData.k=kind;sc.add(m);marks.push(m)}
+ let lastMv=null;
+ function tint(){for(const sq in tiles){const t=tiles[sq];t.material.color.copy(t.userData.base);t.material.emissiveIntensity=0}
+  if(lastMv)for(const sq of [lastMv.from,lastMv.to]){tiles[sq].material.color.lerp(new THREE.Color(0xffd86a),.55)}}
+ let narrowM=false;const moniPos=()=>{const side=me=='w'?1:-1;if(narrowM)S.moni([0,-.25,-side*5.0],side>0?0:Math.PI,1.3);else S.moni([5.35,-.25,side*.5],-Math.PI/2+side*.3,1.6)};
+ function fit(){if(!S)return;const w=wrap.clientWidth,h=wrap.clientHeight,a=w/h,tn=Math.tan(cm.fov*Math.PI/360),narrow=a<.85;
+  if(narrow!=narrowM){narrowM=narrow;moniPos()}const need=narrow?10.6:12.6,d=Math.max(need/(2*tn*a),9/(2*tn))*.98,side=me=='w'?1:-1,cx=narrow?0:1.1;
+  cm.position.set(cx,d*(narrow?.9:.78),side*d*(narrow?.44:.62));cm.lookAt(cx,0,narrow?-side*.9:side*.2)}
+ // animaties: boogje, landen met veertje, geslagen stukken naar de kant
+ function anim(m,to,opt={}){return new Promise(res=>{anims.push({m,from:m.position.clone(),to:to.clone(),t:0,dur:opt.dur||.5,h:opt.h??.55,res,sq:opt.sq})})}
+ function toTray(m,color){const n=tray[color].length;tray[color].push(m);const side=color==me?1:-1,x=(n%8)*.55-1.9,z=side*(5.1+Math.floor(n/8)*.6);m.scale.setScalar(.8);return anim(m,new THREE.Vector3(x,-.02,z),{dur:.6,h:1.4})}
+ function frame(dt,t){
+  for(let i=anims.length-1;i>=0;i--){const a=anims[i];a.t+=dt/a.dur;const k=Math.min(1,a.t),e=k<.5?2*k*k:1-(-2*k+2)**2/2;
+   a.m.position.lerpVectors(a.from,a.to,e);a.m.position.y+=Math.sin(k*Math.PI)*a.h;
+   const sq=k>.85?1-Math.sin((k-.85)/.15*Math.PI)*.12:1;a.m.scale.y=a.m.scale.x*sq;
+   if(k>=1){a.m.position.copy(a.to);a.m.scale.y=a.m.scale.x;anims.splice(i,1);a.res()}}
+  // koning in schaak gloeit rood
+  const chk=ch.inCheck()?ch.turn():null;
+  for(const k in pieces){const p=pieces[k];if(p.userData.type=='k'){const on=p.userData.color===chk;p.traverse(o=>{if(o.isMesh&&o.material.emissive){if(!o.userData.own){o.material=o.material.clone();o.userData.own=1}o.material.emissive.setHex(on?0xff2b4a:0);o.material.emissiveIntensity=on?(.5+Math.sin(t*8)*.35):0}})}}
+  for(const m of marks){if(m.userData.k!='dot')m.rotation.z+=dt*1.2;m.material.opacity=.7+Math.sin(t*5)*.2}
+  if(sel&&pieces[sel]){pieces[sel].position.y=.12+Math.sin(t*6)*.05;const hd=pieces[sel].userData.head;if(hd)hd.rotation.z=Math.sin(t*9)*.12}
+  if(hintSq){tiles[hintSq.from].material.emissiveIntensity=tiles[hintSq.to].material.emissiveIntensity=.35+Math.sin(t*6)*.25}
+ }
+ const hud=()=>L.hud?.({turn:ch.turn()==me?'jij':'Moni',me,lvl,moves:Math.ceil(ch.history().length/2)});
+ function selectSq(sq){if(sel&&pieces[sel])pieces[sel].position.y=0;sel=sq;clearMarks();if(!sq){legal=[];return}
+  legal=ch.moves({square:sq,verbose:true});markSq(sq,'sel');for(const m of legal)markSq(m.to,m.captured?'cap':'dot');
+  const tp=ch.get(sq).type;if(!tipSeen[tp]){tipSeen[tp]=1;L.say?.(SCH_TIP[tp][0],SCH_TIP[tp][1],'#8a5cf0')}
+  S.look(sqPos(sq));window.KL?.beep(620,50)}
+ async function doMove(mv,who){
+  busy=true;hintSq=null;clearMarks();if(sel&&pieces[sel])pieces[sel].position.y=0;sel=null;
+  let r=null;try{r=ch.move(mv)}catch(e){}if(!r){busy=false;return}
+  lastMv=r;tint();const m=pieces[r.from];delete pieces[r.from];
+  // slaan
+  let capSq=r.flags.includes('e')?r.to[0]+r.from[1]:(r.captured?r.to:null);
+  if(capSq&&pieces[capSq]){const cp=pieces[capSq];delete pieces[capSq];S.burst(cp.position.clone().setY(.5),cp.userData.color=='w'?0xfff4de:0xb35bd9,16,3);toTray(cp,cp.userData.color);
+   if(who=='moni'){S.cheer(1);feel('blij',1.6)}else{S.shake();feel('oeps',1.4)}window.KL?.beep(300,120)}
+  await anim(m,sqPos(r.to),{h:r.piece=='n'?1.1:.55,dur:r.piece=='n'?.6:.45});m.userData.sq=r.to;pieces[r.to]=m;window.KL?.beep(who=='moni'?440:560,70);
+  if(r.flags.includes('k')||r.flags.includes('q')){const rank=r.from[1],rf=r.flags.includes('k')?'h':'a',rt=r.flags.includes('k')?'f':'d',rk=pieces[rf+rank];delete pieces[rf+rank];await anim(rk,sqPos(rt+rank),{h:.9});rk.userData.sq=rt+rank;pieces[rt+rank]=rk}
+  if(r.promotion){sc.remove(m);const nm=makePiece(r.promotion,r.color);nm.position.copy(sqPos(r.to));nm.rotation.y=r.color=='w'?Math.PI:0;nm.userData={sq:r.to,type:r.promotion,color:r.color};sc.add(nm);pieces[r.to]=nm;S.burst(nm.position.clone().setY(.6),0xffc23c,20,3)}
+  busy=false;hud();
+  if(ch.inCheck()){if(ch.turn()==me){L.say?.('Schaak!','Je koning wordt aangevallen. Zet hem snel veilig.','#ff2b4a');feel('knipoog',1.5)}else{feel('verbaasd',1.6)}}
+  if(ch.isGameOver()){end();return}
+  if(ch.turn()!=me)moniMove();
+ }
+ async function moniMove(){
+  busy=true;feel('denken',30);S.look(new THREE.Vector3(0,0,0));const t0=performance.now(),lv=SCH_LV[lvl];
+  let uci=null;const ms=ch.moves({verbose:true});
+  if(lv.rnd&&Math.random()<lv.rnd){const m=ms[Math.random()*ms.length|0];uci=m.from+m.to+(m.promotion||'')}
+  else uci=eng.ready()?await eng.best(ch.fen(),lv):null;
+  if(!uci)uci=schaakSimpel(ch);
+  const wait=Math.max(0,900-(performance.now()-t0));await new Promise(r=>timers.push(setTimeout(r,wait)));
+  if(dead||ended)return;feel('neutraal',.1);
+  await doMove({from:uci.slice(0,2),to:uci.slice(2,4),promotion:uci[4]||'q'},'moni');
+ }
+ function end(){ended=true;let res;if(ch.isCheckmate())res=ch.turn()==me?'verloren':'gewonnen';else res='remise';
+  if(res=='gewonnen'){react('win');S.wave(2.5)}else if(res=='verloren'){S.cheer(2);feel('blij',2.5)}else{feel('verbaasd',2)}
+  const why=ch.isStalemate()?'pat':ch.isThreefoldRepetition()?'drie keer dezelfde stelling':ch.isInsufficientMaterial()?'te weinig stukken om mat te zetten':ch.isDraw()?'de 50-zettenregel':'';
+  timers.push(setTimeout(()=>{if(!dead)L.done?.({res,why,moves:Math.ceil(ch.history().length/2),lvl})},1800))}
+ async function promoChoice(){return await (L.promo?L.promo():Promise.resolve('q'))}
+ async function click(e){
+  if(busy||ended||ch.turn()!=me||anims.length)return;
+  const h=S.pick(e,[...Object.values(tiles),...Object.values(pieces)]);if(!h)return;let o=h.object;while(o&&!o.userData?.sq)o=o.parent;if(!o)return;const sq=o.userData.sq;
+  const p=ch.get(sq);
+  if(sel){const mv=legal.filter(m=>m.to==sq);if(mv.length){let promotion;if(mv[0].promotion)promotion=await promoChoice();await doMove({from:sel,to:sq,promotion},'jij');return}}
+  if(p&&p.color==me)selectSq(sq);else selectSq(null);
+ }
+ S.el.addEventListener('pointerdown',click);S.el.style.cursor='pointer';
+ moniPos();place();tint();fit();
+ return{
+  start(color,l){me=color;lvl=l;ch=new Chess();ended=false;lastMv=null;hintSq=null;tipSeen={};selectSq(null);place();tint();fit();hud();
+   moniPos();
+   if(me=='b')timers.push(setTimeout(()=>{if(!dead)moniMove()},900))},
+  undo(){if(busy||anims.length||ended)return false;if(ch.history().length<2)return false;ch.undo();if(ch.turn()!=me)ch.undo();lastMv=null;selectSq(null);place();tint();hud();return true},
+  async hint(){if(busy||ended||ch.turn()!=me)return;L.say?.('Moni denkt mee…','Even kijken wat een goede zet is.','#ffc23c');
+   const uci=(eng.ready()?await eng.best(ch.fen(),{skill:20,go:'movetime 600'}):null)||schaakSimpel(ch);if(!uci||dead)return;
+   hintSq={from:uci.slice(0,2),to:uci.slice(2,4)};selectSq(hintSq.from);markSq(hintSq.to,'hint');const p=ch.get(hintSq.from);L.say?.('Tip',`Probeer ${SCH_TIP[p.type][0].toLowerCase()} van ${hintSq.from} naar ${hintSq.to}.`,'#ffc23c')},
+  engineOk:()=>eng.ready(),levels:SCH_LV,
+  dispose(){dead=true;timers.forEach(clearTimeout);eng.quit();S.el.removeEventListener('pointerdown',click);S.dispose()}};
+}
+window.Moni={place,react,feel,dance,home,openWorld,closeWorld,board,sled,games:{memory:memory3d,vanger:vanger3d,sterren:sterren3d,rekenen:rekenen3d,kleuren:kleuren3d,boter:boter3d,schaak:schaak3d},worldOpen:()=>worldOn};
 
 
 const TOTAL=5961056;
