@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moni's speelkamer</title>
+<script>
+/* Google Analytics in cookieloze stand: toestemming staat vast op 'geweigerd', dus er worden geen cookies gezet of gelezen */
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'denied',personalization_storage:'denied'});
+gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false);
+gtag('js',new Date());gtag('config','G-SQ23VQQ0C1',{allow_google_signals:false,allow_ad_personalization_signals:false});
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SQ23VQQ0C1"></script>
 <link rel="icon" href="/favicon-48x48.png">
 <style>
 @font-face{font-family:Fredoka;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/fredoka-latin-500-normal.woff2) format('woff2')}
@@ -65,6 +73,7 @@ nav .links a{color:var(--soft);text-decoration:none;font-weight:700}
 .parents .cols div{background:color-mix(in srgb,var(--bg) 9%,transparent);border-radius:22px;padding:20px}
 .parents p{margin:8px 0 0;opacity:.85}
 .quote{font-family:Fredoka,sans-serif;font-size:24px;margin-top:10px}
+.privnote{flex-basis:100%;margin:0 0 6px;max-width:70ch;line-height:1.5}.privnote a{color:inherit;font-weight:700}
 footer{padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--soft);font-size:14px}
 /* speelvenster */
 .modal{position:fixed;inset:0;z-index:20;display:none;place-items:center;background:color-mix(in srgb,var(--ink) 55%,transparent);padding:12px}
@@ -227,7 +236,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
   <div>
    <h1>Wat gaan we spelen?</h1>
    <button class="cta cta2" data-world>Moni-wereld <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m-5-6 6 6-6 6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-   <div class="promise"><span><i></i>Geen reclame</span><span><i></i>We verzamelen en verkopen geen gegevens</span></div>
+   <div class="promise"><span><i></i>Geen reclame</span><span><i></i>We verkopen geen gegevens</span></div>
   </div>
   <div class="heroart">
    <div class="stage">
@@ -254,7 +263,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 </section>
 
 
-<footer><a href="/" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
+<footer><p class="privnote"><b>Privacy en cookies.</b> De speelkamer draait in gezinsvriendelijke modus: er worden geen cookies geplaatst en er zijn geen advertenties. We tellen bezoeken anoniem met Google Analytics, zonder cookies en zonder iets te personaliseren. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
 
 <div class="world" id="world" role="dialog" aria-modal="true" aria-label="De Moni-wereld">
  <div class="wload" id="wload">Moni wordt nog wakker…</div>
@@ -324,6 +333,7 @@ const modal=$('#modal'),stage=$('#stage');
 let cleanup=null,current=null,playSec=0,limit=100,tick=null;
 const updPot=()=>fillPot();fillPot();
 function openGame(id){
+ try{window.gtag?.('event','spel_start',{spel:id})}catch(e){}
  window.Moni?.place($('#gameSlot'),'idle');
  if(cleanup)cleanup();cleanup=null;current=id;
  const g=games.find(x=>x.id==id);$('#mTitle').textContent=g.t;
