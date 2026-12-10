@@ -1655,7 +1655,7 @@ function stage(wrap,o={}){
  Object.assign(sun.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:1,far:40});sun.shadow.bias=-.0005;sun.shadow.normalBias=.03;sc.add(sun);
  const fill=new THREE.DirectionalLight(0xB388F5,.9);fill.position.set(-6,6,-4);sc.add(fill);
  const cm=new THREE.PerspectiveCamera(o.fov??40,1,.1,200);
- let mon=null,t=0;const A={walkT:0,walk:0,ph:0,hop:0,hopH:.35,cheer:0,look:null,ly:0,lp:0,shake:0,move:-1,moveT:0,spin:0,wave:0},UP=new THREE.Vector3(0,1,0),tv=new THREE.Vector3();
+ let mon=null,t=0;const A={walkT:0,walk:0,ph:0,hop:0,hopH:.35,cheer:0,look:null,ly:0,lp:0,shake:0,move:-1,moveT:0,spin:0,wave:0,vy:0,y:0,air:0,chW:0,waW:0,sq:0,ln:0,ar:0,popped:false},UP=new THREE.Vector3(0,1,0),tv=new THREE.Vector3();
  const api={sc,r,cm,sun,el,t:()=>t,hasMoni:()=>!!mon,
   size(){const w=wrap.clientWidth,h=wrap.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cm.aspect=w/h;cm.updateProjectionMatrix();o.resize?.(w,h)},
   /* Moni op het podium zetten: pos, draaiing, schaal */
@@ -1664,12 +1664,12 @@ function stage(wrap,o={}){
   /* waar wijst de muis of vinger naar? */
   /* Moni laten bewegen */
   walk(v){A.walkT=Math.max(0,Math.min(1,v))},
-  hop(h=.35){A.hop=1;A.hopH=h},
+  hop(h=.35){if(A.y<.05){A.hop=1;A.hopH=h}},
   cheer(sec=1.2){A.cheer=sec},
   look(v){A.look=v?(A.look||new THREE.Vector3()).copy(v):null},
   shake(){A.shake=1},
   wave(sec=1.6){A.wave=sec},
-  dance(i){A.move=i;A.moveT=0;if(i==0||i==3)A.hop=0},
+  dance(i){A.move=i;A.moveT=0;A.popped=false;if(i==0&&A.y<.05){A.hop=1;A.hopH=.35}},
   /* zwevende score en fonkeltjes */
   pop(text,pos,color='#ffc23c'){const v=tv.copy(pos).project(cm);const d=document.createElement('div');d.className='gpop';d.textContent=text;d.style.color=color;
    d.style.left=((v.x+1)/2*100)+'%';d.style.top=((1-v.y)/2*100)+'%';wrap.appendChild(d);setTimeout(()=>d.remove(),1000)},
@@ -1693,35 +1693,47 @@ function stage(wrap,o={}){
   if(state!='idle')setState('idle');o.onMoni?.(model)}
  const sparks=[];
  const sm=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
+ /* Moni bewegen zoals in de Moni-wereld: echte sprongen, pasjes op zijn snelheid, alles vloeit in en uit */
+ const prevP=new THREE.Vector3();let hasPrev=false;
  function animate(dt){
   if(!model||model.parent!==sc||!mon)return;
-  A.walk+=(A.walkT-A.walk)*(1-Math.exp(-8*dt));A.ph+=dt*(5+A.walk*7);
-  if(A.hop>0)A.hop=Math.max(0,A.hop-dt*2.3);if(A.cheer>0)A.cheer-=dt;if(A.wave>0)A.wave-=dt;if(A.shake>0)A.shake=Math.max(0,A.shake-dt*1.6);
-  let air=A.hop>0?Math.sin((1-A.hop)*Math.PI):0,ch=sm(Math.min(1,A.cheer*3)),squat=0,lean=0,arms=0,spinY=0;
-  if(A.move>=0){A.moveT+=dt;const k=A.moveT/.62,e=Math.sin(Math.min(1,k)*Math.PI);
-   if(A.move==0){ch=Math.max(ch,e);air=Math.max(air,Math.sin(Math.min(1,k)*Math.PI)*.9)}
-   else if(A.move==1){lean=Math.sin(k*Math.PI*2)*.45;arms=e}
-   else if(A.move==2){spinY=sm(Math.min(1,k))*Math.PI*2;arms=e*.7}
-   else if(A.move==3){squat=k<.5?sm(k*2):0;air=Math.max(air,k>=.5?Math.sin((k-.5)*2*Math.PI)*.8:0);ch=Math.max(ch,k>=.5?e:0)}
-   if(k>=1)A.move=-1}
+  const k=x=>1-Math.exp(-x*dt),sc1=mon.scale||1;
+  // snelheid uit de echte verplaatsing (zoals in de wereld): geen glijdende voeten
+  let hs=0;if(hasPrev&&dt>0){hs=Math.hypot(model.position.x-prevP.x,model.position.z-prevP.z)/dt/sc1}prevP.copy(model.position);hasPrev=true;
+  const want=Math.max(Math.min(1,hs/3.5),A.walkT*.0);A.walk+=(want-A.walk)*k(8);A.ph+=Math.min(22,hs*3.6)*dt+(A.walk>.02?0:0);
+  // springen met zwaartekracht
+  if(A.hop>0){A.vy=Math.sqrt(2*22*A.hopH);A.hop=0}
+  if(A.y>0||A.vy>0){A.vy-=22*dt;A.y=Math.max(0,A.y+A.vy*dt);if(A.y==0)A.vy=0}
+  A.air+=((A.y>.001?1:0)-A.air)*k(10);
+  // juichen, zwaaien en schudden vloeien in en uit
+  if(A.cheer>0)A.cheer-=dt;if(A.wave>0)A.wave-=dt;if(A.shake>0)A.shake=Math.max(0,A.shake-dt*1.3);
+  A.chW+=((A.cheer>0?1:0)-A.chW)*k(7);A.waW+=((A.wave>0?1:0)-A.waW)*k(7);
+  let squat=0,lean=0,arms=0,spinY=0;
+  if(A.move>=0){A.moveT+=dt;const q=Math.min(1,A.moveT/.8),e=sm(Math.sin(q*Math.PI));
+   if(A.move==0){A.chW=Math.max(A.chW,e)}
+   else if(A.move==1){lean=Math.sin(q*Math.PI*2)*.5*e;arms=e}
+   else if(A.move==2){spinY=sm(q)*Math.PI*2;arms=e*.6}
+   else if(A.move==3){squat=q<.45?sm(q/.45):Math.max(0,1-sm((q-.45)/.2));if(q>=.45&&!A.popped){A.popped=true;A.vy=Math.sqrt(2*22*.3)}A.chW=Math.max(A.chW,q>.5?e:0)}
+   if(q>=1){A.move=-1;A.popped=false}}
+  A.sq+=(squat-A.sq)*k(14);A.ln+=(lean-A.ln)*k(10);A.ar+=(arms-A.ar)*k(10);
   if(dancing())return;
   for(const sd of ['L','R']){const h=B['hd'+sd];if(h){h.updateWorldMatrix(true,false);H0[sd].copy(h.matrixWorld)}}
-  const s1=Math.sin(A.ph),c1=Math.cos(A.ph),w=A.walk;
-  rot(B.thL,LAT,-.6*s1*w-.7*air-.95*squat);rot(B.thR,LAT,.6*s1*w-.35*air-.95*squat);
-  rot(B.shL,LAT,(.9*Math.max(0,c1)+.1)*w+.95*air+1.5*squat);rot(B.shR,LAT,(.9*Math.max(0,-c1)+.1)*w+.55*air+1.5*squat);
-  rot(B.arL,LAT,.5*s1*w*(1-ch));rot(B.arR,LAT,-.5*s1*w*(1-ch));
-  const sL=B.arL?.side||1,sR=B.arR?.side||-1,up=Math.max(ch*1.25,air*.8,arms*1.1);
-  if(up){rot(B.arL,FWD,up*sL);rot(B.arR,FWD,up*sR)}
-  if(ch>0){rot(B.faL,LAT,-.35*Math.sin(t*14)*ch);rot(B.faR,LAT,.35*Math.sin(t*14)*ch)}
-  if(A.wave>0){const k=sm(Math.min(1,A.wave*2));rot(B.arR,FWD,1.45*k*sR);rot(B.faR,LAT,-(.9+.35*Math.sin(t*10))*k)}
-  rot(B.faL,LAT,-.3*w);rot(B.faR,LAT,-.3*w);
-  // hoofd kijkt naar het doel
-  let ty=0,tp=0;if(A.look){tv.copy(A.look);model.worldToLocal(tv);const hy=1.45;ty=Math.max(-1,Math.min(1,Math.atan2(tv.x,tv.z)));tp=Math.max(-.6,Math.min(.45,Math.atan2(tv.y-hy,Math.hypot(tv.x,tv.z))))}
-  A.ly+=(ty-A.ly)*(1-Math.exp(-7*dt));A.lp+=(tp-A.lp)*(1-Math.exp(-7*dt));
-  const shake=A.shake>0?Math.sin(A.shake*28)*.35*A.shake:0;
+  const s1=Math.sin(A.ph),c1=Math.cos(A.ph),w=A.walk,air=A.air,ch=A.chW,sq=A.sq;
+  rot(B.thL,LAT,-.6*s1*w-.75*air-.95*sq);rot(B.thR,LAT,.6*s1*w-.35*air-.95*sq);
+  rot(B.shL,LAT,(.9*Math.max(0,c1)+.12)*w+1.0*air+1.5*sq);rot(B.shR,LAT,(.9*Math.max(0,-c1)+.12)*w+.55*air+1.5*sq);
+  rot(B.arL,LAT,.55*s1*w*(1-ch));rot(B.arR,LAT,-.55*s1*w*(1-ch));
+  const sL=B.arL?.side||1,sR=B.arR?.side||-1,up=Math.max(ch*1.25,air*.8,A.ar*1.1);
+  if(up>.001){rot(B.arL,FWD,up*sL);rot(B.arR,FWD,up*sR)}
+  if(ch>.01){rot(B.faL,LAT,-.3*Math.sin(t*11)*ch);rot(B.faR,LAT,.3*Math.sin(t*11)*ch)}
+  if(A.waW>.01){rot(B.arR,FWD,1.45*A.waW*sR);rot(B.faR,LAT,-(.9+.35*Math.sin(t*9))*A.waW)}
+  rot(B.faL,LAT,-.45*w);rot(B.faR,LAT,-.45*w);
   for(const sd of ['L','R']){const h=B['hd'+sd];if(!h||!FING[sd].length)continue;h.updateWorldMatrix(true,false);Dm.copy(H0[sd]).invert().premultiply(h.matrixWorld);
    for(const f of FING[sd]){f.updateWorldMatrix(true,false);Mt.multiplyMatrices(Dm,f.matrixWorld);Pi.copy(f.parent.matrixWorld).invert();Mt.premultiply(Pi);Mt.decompose(f.position,f.quaternion,vB)}}
-  model.position.y+=air*A.hopH*mon.scale-squat*.12*mon.scale;model.rotation.y+=spinY+A.ly*.55+shake;model.rotation.z+=lean*.22;
+  // naar iets kijken = met het hele lijf draaien (het haar hangt niet aan de hoofdbotten)
+  let ty=0;if(A.look){tv.copy(A.look);model.worldToLocal(tv);ty=Math.max(-.9,Math.min(.9,Math.atan2(tv.x,tv.z)))}
+  A.ly+=(ty-A.ly)*k(5);
+  const shake=A.shake>0?Math.sin(A.shake*22)*.3*A.shake:0;
+  model.position.y+=A.y*sc1-sq*.12*sc1;model.rotation.y+=spinY+A.ly*.55+shake;model.rotation.z+=A.ln*.22;
  }
  const ro=new ResizeObserver(()=>api.size());ro.observe(wrap);api.size();
  SD=api;return api;
@@ -1829,7 +1841,7 @@ function memory3d(wrap,L){
 /* ---------- Knikkerregen (3D) ---------- */
 const PLING=['Nieuw filmpje!','3 berichtjes','Kom terug!','Wie is online?','Like mij!','Pling!'];
 function vanger3d(wrap,L){
- let XR=3.4,S=null,dead=false,round=0,st='ready',time=0,score=0,dist=0,daze=0,quiet=0,spawnT=0,tx=0,x=0,lastHud=-1;
+ let yawS=0,XR=3.4,S=null,dead=false,round=0,st='ready',time=0,score=0,dist=0,daze=0,quiet=0,spawnT=0,tx=0,x=0,lastHud=-1;
  const items=[],keys={};
  S=stage(wrap,{bg:0x8a5cf0,fov:42,frame,onFail:L.onFail,resize:fit});if(!S)return null;
  const {sc,cm}=S;
@@ -1877,9 +1889,9 @@ function vanger3d(wrap,L){
   for(const c of clouds){c.position.x+=dt*.25;if(c.position.x>11)c.position.x=-11}
   // bewegen
   const kx=(keys.r?1:0)-(keys.l?1:0);if(kx)tx=Math.max(-XR,Math.min(XR,tx+kx*dt*7));
-  const sp=daze>0?2.2:11;x+=(tx-x)*(1-Math.exp(-sp*dt));
+  const vmax=daze>0?2.2:6.5,dxx=tx-x;x+=Math.sign(dxx)*Math.min(Math.abs(dxx),Math.min(vmax,Math.abs(dxx)*7)*dt);
   const mo=S.moniObj();const vx=(tx-x);
-  if(mo){mo.position.x=x;mo.rotation.y=Math.max(-.6,Math.min(.6,vx*.3));mo.rotation.z=daze>0?Math.sin(t*9)*.06:0}
+  if(mo){mo.position.x=x;yawS+=(Math.max(-.7,Math.min(.7,vx*.35))-yawS)*(1-Math.exp(-6*dt));mo.rotation.y=yawS;mo.rotation.z=daze>0?Math.sin(t*9)*.06:0}
   S.walk(Math.min(1,Math.abs(vx)*.9));
   {let best=null;for(const it of items){if(it.kind=='pling'&&quiet>0)continue;if(!best||it.m.position.y<best.m.position.y)best=it}S.look(best&&best.m.position.y>1.6?best.m.position:null)}
   jar.position.x=x;jar.rotation.z=daze>0?Math.sin(t*12)*.2:0;
