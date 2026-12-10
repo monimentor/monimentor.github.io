@@ -217,6 +217,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://monimentor.com/pers</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/pers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/pers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/pers"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://monimentor.com/en/pers</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/pers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/pers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monimentor.com/pers"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://monimentor.com/downloads</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://monimentor.com/downloads"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://monimentor.com/en/downloads"/>
