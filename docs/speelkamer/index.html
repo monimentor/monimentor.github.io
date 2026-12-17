@@ -48,6 +48,8 @@ window.klaroConfig={
  var w=window,ios=!!(w.webkit&&w.webkit.messageHandlers&&w.webkit.messageHandlers.assignMember),android=!!w.AndroidBridge;
  if(!ios&&!android)return;
  document.documentElement.classList.add('in-app');
+ /* De app toont de pagina tot onder de statusbalk en de thuisbalk: met viewport-fit=cover kloppen de safe-area-marges (zoals in my) */
+ var vp=document.querySelector('meta[name=viewport]');if(vp)vp.content+=', viewport-fit=cover';
  w.terugNaarApp=function(){location.href=android?'http://localhost/world/index.html':'moni://world/index.html'};
 })();
 </script>
@@ -69,11 +71,16 @@ window.klaroConfig={
 .klaro .cookie-notice a,.klaro .cookie-modal a{color:#a67de5}
 .klaro .cookie-notice a:hover,.klaro .cookie-modal a:hover{color:#cea2ff}
 .klaro .context-notice,.klaro .cookie-notice .cn-learn-more{color:rgba(255,255,255,.5)}
-/* Terugknop naar de app: alleen zichtbaar als de pagina in de app draait (class in-app) */
-nav .apphome{display:none}
-.in-app nav .apphome{display:inline-flex;margin:0;min-height:44px;font-size:16px;padding:0 18px}
+/* Onderbalk met de Moni-knop, zoals BottomTabBar.vue in my: alleen zichtbaar als de pagina in de app draait (class in-app).
+   Onder de spelvensters (z-index 15 en 20), boven de bovenbalk (5). */
+.appbar{display:none}
+.in-app .appbar{display:block;position:fixed;inset-inline:0;bottom:0;z-index:12;background:rgba(31,31,31,.95);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-top:1px solid rgba(255,255,255,.1);padding:6px 8px max(12px,env(safe-area-inset-bottom))}
+.appbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:100%;max-width:120px;margin:0 auto;padding:6px 0;border:0;border-radius:12px;background:none;color:rgba(255,255,255,.65);font:600 11px/1 Nunito,system-ui,sans-serif;transition:background .15s,color .15s}
+.appbar button:active{background:rgba(255,255,255,.1);color:#fff}
+.monisil{width:20px;height:20px;opacity:.8;background:currentColor;-webkit-mask:url(moni-silhouette.png) center/contain no-repeat;mask:url(moni-silhouette.png) center/contain no-repeat}
+.in-app body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+.in-app nav{padding-top:max(14px,env(safe-area-inset-top))}
 .in-app .sitelink{display:none}
-.monisil{width:20px;height:20px;background:currentColor;-webkit-mask:url(moni-silhouette.png) center/contain no-repeat;mask:url(moni-silhouette.png) center/contain no-repeat}
 /* Klaro's schakelaar heet .round, net als onze spelknoppen: die maten hier terugzetten */
 .klaro .cm-list-label .slider.round{height:auto;box-shadow:none;font-size:inherit;color:inherit}
 .klaro .cm-list-label .slider.round:active{transform:none}
@@ -297,7 +304,6 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 </svg>
 
 <nav>
- <button type="button" class="cta cta2 apphome" onclick="terugNaarApp()" aria-label="Terug naar Moni's wereld"><span class="monisil" aria-hidden="true"></span>Terug naar de app</button>
  <a class="logo" href="#top"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><use href="#marble" style="color:var(--coral)"/></svg>Moni's speelkamer</a>
 </nav>
 
@@ -334,6 +340,8 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 
 
 <footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we bezoeken met Google Analytics, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
+
+<div class="appbar" role="navigation" aria-label="App"><button type="button" onclick="terugNaarApp()" aria-label="Terug naar Moni's wereld"><span class="monisil" aria-hidden="true"></span>Moni</button></div>
 
 <div class="world" id="world" role="dialog" aria-modal="true" aria-label="De Moni-wereld">
  <div class="wload" id="wload">Moni wordt nog wakker…</div>
