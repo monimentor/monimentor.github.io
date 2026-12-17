@@ -40,6 +40,17 @@ window.klaroConfig={
 };
 </script>
 <script defer src="vendor/klaro/klaro.js"></script>
+<script>
+/* Vanuit de app: dezelfde terugweg als goToWorld() in monimentor-ui (apps/my/src/composables/useNativeBridge.ts).
+   Alleen de app-eigen koppelingen tellen, niet het browsertype: dat lijkt ook op de ingebouwde browser van WhatsApp en Instagram.
+   iOS (MoniWorld.swift) zet de message handler 'assignMember' op elke pagina, Android (MoniWebView.kt) zet 'AndroidBridge'. */
+(function(){
+ var w=window,ios=!!(w.webkit&&w.webkit.messageHandlers&&w.webkit.messageHandlers.assignMember),android=!!w.AndroidBridge;
+ if(!ios&&!android)return;
+ document.documentElement.classList.add('in-app');
+ w.terugNaarApp=function(){location.href=android?'http://localhost/world/index.html':'moni://world/index.html'};
+})();
+</script>
 <style>
 /* Klaro in Monimentor-stijl, gelijk aan src/klaro-overrides.css */
 .klaro{--font-family:'Nunito',system-ui,sans-serif}
@@ -58,6 +69,11 @@ window.klaroConfig={
 .klaro .cookie-notice a,.klaro .cookie-modal a{color:#a67de5}
 .klaro .cookie-notice a:hover,.klaro .cookie-modal a:hover{color:#cea2ff}
 .klaro .context-notice,.klaro .cookie-notice .cn-learn-more{color:rgba(255,255,255,.5)}
+/* Terugknop naar de app: alleen zichtbaar als de pagina in de app draait (class in-app) */
+nav .apphome{display:none}
+.in-app nav .apphome{display:inline-flex;margin:0;min-height:44px;font-size:16px;padding:0 18px}
+.in-app .sitelink{display:none}
+.monisil{width:20px;height:20px;background:currentColor;-webkit-mask:url(moni-silhouette.png) center/contain no-repeat;mask:url(moni-silhouette.png) center/contain no-repeat}
 /* Klaro's schakelaar heet .round, net als onze spelknoppen: die maten hier terugzetten */
 .klaro .cm-list-label .slider.round{height:auto;box-shadow:none;font-size:inherit;color:inherit}
 .klaro .cm-list-label .slider.round:active{transform:none}
@@ -281,6 +297,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 </svg>
 
 <nav>
+ <button type="button" class="cta cta2 apphome" onclick="terugNaarApp()" aria-label="Terug naar Moni's wereld"><span class="monisil" aria-hidden="true"></span>Terug naar de app</button>
  <a class="logo" href="#top"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><use href="#marble" style="color:var(--coral)"/></svg>Moni's speelkamer</a>
 </nav>
 
@@ -316,7 +333,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 </section>
 
 
-<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we bezoeken met Google Analytics, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
+<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we bezoeken met Google Analytics, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
 
 <div class="world" id="world" role="dialog" aria-modal="true" aria-label="De Moni-wereld">
  <div class="wload" id="wload">Moni wordt nog wakker…</div>
