@@ -5,13 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moni's speelkamer</title>
 <script>
-/* Google Analytics in cookieloze stand: toestemming staat vast op 'geweigerd', dus er worden geen cookies gezet of gelezen */
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
-gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'denied',personalization_storage:'denied'});
-gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false);
-gtag('js',new Date());gtag('config','G-SQ23VQQ0C1',{allow_google_signals:false,allow_ad_personalization_signals:false});
+/* Cookiebanner (Klaro) zoals op de rest van monimentor.com: Google Analytics laadt pas na toestemming.
+   Zelfde cookienaam 'klaro' als src/klaro-config.ts, dus wie op de site al koos, krijgt hier geen banner meer. */
+window.klaroConfig={
+ elementID:'klaro',storageMethod:'cookie',cookieName:'klaro',cookieExpiresAfterDays:365,
+ default:false,mustConsent:false,acceptAll:true,hideDeclineAll:false,hideLearnMore:false,lang:'nl',
+ translations:{nl:{
+  consentModal:{title:'Cookie Voorkeuren',description:'Op monimentor.com gebruiken we cookies om de website te verbeteren. Hieronder kun je je voorkeuren aangeven.'},
+  consentNotice:{title:'Cookie Voorkeuren',description:'Wij gebruiken cookies voor het analyseren van websitebezoek. Je kunt hieronder kiezen welke cookies je wilt toestaan.',changeDescription:'Er zijn wijzigingen sinds je laatste bezoek, werk je voorkeuren bij.',learnMore:'Meer informatie'},
+  ok:'Accepteren',decline:'Weigeren',save:'Opslaan',acceptAll:'Alles accepteren',declineAll:'Alles weigeren',close:'Sluiten',
+  googleAnalytics:{description:'Verzamelt geanonimiseerde statistieken over hoe bezoekers de website gebruiken.'},
+  purposes:{analytics:'Statistieken'}}},
+ services:[{
+  name:'googleAnalytics',default:false,title:'Google Analytics',purposes:['analytics'],
+  cookies:[[/^_ga/i,'/'],[/^_gid/i,'/'],[/^_gat/i,'/']],
+  onAccept:function(){
+   var GA_ID='G-SQ23VQQ0C1',h=location.hostname;
+   if(/localhost|127\.0\.0\.1|192\.168/.test(h))return;
+   window.dataLayer=window.dataLayer||[];
+   if(typeof window.gtag!=='function')window.gtag=function(){dataLayer.push(arguments)};
+   gtag('js',new Date());
+   gtag('config',GA_ID,{anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false});
+   if(!document.querySelector('script[src*="'+GA_ID+'"]')){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s)}
+  },
+  onDecline:function(){
+   var d=location.hostname;
+   ['_ga','_gid','_gat'].forEach(function(n){
+    document.cookie=n+'=; Max-Age=-99999999; Path=/; Domain='+d;
+    document.cookie=n+'=; Max-Age=-99999999; Path=/';
+    if(d.indexOf('.')>-1)document.cookie=n+'=; Max-Age=-99999999; Path=/; Domain=.'+d.slice(d.indexOf('.')+1);
+   });
+  }
+ }]
+};
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SQ23VQQ0C1"></script>
+<script defer src="vendor/klaro/klaro.js"></script>
+<style>
+/* Klaro in Monimentor-stijl, gelijk aan src/klaro-overrides.css */
+.klaro{--font-family:'Nunito',system-ui,sans-serif}
+.klaro .cookie-notice{background:rgba(31,27,78,.95)!important;backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.15);z-index:999999!important}
+.klaro .cookie-notice .cn-body{z-index:1000000!important}
+.klaro .cookie-notice .cn-body p{color:rgba(255,255,255,.7)}
+.klaro .cookie-notice .cm-btn,.klaro .cookie-modal .cm-btn{border-radius:9999px;font-weight:600;padding:.5rem 1.25rem;transition:all .2s}
+.klaro .cookie-notice .cm-btn.cm-btn-success,.klaro .cookie-modal .cm-btn.cm-btn-success{background:linear-gradient(135deg,#6521c8,#a67de5)!important;border:none;color:#fff}
+.klaro .cookie-notice .cm-btn.cm-btn-success:hover,.klaro .cookie-modal .cm-btn.cm-btn-success:hover{background:linear-gradient(135deg,#7a3dd4,#b594eb)!important}
+.klaro .cookie-notice .cm-btn.cm-btn-danger,.klaro .cookie-modal .cm-btn.cm-btn-danger,.klaro .cookie-notice .cm-btn.cm-btn-info,.klaro .cookie-modal .cm-btn.cm-btn-info{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.8)}
+.klaro .cookie-notice .cm-btn.cm-btn-danger:hover,.klaro .cookie-modal .cm-btn.cm-btn-danger:hover,.klaro .cookie-notice .cm-btn.cm-btn-info:hover,.klaro .cookie-modal .cm-btn.cm-btn-info:hover{background:rgba(255,255,255,.2)!important;color:#fff}
+.klaro .cookie-modal .cm-modal{background:rgba(31,27,78,.98)!important;backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.15);border-radius:1rem;color:#fff}
+.klaro .cookie-modal .cm-modal h1,.klaro .cookie-modal .cm-modal h2{color:#fff;font-family:'Nunito',sans-serif}
+.klaro .cookie-modal .cm-modal p,.klaro .cookie-modal .cm-modal .cm-list-description{color:rgba(255,255,255,.7)}
+.klaro .cookie-modal .cm-list-input:checked + .cm-list-label .slider{background:#6521c8!important}
+.klaro .cookie-notice a,.klaro .cookie-modal a{color:#a67de5}
+.klaro .cookie-notice a:hover,.klaro .cookie-modal a:hover{color:#cea2ff}
+.klaro .context-notice,.klaro .cookie-notice .cn-learn-more{color:rgba(255,255,255,.5)}
+/* Klaro's schakelaar heet .round, net als onze spelknoppen: die maten hier terugzetten */
+.klaro .cm-list-label .slider.round{height:auto;box-shadow:none;font-size:inherit;color:inherit}
+.klaro .cm-list-label .slider.round:active{transform:none}
+</style>
 <link rel="icon" href="/favicon-48x48.png">
 <style>
 @font-face{font-family:Fredoka;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/fredoka-latin-500-normal.woff2) format('woff2')}
@@ -266,7 +316,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 </section>
 
 
-<footer><p class="privnote"><b>Privacy en cookies.</b> De speelkamer draait in gezinsvriendelijke modus: er worden geen cookies geplaatst en er zijn geen advertenties. We tellen bezoeken anoniem met Google Analytics, zonder cookies en zonder iets te personaliseren. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
+<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we bezoeken met Google Analytics, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
 
 <div class="world" id="world" role="dialog" aria-modal="true" aria-label="De Moni-wereld">
  <div class="wload" id="wload">Moni wordt nog wakker…</div>
