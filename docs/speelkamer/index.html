@@ -364,7 +364,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 </section>
 
 
-<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we bezoeken met Google Analytics, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
+<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we met Google Analytics bezoeken, welke spellen gespeeld worden en hoe lang, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink" style="color:inherit">← monimentor.com</a><span>Moni © Monimentor</span></footer>
 
 <div class="appbar" role="navigation" aria-label="App"><button type="button" onclick="terugNaarApp()" aria-label="Terug naar Moni's wereld"><span class="monisil" aria-hidden="true"></span>Moni</button></div>
 
@@ -437,8 +437,21 @@ const beep=(f,ms=160)=>{try{ac=ac||new (window.AudioContext||window.webkitAudioC
 const modal=$('#modal'),stage=$('#stage');
 let cleanup=null,current=null,playSec=0,limit=100,tick=null;
 const updPot=()=>fillPot();fillPot();
+/* Statistiek (alleen na toestemming): welk spel, en hoe lang het open en in beeld was. Een volgend level of 'Opnieuw' telt niet als nieuw spel. */
+let gemeten=null;
+const meet=(naam,data)=>{try{window.gtag?.('event',naam,data)}catch(e){}};
+const speelMs=()=>gemeten.ms+(gemeten.sinds?performance.now()-gemeten.sinds:0);
+function spelStart(id){
+ if(gemeten?.spel==id)return;
+ spelEinde();if(!window.gtag)return;
+ gemeten={spel:id,ms:0,sinds:document.hidden?0:performance.now()};
+ meet('spel_start',{spel:id});
+}
+function spelEinde(){if(!gemeten)return;const d={spel:gemeten.spel,speelduur_sec:Math.round(speelMs()/1000)};gemeten=null;meet('spel_einde',d)}
+document.addEventListener('visibilitychange',()=>{if(gemeten){gemeten.ms=speelMs();gemeten.sinds=document.hidden?0:performance.now()}});
+addEventListener('pagehide',spelEinde);
 function openGame(id){
- try{window.gtag?.('event','spel_start',{spel:id})}catch(e){}
+ spelStart(id);
  window.Moni?.place($('#gameSlot'),'idle');
  if(cleanup)cleanup();cleanup=null;current=id;
  const g=games.find(x=>x.id==id);$('#mTitle').textContent=g.t;
@@ -456,7 +469,7 @@ function gentle(){
  d.onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;if(b.dataset.g=='stop'){window.Moni?.closeWorld?.();if(modal.classList.contains('open'))closeGame()}d.classList.remove('in');setTimeout(()=>d.remove(),300)};
 }
 function showPause(){current=modal.classList.contains('open')?current:null;$('#mTitle').textContent='Pauze';modal.classList.add('open');document.body.style.overflow='hidden';pauseScreen()}
-function closeGame(){window.Moni?.home();if(cleanup)cleanup();cleanup=null;if(window.Moni?.worldOpen?.())startTick();else clearInterval(tick);modal.classList.remove('open');document.body.style.overflow='';stage.innerHTML=''}
+function closeGame(){spelEinde();window.Moni?.home();if(cleanup)cleanup();cleanup=null;if(window.Moni?.worldOpen?.())startTick();else clearInterval(tick);modal.classList.remove('open');document.body.style.overflow='';stage.innerHTML=''}
 function pauseScreen(){
  clearInterval(tick);
  stage.innerHTML=`<div class="pause"><div class="pslot" id="pauseSlot"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#marble" style="color:#ffc23c"/></svg></div><h3>Je knikkerpot is vol!</h3><p>Moni slaapt bijna. Even bewegen, iets drinken of naar buiten?</p><div class="row"><button class="cta" id="pStop">Ik stop even</button><button class="btn" id="pMore">Nog 10 knikkers <small style="display:block;font-size:12px;opacity:.8">donkere, van morgen</small></button></div></div>`;
