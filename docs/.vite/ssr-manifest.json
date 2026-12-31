@@ -13,250 +13,255 @@
   ],
   "\u0000vite/modulepreload-polyfill.js": [],
   "\u0000vite/preload-helper.js": [],
+  "../../../../../google-play-badge.png": [
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
+  ],
   "../../../../../images/monimentor-cloudsurfers-boardgame.webp": [
-    "./assets/CloudSurfersPage-C78_suDt.js"
+    "./assets/CloudSurfersPage-DO7ZNOiX.js"
   ],
   "../../../../../images/monimentor-family-playing-cloudsurfers.webp": [
-    "./assets/CloudSurfersPage-C78_suDt.js"
+    "./assets/CloudSurfersPage-DO7ZNOiX.js"
   ],
   "../monimentor-ui/node_modules/@intlify/core-base/dist/core-base.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@intlify/message-compiler/dist/message-compiler.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@intlify/shared/dist/shared.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/api/api.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/api/app.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/api/component.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/api/context.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/api/hooks.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/api/index.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/api/util.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/const.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/env.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/index.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/plugin.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/proxy.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/@vue/devtools-api/lib/esm/time.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/node_modules/vue-i18n/dist/vue-i18n.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue": [
-    "./assets/Button-BZ0T8mH4.js"
+    "./assets/Button-BiOQt7Px.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Button-BZ0T8mH4.js"
+    "./assets/Button-BiOQt7Px.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=style&index=0&scoped=51823b0c&lang.css": [
-    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-30CkzJfp.js",
+    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-_lp8XgJN.js",
     "./assets/GlassCard-CmDkunod.css"
   ],
   "../monimentor-ui/packages/components/src/base/GlassCard.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-30CkzJfp.js",
+    "./assets/GlassCard.vue_vue_type_script_setup_true_lang-_lp8XgJN.js",
     "./assets/GlassCard-CmDkunod.css"
   ],
   "../monimentor-world/node_modules/@dimforge/rapier3d-compat/rapier.es.js": [
     "./assets/three-vendor-DgiBkGqD.js"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/carrier.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/currentScopes.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/debug-build.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/defaultScopes.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/exports.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/scope.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/session.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/is.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/merge.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/misc.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/object.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/string.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/time.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/version.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/gsap/CSSPlugin.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/gsap/gsap-core.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/gsap/index.js": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
@@ -293,280 +298,280 @@
     "./assets/three-vendor-DgiBkGqD.js"
   ],
   "../monimentor-world/src/assets/fonts/Poppins-Bold.ttf?url": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/cloudsurfers/activityLook.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/cloudsurfers/game.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/cloudsurfers/timerSound.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/lib/index.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/services/challengeStanding.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/services/jarState.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/services/worldSync.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/sound/voices.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/sound/worldSound.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/adaptiveResolution.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/attachLooseBones.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/brandFont.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/cameraFlight.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createArena.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createChallengeIsland.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createChristmasHat.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createCloudsurfersBoard.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createCloudsurfersIsland.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createColumn.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createConfetti.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createCountdownCalendar.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createGameController.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createJar.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createJarLabel.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createJarSwitchButton.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createMoni.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createNameLetters.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createOrb.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createPlatform.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createPlatformOverflow.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createPodium.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createRocket.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSaucer.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSky.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSmoke.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSnow.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createTelescope.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createTv.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/fixedTimestep.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
@@ -576,154 +581,154 @@
     "./assets/poppins-bold.typeface-Ccvz4u5D.js"
   ],
   "../monimentor-world/src/three-objects/islandLook.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/jarShape.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/jarView.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/Moni.glb?url": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/platform_overflow.glb?url": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/rocket.glb?url": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/telescope.glb?url": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniAnimationManager.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniBlinkController.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniIdleBreakController.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniWorld.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/orbInstances.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/orbManager.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/paintedGeometry.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/physicsInit.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/platformShape.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/random.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/timeOfDay.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/tvPicture.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/useRocketController.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/visibilityRules.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/worldLights.ts": [
-    "./assets/index-BCPuKWwW.js",
+    "./assets/index-9jxxE-I3.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
@@ -731,20 +736,20 @@
   ],
   "index.html": [],
   "node_modules/@heroicons/vue/24/outline/esm/AcademicCapIcon.js": [
-    "./assets/AcademicCapIcon-BAOBmfGm.js"
+    "./assets/AcademicCapIcon-CCU5PTPb.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowDownTrayIcon.js": [
-    "./assets/ArrowDownTrayIcon-BRPyeQGp.js"
+    "./assets/ArrowDownTrayIcon-wKFOG7Ut.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowRightIcon.js": [
-    "./assets/ArrowRightIcon-DV3Pb5cg.js"
+    "./assets/ArrowRightIcon-BYQA-tGM.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ArrowTopRightOnSquareIcon.js": [
-    "./assets/ArrowTopRightOnSquareIcon-HlCp3KER.js"
+    "./assets/ArrowTopRightOnSquareIcon-BYz31i5S.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BoltIcon.js": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -760,31 +765,31 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BookOpenIcon.js": [
-    "./assets/BookOpenIcon-CTpQR6XU.js"
+    "./assets/BookOpenIcon-CbQs0gBf.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BuildingLibraryIcon.js": [
-    "./assets/BuildingLibraryIcon-OvsjSXu6.js"
+    "./assets/BuildingLibraryIcon-H8upOOi9.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChatBubbleBottomCenterTextIcon.js": [
-    "./assets/MediacoachPage-B1hJs6YL.js"
+    "./assets/MediacoachPage-CcENCzez.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CheckCircleIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-HZylMuEW.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Dlbt-aZk.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CheckIcon.js": [
-    "./assets/PersPage-BDJxWAPx.js"
+    "./assets/PersPage-DpVONYZb.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChevronRightIcon.js": [
-    "./assets/InstagramPage-B36S5bks.js"
+    "./assets/InstagramPage-Ch7GvOWx.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ClipboardDocumentCheckIcon.js": [
-    "./assets/ClipboardDocumentCheckIcon-CQS8ctWS.js"
+    "./assets/ClipboardDocumentCheckIcon-DUyPFToW.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ClipboardDocumentIcon.js": [
-    "./assets/PersPage-BDJxWAPx.js"
+    "./assets/PersPage-DpVONYZb.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CurrencyEuroIcon.js": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -793,26 +798,27 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/DevicePhoneMobileIcon.js": [
-    "./assets/DevicePhoneMobileIcon-Bc9ANVsj.js"
+    "./assets/DevicePhoneMobileIcon-C6jXjZDI.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/DocumentArrowDownIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-HZylMuEW.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Dlbt-aZk.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/EnvelopeIcon.js": [
-    "./assets/EnvelopeIcon-BvgU58TG.js"
+    "./assets/EnvelopeIcon-B_VP6iy2.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/HeartIcon.js": [
-    "./assets/HeartIcon-BS6KWUce.js"
+    "./assets/HeartIcon-DjYwlT_s.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/MoonIcon.js": [
-    "./assets/JGZPage-u2t7Duc6.js"
+    "./assets/JGZPage-zQ9N9r_1.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/PhoneIcon.js": [
-    "./assets/BlogPostPage-BcXTwk9Y.js",
-    "./assets/BlogPostPage-CGdK4y-A.css"
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ScaleIcon.js": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -821,17 +827,17 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ShieldCheckIcon.js": [
-    "./assets/ShieldCheckIcon-MjEj1teU.js"
+    "./assets/ShieldCheckIcon-CN38kEv7.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/SparklesIcon.js": [
-    "./assets/SparklesIcon-ihCZh0Se.js"
+    "./assets/SparklesIcon-C6-t2SWF.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/UserCircleIcon.js": [],
   "node_modules/@heroicons/vue/24/outline/esm/UserGroupIcon.js": [
-    "./assets/UserGroupIcon-CEEBf-9k.js"
+    "./assets/UserGroupIcon-3jlhXI-n.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/UsersIcon.js": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -840,16 +846,16 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/XMarkIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-HZylMuEW.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Dlbt-aZk.js"
   ],
   "node_modules/@intlify/core-base/dist/core-base.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@intlify/message-compiler/dist/message-compiler.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@intlify/shared/dist/shared.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@sentry/browser-utils/build/esm/debug-build.js": [],
   "node_modules/@sentry/browser-utils/build/esm/getNativeImplementation.js": [],
@@ -1135,382 +1141,382 @@
   "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/weakRef.js": [],
   "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/worldwide.js": [],
   "node_modules/@unhead/dom/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@unhead/shared/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@unhead/ssr/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/api/api.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/api/app.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/api/component.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/api/context.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/api/hooks.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/api/index.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/api/util.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/const.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/env.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/index.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/plugin.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/proxy.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/devtools-api/lib/esm/time.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/reactivity/dist/reactivity.esm-bundler.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/runtime-core/dist/runtime-core.esm-bundler.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/runtime-dom/dist/runtime-dom.esm-bundler.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vue/shared/dist/shared.esm-bundler.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/node_modules/@unhead/vue/dist/components.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/node_modules/@unhead/vue/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/node_modules/@unhead/vue/dist/polyfill.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/node_modules/@unhead/vue/dist/shared/vue.-sixQ7xP.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/node_modules/@unhead/vue/dist/shared/vue.ziyDaVMR.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/node_modules/hookable/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/@vueuse/head/node_modules/unhead/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/fuse.js/dist/fuse.mjs": [
-    "./assets/FAQPage-ClUAYiPo.js"
+    "./assets/FAQPage-Z6zBhkbJ.js"
   ],
   "node_modules/hookable/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/klaro/dist/klaro.js": [
     "./assets/klaro-CZluPq7x.js"
   ],
   "node_modules/linkify-it/index.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/linkify-it/lib/re.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/common/html_blocks.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/common/html_re.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/common/utils.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/helpers/index.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/helpers/parse_link_destination.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/helpers/parse_link_label.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/helpers/parse_link_title.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/index.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/parser_block.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/parser_core.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/parser_inline.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/presets/commonmark.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/presets/default.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/presets/zero.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/renderer.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/ruler.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/blockquote.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/code.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/fence.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/heading.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/hr.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/html_block.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/lheading.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/list.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/paragraph.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/reference.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/state_block.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_block/table.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/block.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/inline.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/linkify.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/normalize.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/replacements.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/smartquotes.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/state_core.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_core/text_join.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/autolink.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/backticks.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/balance_pairs.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/emphasis.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/entity.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/escape.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/fragments_join.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/html_inline.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/image.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/link.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/linkify.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/newline.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/state_inline.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/strikethrough.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/text.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/lib/token.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/decode.js": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/decode_codepoint.js": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/generated/decode-data-html.js": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/generated/decode-data-xml.js": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/mdurl/index.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/mdurl/lib/decode.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/mdurl/lib/encode.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/mdurl/lib/format.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/mdurl/lib/parse.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/packrup/dist/index.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/punycode.js/punycode.es6.js": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/uc.micro/categories/Cc/regex.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/uc.micro/categories/Cf/regex.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/uc.micro/categories/P/regex.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/uc.micro/categories/S/regex.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/uc.micro/categories/Z/regex.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/uc.micro/index.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/uc.micro/properties/Any/regex.mjs": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "node_modules/vite-ssg/dist/index.mjs": [],
   "node_modules/vite-ssg/dist/shared/vite-ssg.C6pK7rvr.mjs": [],
   "node_modules/vite-ssg/dist/shared/vite-ssg.ETIvV-80.mjs": [],
   "node_modules/vite-ssg/node_modules/@unhead/vue/dist/client.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/@unhead/vue/dist/server.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/@unhead/vue/dist/shared/vue.BM998iwd.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/@unhead/vue/dist/shared/vue.Cr7xSEtD.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/@unhead/vue/dist/shared/vue.N9zWjxoK.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/client.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/parser.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/plugins.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/server.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.B3VbJo7Y.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.BYvz9V1x.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.CaI5ZD4O.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.CbpEuj3y.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.D4vSFytZ.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.DQc16pHI.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.TxTMM7cM.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/shared/unhead.yem5I2v_.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vite-ssg/node_modules/unhead/dist/utils.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vue-i18n/dist/vue-i18n.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vue-router/dist/devtools-EWN81iOl.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vue-router/dist/vue-router.mjs": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/vue/dist/vue.runtime.esm-bundler.js": [
-    "./assets/vue-vendor-dBKvp3QA.js"
+    "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "src/App.vue?vue&type=script&setup=true&lang.ts": [],
   "src/App.vue?vue&type=style&index=0&lang.css": [],
@@ -1525,7 +1531,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/about-family-living.avif": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1534,7 +1540,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-living.webp": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1543,7 +1549,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.avif": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1552,7 +1558,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.webp": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1561,7 +1567,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/familie.png": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1570,7 +1576,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/image-partners.webp": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1578,9 +1584,14 @@
     "./assets/about-family-living-Ck9pU4zc.avif",
     "./assets/image-partners-D2LUc1La.webp"
   ],
+  "src/assets/images/moni-downloadblok.webp": [
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
+  ],
   "src/assets/images/monimentor-family.avif": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1596,8 +1607,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-family.webp": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1613,7 +1624,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-team.webp": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1622,8 +1633,8 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/screenshots/appstore-download.avif": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1639,8 +1650,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/appstore-download.webp": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1656,8 +1667,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.avif": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1673,8 +1684,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.webp": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1690,8 +1701,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.avif": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1707,8 +1718,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.webp": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1724,8 +1735,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.avif": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1741,8 +1752,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.webp": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1758,8 +1769,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.avif": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1775,8 +1786,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.webp": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1804,7 +1815,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/webp/familie.avif": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1813,7 +1824,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/webp/familie.webp": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1822,7 +1833,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_Zelfstandig.svg": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1831,7 +1842,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_connectie.svg": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1840,7 +1851,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_toekomst.svg": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1849,8 +1860,8 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/videos/monimentor-ouder.mp4": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1866,19 +1877,36 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/ActiviteitenAanmeldForm.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-BcXTwk9Y.js",
-    "./assets/BlogPostPage-CGdK4y-A.css"
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/components/AppleAppStoreButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/AppleAppStoreButton.vue_vue_type_script_setup_true_lang-CEort0o_.js"
+    "./assets/AppleAppStoreButton.vue_vue_type_script_setup_true_lang-DMZjgrKx.js"
+  ],
+  "src/components/ArticleAppBlock.vue": [
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
+  ],
+  "src/components/ArticleAppBlock.vue?vue&type=script&setup=true&lang.ts": [
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
+  ],
+  "src/components/ArticleAppBlock.vue?vue&type=style&index=0&scoped=d703ed4d&lang.css": [
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/components/BlogShareBar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-BcXTwk9Y.js",
-    "./assets/BlogPostPage-CGdK4y-A.css"
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/components/DeviceVideoFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1894,27 +1922,27 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/DownloadButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-CaZDsVib.js"
+    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-CAZzGzZj.js"
   ],
   "src/components/DownloadModal.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-HZylMuEW.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Dlbt-aZk.js"
   ],
   "src/components/FAQItem.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-ClUAYiPo.js"
+    "./assets/FAQPage-Z6zBhkbJ.js"
   ],
   "src/components/Footer.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-DybZj-bW.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-Bz62Xn88.js"
   ],
   "src/components/GooglePlayButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-CO-A5P76.js"
+    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-Bn2YQl8X.js"
   ],
   "src/components/GooglePlayIcon.vue": [
-    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-CO-A5P76.js"
+    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-Bn2YQl8X.js"
   ],
   "src/components/LanguageSwitcher.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/MoniScene.vue": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1930,8 +1958,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1947,8 +1975,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=style&index=0&scoped=debb8b9f&lang.css": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1965,8 +1993,8 @@
   ],
   "src/components/NavigationHeader.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/PhoneScreenshotFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1982,8 +2010,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -1999,8 +2027,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2016,8 +2044,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=style&index=0&scoped=ec420967&lang.css": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2033,8 +2061,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2050,8 +2078,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2066,9 +2094,9 @@
     "./assets/appstore-download-EjIN3eJ6.webp",
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
-  "src/components/RotatingQuotes.vue?vue&type=style&index=0&scoped=a690c0d2&lang.css": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+  "src/components/RotatingQuotes.vue?vue&type=style&index=0&scoped=81c0f487&lang.css": [
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2084,8 +2112,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/SectionSidebar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2102,120 +2130,211 @@
   ],
   "src/components/SiteLogo.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/WaveSection.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/WaveSection.vue_vue_type_script_setup_true_lang-C4QzkbWA.js"
+    "./assets/WaveSection.vue_vue_type_script_setup_true_lang-Bm9oY5G9.js"
   ],
+  "src/config/ab-test.ts": [],
   "src/config/founders.ts": [],
   "src/config/pricing.ts": [],
   "src/data/blog/authors.ts": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/index.ts": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/alternatief-voor-family-link.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/alternatief-voor-family-link.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/bereikbaar-zonder-smartphone.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/bereikbaar-zonder-smartphone.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/de-digitale-speeltuin-begeleiding-boven-verbod.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/de-digitale-speeltuin-begeleiding-boven-verbod.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/de-eu-kids-act-waarom-deze-wet-jou-als-ouder-ontlast.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/de-eu-kids-act-waarom-deze-wet-jou-als-ouder-ontlast.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/de-whatsapp-klasgroep-op-de-basisschool.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/de-whatsapp-klasgroep-op-de-basisschool.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-makkelijker-doe-mee-aan-deze-mediawijsheidweek.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-makkelijker-doe-mee-aan-deze-mediawijsheidweek.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-voor-de-eerste-telefoon.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-voor-de-eerste-telefoon.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/family-link-werkt-niet.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/family-link-werkt-niet.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/fortnite-leeftijd-8-10-jaar.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/fortnite-leeftijd-8-10-jaar.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/hoe-moni-gebaren-leert-en-jij-je-kind-digitaal-begeleidt.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/hoe-moni-gebaren-leert-en-jij-je-kind-digitaal-begeleidt.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/iedereen-heeft-het-verbonden-zonder-eigen-telefoon.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/iedereen-heeft-het-verbonden-zonder-eigen-telefoon.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/kind-boos-als-tablet-weg-moet-schermtijdstress.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/kind-boos-als-tablet-weg-moet-schermtijdstress.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/kind-en-chatgpt-ai-basisschool.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/kind-en-chatgpt-ai-basisschool.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/kind-verveelt-zich-ideeen-zonder-scherm.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/kind-verveelt-zich-ideeen-zonder-scherm.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/kleurwedstrijd-kleurplaat.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/kleurwedstrijd-kleurplaat.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/minecraft-leeftijd-kind.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/minecraft-leeftijd-kind.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/monitor-mediaopvoeding-2026-stoppen-met-schermen.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/monitor-mediaopvoeding-2026-stoppen-met-schermen.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/nintendo-switch-ouderlijk-toezicht.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/nintendo-switch-ouderlijk-toezicht.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/roblox-herken-de-valkuilen-en-stel-veilige-digitale-grenzen.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/roblox-herken-de-valkuilen-en-stel-veilige-digitale-grenzen.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-afspraken-voorbeeld.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-afspraken-voorbeeld.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/schermtijd-instellen-ipad-iphone-kinderen.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/schermtijd-instellen-ipad-iphone-kinderen.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-instellen-samsung-kind.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-instellen-samsung-kind.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-per-leeftijd-richtlijn.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-per-leeftijd-richtlijn.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-voor-het-slapen-kind.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/schermtijd-voor-het-slapen-kind.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/van-schermpaniek-naar-digitale-rust-zo-bouw-je-weerbaarheid.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/van-schermpaniek-naar-digitale-rust-zo-bouw-je-weerbaarheid.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/wanneer-een-eigen-telefoon-kabinetsrichtlijn-uitgelegd.en.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/posts/wanneer-een-eigen-telefoon-kabinetsrichtlijn-uitgelegd.nl.md?raw": [
-    "./assets/authors-B-kvPvp5.js"
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/whatsapp-kinderaccount-leeftijd.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/whatsapp-kinderaccount-leeftijd.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/youtube-shorts-uitzetten-kind.en.md?raw": [
+    "./assets/authors-CFII-yBU.js"
+  ],
+  "src/data/blog/posts/youtube-shorts-uitzetten-kind.nl.md?raw": [
+    "./assets/authors-CFII-yBU.js"
   ],
   "src/data/blog/slugs.ts": [],
   "src/data/downloads.ts": [
-    "./assets/DownloadsPage-BZrQFrU8.js"
+    "./assets/DownloadsPage-DxZVrMrt.js"
   ],
   "src/data/press-files.json": [
-    "./assets/PersPage-BDJxWAPx.js"
+    "./assets/PersPage-DpVONYZb.js"
   ],
   "src/data/press.json": [
-    "./assets/PersPage-BDJxWAPx.js"
+    "./assets/PersPage-DpVONYZb.js"
   ],
   "src/i18n/index.ts": [],
   "src/klaro-config.ts": [
-    "./assets/klaro-config-mwrV7dGz.js"
+    "./assets/klaro-config-BzYksW7H.js"
   ],
   "src/klaro-overrides.css": [],
   "src/locales/en.json": [],
   "src/locales/nl.json": [],
   "src/main.ts": [],
   "src/pages/AboutPage.vue": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2224,7 +2343,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/AboutPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/AboutPage-DX3mcezC.js",
+    "./assets/AboutPage-BxDeg-oE.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2233,50 +2352,53 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/BlogPage.vue": [
-    "./assets/BlogPage-DrZHGXwy.js"
+    "./assets/BlogPage-Bg_B_nfu.js"
   ],
   "src/pages/BlogPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPage-DrZHGXwy.js"
+    "./assets/BlogPage-Bg_B_nfu.js"
   ],
   "src/pages/BlogPostPage.vue": [
-    "./assets/BlogPostPage-BcXTwk9Y.js",
-    "./assets/BlogPostPage-CGdK4y-A.css"
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/pages/BlogPostPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-BcXTwk9Y.js",
-    "./assets/BlogPostPage-CGdK4y-A.css"
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/pages/BlogPostPage.vue?vue&type=style&index=0&lang.css": [
-    "./assets/BlogPostPage-BcXTwk9Y.js",
-    "./assets/BlogPostPage-CGdK4y-A.css"
+    "./assets/BlogPostPage-B03Vaui-.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/pages/CloudSurfersPage.vue": [
-    "./assets/CloudSurfersPage-C78_suDt.js"
+    "./assets/CloudSurfersPage-DO7ZNOiX.js"
   ],
   "src/pages/CloudSurfersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/CloudSurfersPage-C78_suDt.js"
+    "./assets/CloudSurfersPage-DO7ZNOiX.js"
   ],
   "src/pages/ContactPage.vue": [
-    "./assets/ContactPage-BR_AXJwm.js"
+    "./assets/ContactPage-BTab0MOT.js"
   ],
   "src/pages/ContactPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/ContactPage-BR_AXJwm.js"
+    "./assets/ContactPage-BTab0MOT.js"
   ],
   "src/pages/DownloadsPage.vue": [
-    "./assets/DownloadsPage-BZrQFrU8.js"
+    "./assets/DownloadsPage-DxZVrMrt.js"
   ],
   "src/pages/DownloadsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadsPage-BZrQFrU8.js"
+    "./assets/DownloadsPage-DxZVrMrt.js"
   ],
   "src/pages/FAQPage.vue": [
-    "./assets/FAQPage-ClUAYiPo.js"
+    "./assets/FAQPage-Z6zBhkbJ.js"
   ],
   "src/pages/FAQPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-ClUAYiPo.js"
+    "./assets/FAQPage-Z6zBhkbJ.js"
   ],
   "src/pages/HomePage.vue": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2292,8 +2414,8 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/HomePage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2309,61 +2431,61 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/InstagramPage.vue": [
-    "./assets/InstagramPage-B36S5bks.js"
+    "./assets/InstagramPage-Ch7GvOWx.js"
   ],
   "src/pages/InstagramPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/InstagramPage-B36S5bks.js"
+    "./assets/InstagramPage-Ch7GvOWx.js"
   ],
   "src/pages/JGZPage.vue": [
-    "./assets/JGZPage-u2t7Duc6.js"
+    "./assets/JGZPage-zQ9N9r_1.js"
   ],
   "src/pages/JGZPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/JGZPage-u2t7Duc6.js"
+    "./assets/JGZPage-zQ9N9r_1.js"
   ],
   "src/pages/KleurplaatPage.vue": [
-    "./assets/KleurplaatPage-BeqRdJUd.js"
+    "./assets/KleurplaatPage-CA6_jl0a.js"
   ],
   "src/pages/KleurplaatPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/KleurplaatPage-BeqRdJUd.js"
+    "./assets/KleurplaatPage-CA6_jl0a.js"
   ],
   "src/pages/MediacoachPage.vue": [
-    "./assets/MediacoachPage-B1hJs6YL.js"
+    "./assets/MediacoachPage-CcENCzez.js"
   ],
   "src/pages/MediacoachPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/MediacoachPage-B1hJs6YL.js"
+    "./assets/MediacoachPage-CcENCzez.js"
   ],
   "src/pages/NotFoundPage.vue": [
-    "./assets/NotFoundPage-BpHn-O6R.js"
+    "./assets/NotFoundPage-DPJvexrZ.js"
   ],
   "src/pages/NotFoundPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/NotFoundPage-BpHn-O6R.js"
+    "./assets/NotFoundPage-DPJvexrZ.js"
   ],
   "src/pages/PartnersPage.vue": [
-    "./assets/PartnersPage-C3w7kW_I.js"
+    "./assets/PartnersPage-fN4d2WnX.js"
   ],
   "src/pages/PartnersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PartnersPage-C3w7kW_I.js"
+    "./assets/PartnersPage-fN4d2WnX.js"
   ],
   "src/pages/PersPage.vue": [
-    "./assets/PersPage-BDJxWAPx.js"
+    "./assets/PersPage-DpVONYZb.js"
   ],
   "src/pages/PersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PersPage-BDJxWAPx.js"
+    "./assets/PersPage-DpVONYZb.js"
   ],
   "src/pages/PricingPage.vue": [
-    "./assets/PricingPage-B2s8t8aq.js"
+    "./assets/PricingPage-DV-69afL.js"
   ],
   "src/pages/PricingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PricingPage-B2s8t8aq.js"
+    "./assets/PricingPage-DV-69afL.js"
   ],
   "src/pages/SchoolPage.vue": [
-    "./assets/SchoolPage-Dilp4yoi.js"
+    "./assets/SchoolPage-7gN2CZaT.js"
   ],
   "src/pages/SchoolPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/SchoolPage-Dilp4yoi.js"
+    "./assets/SchoolPage-7gN2CZaT.js"
   ],
   "src/pages/StickerPage.vue": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2372,7 +2494,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/pages/StickerPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/StickerPage-BhLsC7HP.js",
+    "./assets/StickerPage-CPRHLwWv.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2383,10 +2505,11 @@
   "src/router/index.ts": [],
   "src/router/route-definitions.ts": [],
   "src/style.css": [],
+  "src/utils/ab-test.ts": [],
   "src/utils/analytics.ts": [],
   "src/utils/device.ts": [
-    "./assets/HomePage-Cpfy6WQk.js",
-    "./assets/HomePage-BmOQvqDa.css",
+    "./assets/HomePage-DWq2rl5b.js",
+    "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
     "./assets/monimentor-family-0ka256M8.avif",
@@ -2402,17 +2525,17 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/utils/download.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-HZylMuEW.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-Dlbt-aZk.js"
   ],
   "src/utils/faq-synonyms.ts": [
-    "./assets/FAQPage-ClUAYiPo.js"
+    "./assets/FAQPage-Z6zBhkbJ.js"
   ],
   "src/utils/lead-submission.ts": [
-    "./assets/lead-submission-DF0Ewlmh.js"
+    "./assets/lead-submission-Becl6y7X.js"
   ],
   "src/utils/localized-path.ts": [],
   "src/utils/seo.ts": [],
   "src/utils/wave-data.ts": [
-    "./assets/WaveSection.vue_vue_type_script_setup_true_lang-C4QzkbWA.js"
+    "./assets/WaveSection.vue_vue_type_script_setup_true_lang-Bm9oY5G9.js"
   ]
 }
