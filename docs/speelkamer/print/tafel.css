@@ -1,0 +1,75 @@
+/* Moni's knutseltafel: een gaatjesbord met gereedschap en een houten tafel met de gemaakte werkjes. Hoort bij tafel.js, werkjes.js en #knutseltafel in index.html */
+.kt{position:relative;scroll-margin-top:64px;color:#23214a;color-scheme:light;overflow:clip;margin-bottom:clamp(28px,4vw,56px)}
+.kt-muur{position:relative;height:262px;background:radial-gradient(circle,rgba(120,66,0,.3) 0 3px,transparent 3.6px) 0 0/34px 34px,radial-gradient(90% 160% at 30% 0,#ffdc85,#ffc23c 62%,#f5ac2b)}
+.kt-in{--r:clamp(16px,5vw,72px);position:relative;max-width:1400px;height:100%;margin:0 auto;padding:0 var(--r)}
+.kt-kop{position:relative;z-index:2;display:inline-block;margin-top:44px;max-width:min(100%,490px);background:#fffdf7;border-radius:22px;padding:18px 26px 20px;box-shadow:0 10px 18px rgba(110,60,0,.22);transform:rotate(-1deg)}
+.kt-kop::before,.kt-kop::after{content:"";position:absolute;top:-13px;width:74px;height:26px;background:repeating-linear-gradient(-45deg,#3fc4a0 0 9px,#7fdcc3 9px 18px);opacity:.92}
+.kt-kop::before{left:26px;transform:rotate(-7deg)}.kt-kop::after{right:30px;transform:rotate(5deg)}
+.kt-kop p{margin:8px 0 0;font-size:18px;line-height:1.4;font-weight:700;color:#4a4770}
+.kt img{display:block}
+.kt-d{position:absolute;pointer-events:none;height:auto;filter:drop-shadow(0 9px 7px rgba(80,38,0,.34))}
+.kt-moni{position:absolute;z-index:1;left:53%;top:14px;width:228px;height:auto;transform:translateX(-50%);filter:drop-shadow(0 10px 12px rgba(80,38,0,.28))}
+.kt-schaar{right:var(--r);top:34px;width:78px;margin-right:112px}.kt-tape{right:var(--r);top:96px;width:104px}
+/* het sterrenbord: een schoolbord met per werkje een rijtje van drie */
+.kt-bord{position:absolute;z-index:2;left:63%;top:30px;width:236px;padding:12px 14px 13px;border-radius:12px;background:linear-gradient(160deg,#2e6a57,#235244);border:9px solid #c98a4b;box-shadow:inset 0 2px 9px rgba(0,0,0,.4),0 10px 16px rgba(90,45,0,.34);color:#fff;text-align:center;transform:rotate(1.2deg)}
+.kt-bord b{display:block;font:700 21px/1.15 Fredoka,ui-rounded,sans-serif}.kt-bord p{margin:0;font:800 14.5px/1.3 Nunito,sans-serif;color:#dff3ea}
+.kt-bord div{display:grid;grid-template-columns:repeat(8,1fr);gap:3px 2px;margin:8px 0 7px}
+.ster{display:block;width:100%;height:auto;fill:rgba(255,255,255,.1);stroke:rgba(255,255,255,.55);stroke-width:1.6;stroke-linejoin:round}.ster.aan{fill:#ffc23c;stroke:#ffe29a}
+.kt-tafel{position:relative;z-index:2;padding:26px 0 62px;background:linear-gradient(rgba(255,214,150,.3),rgba(255,190,110,.12) 60%,rgba(90,40,0,.16)),url(../media/typ/hout.jpg) 0 0/560px;box-shadow:0 -7px 0 #d99a55,0 -8px 0 #8d5524,0 -20px 26px rgba(90,45,0,.25)}
+.kt-tafel::after{content:"";position:absolute;inset:auto 0 0;height:18px;background:linear-gradient(#b87b3e,#7d4a1e)}
+.kt-rij{position:relative;z-index:2;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px 10px;max-width:1440px;margin:0 auto;padding:0 max(2.4vw,12px)}
+.kt-rij li{min-width:0}
+.kt-rij a{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:inherit;border-radius:22px;-webkit-tap-highlight-color:transparent}
+.kt-rij .werk{position:relative;display:block;width:100%;aspect-ratio:8/7;transition:transform .25s cubic-bezier(.3,.1,.4,1.4)}
+.kt-rij .werk img{position:absolute;inset:0;width:100%;height:100%}.kt-rij .werk canvas{position:absolute;inset:-9%;width:118%;height:118%;pointer-events:none} /* ruimer dan het vak, zodat niets wordt afgesneden bij draaien */
+.kt-rij li{position:relative}.kt-rij li:hover,.kt-rij li:focus-within{z-index:2}
+.kt-rij a:hover .werk,.kt-rij a:focus-visible .werk{transform:scale(1.05)}
+.kt-rij a:focus-visible{outline:4px solid #23214a;outline-offset:2px;background:rgba(255,253,247,.25)}
+.kt-rij .naam{position:relative;display:flex;flex-direction:column;align-items:center;min-width:min(200px,100%);margin-top:-4px;padding:9px 18px 10px;border-radius:14px;background:#fffdf7;text-align:center;box-shadow:0 5px 0 #e3cfae,0 10px 12px rgba(60,25,0,.3);font-family:Fredoka,ui-rounded,sans-serif;font-weight:600;font-size:clamp(17px,1.5vw,21px);line-height:1.12;text-wrap:balance}
+.kt-rij a:hover .naam{background:#fff3cf}
+.kt-rij .naam small{display:flex;align-items:center;justify-content:center;gap:9px;font:800 14px/1.2 Nunito,sans-serif;color:#5b5880;margin-top:5px}
+.kt-rij .naam i{display:flex;gap:1px}.kt-rij .naam .ster{width:19px;fill:#efe7d6;stroke:#a7977a}.kt-rij .naam .ster.aan{fill:#ffc23c;stroke:#c98500}
+.kt-lijm{left:1.2vw;bottom:-6px;width:74px;transform:rotate(-64deg)}.kt-pot{right:-18px;bottom:-26px;width:150px;transform:rotate(38deg)}
+@media(min-width:1700px){.kt-lijm{left:3vw;bottom:80px;width:96px;transform:rotate(-18deg)}.kt-pot{right:1.5vw;bottom:60px;width:170px;transform:rotate(12deg)}}
+@media(max-width:1699px){.kt .kt-lijm,.kt .kt-pot{display:none}}
+@media(max-width:1240px){.kt .kt-tape,.kt .kt-schaar{display:none}.kt-bord{left:auto;right:var(--r)}.kt .kt-moni{left:63%;width:188px;top:28px}}
+@media(max-width:1000px){.kt-rij{grid-template-columns:1fr 1fr;gap:26px 12px;max-width:760px}}
+@media(min-width:701px) and (max-width:980px){.kt .kt-moni{display:none}}
+@media(max-width:700px){.kt-muur{height:auto;display:flow-root}.kt-in{padding-top:30px}.kt-kop{display:block;margin-top:0;padding:16px 18px 17px;max-width:none}.kt-kop p{font-size:16.5px}
+ .kt .kt-moni{left:22%;top:auto;bottom:0;width:150px;height:170px;object-fit:cover;object-position:top}.kt-bord{position:relative;left:auto;right:auto;top:auto;width:196px;margin:20px 0 26px auto;border-width:7px;padding:9px 10px 10px}.kt-bord b{font-size:18px}
+ .kt-tafel{padding:16px 0 44px}.kt-rij{gap:20px 4px;padding:0 8px}.kt-rij .naam{min-width:0;width:calc(100% - 10px);height:100%;padding:8px 6px 9px;font-size:16.5px}.kt-rij li,.kt-rij a{height:100%}.kt-rij .werk{flex:none}.kt-rij .naam{flex:1;justify-content:space-between}.kt-rij .naam small{font-size:13px;gap:6px}.kt-rij .naam .ster{width:16px}}
+
+/* blad groot bekijken */
+.kb{width:min(980px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:28px;background:var(--card);color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 24px 60px rgba(20,10,50,.45)}
+.kb::backdrop{background:rgba(27,22,60,.66)}
+.kb-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.kb-links{position:relative;min-width:0;background:url(../media/typ/hout.jpg) 0 0/460px;display:flex;flex-direction:column}
+.kb-bladen{display:flex;flex:1;align-items:center;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:-4px}.kb-bladen::-webkit-scrollbar{display:none}
+.kb-bladen div{flex:none;width:100%;scroll-snap-align:center;display:grid;place-items:center;padding:26px 26px 12px}
+.kb-bladen img{max-width:100%;width:auto;height:auto;max-height:min(600px,calc(100dvh - 130px));background:#fff;border-radius:4px;box-shadow:0 12px 20px rgba(60,25,0,.4)}
+/* het werkje zelf, om te draaien */
+.kb-bladen .kb-3d{position:relative;display:block;padding:0;min-height:300px;align-self:stretch}.kb-3d canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}.kb-3d canvas:active{cursor:grabbing}
+.kb-3d img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain;background:none!important;box-shadow:none!important}
+.kb-3d span{position:absolute;z-index:1;left:50%;bottom:10px;transform:translateX(-50%);white-space:nowrap;pointer-events:none;background:rgba(35,33,74,.82);color:#fff;border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px;transition:opacity .4s}.kb-3d.gedraaid span{opacity:0}
+@media(min-width:761px) and (min-height:481px){.kb-3d span{top:16px;bottom:auto}.kb-nav{position:sticky;bottom:0;z-index:1}}
+/* drie uitdagingen */
+.kb-doe{width:100%;margin-top:22px;padding-top:20px;border-top:2px dashed var(--line,rgba(110,100,160,.35))}.kb-doe h4{margin:0;font:600 21px/1.2 Fredoka,ui-rounded,sans-serif}.kb-doe p{margin:3px 0 12px;font-size:15.5px;color:var(--soft)}
+.kb-doe button{display:flex;align-items:center;gap:12px;width:100%;margin-top:8px;padding:9px 14px 9px 10px;border:2px solid transparent;border-radius:16px;background:var(--bg);color:inherit;font:700 16.5px/1.3 Nunito,sans-serif;text-align:start;cursor:pointer}
+.kb-doe button:hover{border-color:#ffc23c}.kb-doe button .ster{flex:none;width:36px;fill:rgba(140,125,90,.14);stroke:currentColor;stroke-opacity:.5}.kb-doe button[aria-pressed=true]{background:#fff0c2;color:#23214a}.kb-doe button[aria-pressed=true] .ster{fill:#ffc23c;stroke:#c98500;stroke-opacity:1}
+@media(prefers-reduced-motion:no-preference){.kb-doe button.net .ster{animation:ster .6s cubic-bezier(.3,.1,.3,1.6)}@keyframes ster{0%{transform:scale(.3) rotate(-90deg)}60%{transform:scale(1.5) rotate(12deg)}100%{transform:none}}}
+.kb-nav{display:flex;justify-content:center;align-items:center;gap:14px;padding:4px 0 16px;min-height:64px}
+.kb-nav span{background:#fffdf7;color:#23214a;border-radius:999px;padding:7px 16px;font-weight:800;font-size:15px}
+.kb-nav button{width:44px;height:44px;border:0;border-radius:50%;background:#fffdf7;color:#23214a;display:grid;place-items:center;box-shadow:0 4px 0 rgba(60,25,0,.35)}.kb-nav button:disabled{opacity:.45;box-shadow:none;cursor:default}
+.kb-tekst{padding:30px 30px 28px;display:flex;flex-direction:column;align-items:flex-start}
+.kb-tekst h3{font-size:clamp(26px,3.4vw,34px);padding-inline-end:52px}.kb-tekst>p{margin:12px 0 0;font-size:18px;color:var(--soft)}
+.kb-feit{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:10px;font-weight:700}
+.kb-feit li{display:flex;gap:12px;align-items:center}.kb-feit svg{flex:none;width:40px;height:40px;padding:8px;border-radius:13px;background:var(--bg);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kb .cta{text-decoration:none;color:#23214a;background:#ffc23c;box-shadow:0 5px 0 #d1931a}.kb .cta:active{box-shadow:0 2px 0 #d1931a}
+.kb-tip{font-size:15px!important;line-height:1.5}
+.kb-app{display:none;background:var(--bg);border-radius:18px;padding:14px 16px;font-weight:700}
+.in-app .kb-app{display:block}.in-app .kb .cta,.in-app .kb-tip{display:none}
+.kb-x{position:absolute;z-index:2;top:16px;right:16px;color:var(--ink)}
+@media(max-width:760px){.kb-in{grid-template-columns:1fr}.kb-bladen img{max-height:39dvh}.kb-bladen div{padding:18px 18px 8px}.kb-nav{padding-bottom:12px;min-height:58px}.kb-tekst{padding:20px 20px 24px}.kb-tekst h3{padding:0}.kb-feit{margin:12px 0 16px;gap:8px 20px;grid-template-columns:auto auto;justify-content:start}.kb-feit li:first-child,.kb-feit li:last-child{grid-column:1/-1}.kb-feit svg{width:34px;height:34px;padding:7px;border-radius:11px}.kb-tekst>p{margin-top:8px;font-size:17px;line-height:1.4}}
+@media(max-width:760px),(max-height:480px){.kb .cta{position:sticky;bottom:12px;z-index:1}}
+.cta2,.cta-print{vertical-align:top}.cta-print{text-decoration:none;color:#23214a;background:#ffc23c;box-shadow:0 5px 0 #d1931a;margin-inline-start:8px}.cta-print:active{box-shadow:0 2px 0 #d1931a}
+@media(max-width:600px){.cta-print{margin:12px 0 0}}

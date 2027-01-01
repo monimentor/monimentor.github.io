@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moni's speelkamer: gratis spelletjes zonder reclame | Monimentor</title>
-<meta name="description" content="Gratis spelletjes voor kinderen met Moni, het 3D-maatje van Monimentor: topografie, typen, schaken, rekenen, memory en meer. Zonder reclame of account.">
+<meta name="description" content="Gratis spelletjes voor kinderen met Moni: topografie, typen, schaken, rekenen en meer. Plus acht knutselspellen om te printen. Zonder reclame of account.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://monimentor.com/speelkamer/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -13,10 +13,10 @@
 <meta property="og:locale" content="nl_NL">
 <meta property="og:url" content="https://monimentor.com/speelkamer/">
 <meta property="og:title" content="Moni's speelkamer: gratis spelletjes zonder reclame | Monimentor">
-<meta property="og:description" content="Gratis spelletjes voor kinderen met Moni, het 3D-maatje van Monimentor: topografie, typen, schaken, rekenen, memory en meer. Zonder reclame of account.">
+<meta property="og:description" content="Gratis spelletjes voor kinderen met Moni: topografie, typen, schaken, rekenen en meer. Plus acht knutselspellen om te printen. Zonder reclame of account.">
 <meta property="og:image" content="https://monimentor.com/og-image-home-nl.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Moni's speelkamer","url":"https://monimentor.com/speelkamer/","description":"Gratis spelletjes voor kinderen met Moni, het 3D-maatje van Monimentor: topografie, typen, schaken, rekenen, memory en meer. Zonder reclame of account.","inLanguage":"nl","applicationCategory":"GameApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","@id":"https://monimentor.com/#organization","name":"Monimentor","url":"https://monimentor.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Moni's speelkamer","url":"https://monimentor.com/speelkamer/","description":"Gratis spelletjes voor kinderen met Moni: topografie, typen, schaken, rekenen en meer. Plus acht knutselspellen om te printen. Zonder reclame of account.","inLanguage":"nl","applicationCategory":"GameApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","@id":"https://monimentor.com/#organization","name":"Monimentor","url":"https://monimentor.com"}}</script>
 <script>
 /* Cookiebanner (Klaro) zoals op de rest van monimentor.com: Google Analytics laadt pas na toestemming.
    Zelfde cookienaam 'klaro' als src/klaro-config.ts, dus wie op de site al koos, krijgt hier geen banner meer. */
@@ -309,6 +309,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @keyframes bob{50%{transform:translateY(-8px)}}.bob{animation:bob 3.2s ease-in-out infinite}
 </style>
+<link rel="stylesheet" href="print/tafel.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -326,7 +327,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
  <div class="wrap hero">
   <div>
    <h1>Wat gaan we spelen?</h1>
-   <button class="cta cta2" data-world>Moni-wereld <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m-5-6 6 6-6 6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+   <button class="cta cta2" data-world>Moni-wereld <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m-5-6 6 6-6 6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a class="cta cta-print" href="#knutseltafel"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6M7 18H4v-8h16v8h-3M7 14h10v7H7z"/></svg>Print en knutsel</a>
    <div class="promise"><span><i></i>Geen reclame</span><span><i></i>We verkopen geen gegevens</span></div>
   </div>
   <div class="heroart">
@@ -346,6 +347,31 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
   </div>
  </div>
 </header>
+
+<!-- Moni's knutseltafel: printspellen. Maken: scripts/print-spellen/. Stijl en venster: print/tafel.css en print/tafel.js -->
+<section class="kt" id="knutseltafel" aria-labelledby="ktT">
+ <div class="kt-muur"><div class="kt-in">
+  <div class="kt-kop"><h2 id="ktT">Moni's knutseltafel</h2><p>Kies wat je gaat maken. Print het, pak je schaar en haal alle 24 sterren!</p></div>
+  <img class="kt-moni" src="print/tafel/moni.webp" width="404" height="650" alt="Moni staat achter de knutseltafel" loading="lazy">
+  <div class="kt-bord" id="ktBord" hidden></div>
+  <img class="kt-d kt-schaar" src="print/tafel/schaar.webp" width="244" height="480" alt="" loading="lazy">
+  <img class="kt-d kt-tape" src="print/tafel/tape.webp" width="473" height="480" alt="" loading="lazy">
+ </div></div>
+ <div class="kt-tafel">
+  <ul class="kt-rij">
+   <li><a href="print/rondje-knikkers.pdf" data-id="rondje-knikkers" data-bladen="2" data-wie="vanaf 7 jaar, 2 tot 4 spelers" data-tijd="15 minuten" data-nodig="schaar en lijm" data-tekst="Zoek vijf verschillende knikkers en ren terug naar de boomhut. Je kiest zelf welke kant je op loopt." data-doe="Speel één spel helemaal uit.|Doe alle vijf Doe-opdrachten in één spel.|Bedenk een nieuwe Doe-opdracht en speel hem."><span class="werk"><img src="print/tafel/werk-rondje-knikkers.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Rondje Knikkers<small>15 minuten</small></span></a></li>
+   <li><a href="print/speurtocht.pdf" data-id="speurtocht" data-bladen="3" data-wie="vanaf 7 jaar, 1 tot 6 speurders" data-tijd="25 minuten" data-nodig="schaar en iemand die verstopt" data-tekst="Acht kaarten, acht verdachten en één raadsel. Verstop de kaarten in huis en ga op zoek." data-doe="Vind de eerste vier kaarten.|Ontdek wie de knikkers leende.|Verstop de kaarten zelf voor iemand anders."><span class="werk"><img src="print/tafel/werk-speurtocht.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Wie leende de knikkers?<small>25 minuten</small></span></a></li>
+   <li><a href="print/stripverhaal.pdf" data-id="stripverhaal" data-bladen="2" data-wie="vanaf 7 jaar, alleen of samen" data-tijd="30 minuten" data-nodig="potloden, schaar en lijm" data-tekst="Moni hoort iets in een donkere grot. Teken wie er woont, vul de ballonnen in en bedenk het einde." data-doe="Teken wie er in de grot woont.|Vul alle ballonnen in en bedenk het einde.|Maak op blad 2 je eigen strip van vier plaatjes."><span class="werk"><img src="print/tafel/werk-stripverhaal.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Wie woont er in de grot?<small>30 minuten</small></span></a></li>
+   <li><a href="print/geheimschrift.pdf" data-id="geheimschrift" data-bladen="2" data-wie="vanaf 7 jaar, alleen of samen" data-tijd="20 minuten" data-nodig="schaar en splitpen" data-tekst="Draai, zoek en ontcijfer vijf geheime opdrachten. Daarna schrijf je zelf berichten in code." data-doe="Kraak bericht 1 en doe wat er staat.|Kraak bericht 5. Daar staat geen sleutel bij!|Stuur een geheim bericht dat iemand anders kraakt."><span class="werk"><img src="print/tafel/werk-geheimschrift.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Geheimschrift&shy;schijf<small>20 minuten</small></span></a></li>
+   <li><a href="print/winterbingo.pdf" data-id="winterbingo" data-bladen="2" data-wie="vanaf 7 jaar, 1 tot 4 spelers" data-tijd="30 minuten" data-nodig="potlood en een jas" data-tekst="Vier verschillende kaarten om mee naar buiten te nemen. Wie ziet als eerste vier dingen op een rij?" data-doe="Vind buiten vier dingen van je kaart.|Haal bingo: vier op een rij.|Maak je hele kaart vol."><span class="werk"><img src="print/tafel/werk-winterbingo.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Winterbingo<small>30 minuten</small></span></a></li>
+   <li><a href="print/balans-vleermuis.pdf" data-id="balans-vleermuis" data-bladen="1" data-wie="vanaf 7 jaar, alleen of samen" data-tijd="20 minuten" data-nodig="schaar, plakband, stevig papier en 2 munten van 5 cent" data-tekst="Hij blijft met alleen zijn neus op je vinger liggen. Hoe kan dat? Kun jij ermee lopen?" data-doe="Laat hem tien tellen op je vinger liggen.|Loop met hem de hele kamer door.|Laat hem balanceren op de punt van een potlood."><span class="werk"><img src="print/tafel/werk-balans-vleermuis.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Zwevende vleermuis<small>20 minuten</small></span></a></li>
+   <li><a href="print/springkaart.pdf" data-id="springkaart" data-bladen="2" data-wie="vanaf 8 jaar, alleen" data-tijd="30 minuten" data-nodig="schaar en lijm" data-tekst="Knip, vouw en plak een kaart waar Moni uit springt. Voor een verjaardag of zomaar." data-doe="Laat Moni uit je kaart springen.|Teken zelf iemand en plak die erbij.|Verras iemand met je kaart."><span class="werk"><img src="print/tafel/werk-springkaart.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Springkaart<small>30 minuten</small></span></a></li>
+   <li><a href="print/topo-duo.pdf" data-id="topo-duo" data-bladen="3" data-wie="vanaf 8 jaar, 1 tot 4 spelers" data-tijd="15 minuten" data-nodig="schaar" data-tekst="Zoek bij elke provincie de goede hoofdstad. Met een spiekkaart voor als je het even niet weet." data-doe="Vind alle twaalf paren.|Vind ze zonder spiekkaart.|Noem de twaalf hoofdsteden uit je hoofd."><span class="werk"><img src="print/tafel/werk-topo-duo.webp" width="640" height="560" alt="" loading="lazy"></span><span class="naam">Topo-duo<small>15 minuten</small></span></a></li>
+  </ul>
+  <img class="kt-d kt-lijm" src="print/tafel/lijm.webp" width="219" height="480" alt="" loading="lazy">
+  <img class="kt-d kt-pot" src="print/tafel/potloden.webp" width="390" height="480" alt="" loading="lazy">
+ </div>
+</section>
 
 <section class="band" id="spellen" style="padding-top:0">
  <div class="wrap">
@@ -372,7 +398,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 </section>
 
 
-<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we met Google Analytics bezoeken, welke spellen gespeeld worden en hoe lang, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink" style="color:inherit">← monimentor.com</a><a href="bronnen.html" style="color:inherit">Bronnen en makers</a><span>Moni © Monimentor</span></footer>
+<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we met Google Analytics bezoeken, welke spellen gespeeld of geprint worden en hoe lang, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink" style="color:inherit">← monimentor.com</a><a href="bronnen.html" style="color:inherit">Bronnen en makers</a><span>Moni © Monimentor</span></footer>
 
 <div class="appbar" role="navigation" aria-label="App"><button type="button" onclick="terugNaarApp()" aria-label="Terug naar Moni's wereld"><span class="monisil" aria-hidden="true"></span>Moni</button></div>
 
@@ -1050,5 +1076,6 @@ hero.appendChild(cv);
 }catch(e){fail(e)}
 </script>
 <script type="module" src="vol.js"></script>
+<script type="module" src="print/tafel.js"></script>
 </body>
 </html>
