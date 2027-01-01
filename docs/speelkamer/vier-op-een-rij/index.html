@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="nl">
+<!-- Gemaakt door scripts/spelpaginas/bouw.mjs. Pas de tekst aan in scripts/spelpaginas/spellen.mjs, niet hier. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vier op een rij: gratis online tegen Moni | Monimentor</title>
+<meta name="description" content="Speel vier op een rij tegen Moni. Kies uit drie niveaus: makkelijk, normaal of slim. Gratis spel voor kinderen vanaf 7 jaar, zonder reclame.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://monimentor.com/speelkamer/vier-op-een-rij/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-48x48.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monimentor">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="https://monimentor.com/speelkamer/vier-op-een-rij/">
+<meta property="og:title" content="Vier op een rij: gratis online tegen Moni | Monimentor">
+<meta property="og:description" content="Speel vier op een rij tegen Moni. Kies uit drie niveaus: makkelijk, normaal of slim. Gratis spel voor kinderen vanaf 7 jaar, zonder reclame.">
+<meta property="og:image" content="https://monimentor.com/speelkamer/beeld/deel-boter.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Vier op een rij","url":"https://monimentor.com/speelkamer/vier-op-een-rij/","description":"Speel vier op een rij tegen Moni. Kies uit drie niveaus: makkelijk, normaal of slim. Gratis spel voor kinderen vanaf 7 jaar, zonder reclame.","image":"https://monimentor.com/speelkamer/beeld/deel-boter.jpg","inLanguage":"nl","applicationCategory":"GameApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Monimentor","url":"https://monimentor.com"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Monimentor","item":"https://monimentor.com/"},{"@type":"ListItem","position":2,"name":"Moni's speelkamer","item":"https://monimentor.com/speelkamer/"},{"@type":"ListItem","position":3,"name":"Vier op een rij","item":"https://monimentor.com/speelkamer/vier-op-een-rij/"}]}]}</script>
+<script>
+/* Cookiebanner (Klaro) zoals op de rest van monimentor.com: Google Analytics laadt pas na toestemming.
+   Zelfde cookienaam 'klaro' als src/klaro-config.ts, dus wie op de site al koos, krijgt hier geen banner meer. */
+window.klaroConfig={
+ elementID:'klaro',storageMethod:'cookie',cookieName:'klaro',cookieExpiresAfterDays:365,
+ default:false,mustConsent:false,acceptAll:true,hideDeclineAll:false,hideLearnMore:false,showNoticeTitle:true,lang:'nl',
+ translations:{nl:{
+  consentModal:{title:'Cookie Voorkeuren',description:'Op monimentor.com gebruiken we cookies om de website te verbeteren. Hieronder kun je je voorkeuren aangeven.'},
+  consentNotice:{title:'Cookie Voorkeuren',description:'Wij gebruiken cookies voor het analyseren van websitebezoek. Je kunt hieronder kiezen welke cookies je wilt toestaan.',changeDescription:'Er zijn wijzigingen sinds je laatste bezoek, werk je voorkeuren bij.',learnMore:'Meer informatie'},
+  ok:'Accepteren',decline:'Weigeren',save:'Opslaan',acceptAll:'Alles accepteren',declineAll:'Alles weigeren',close:'Sluiten',
+  googleAnalytics:{description:'Verzamelt geanonimiseerde statistieken over hoe bezoekers de website gebruiken.'},
+  purposes:{analytics:'Statistieken'}}},
+ services:[{
+  name:'googleAnalytics',default:false,title:'Google Analytics',purposes:['analytics'],
+  cookies:[[/^_ga/i,'/'],[/^_gid/i,'/'],[/^_gat/i,'/']],
+  onAccept:function(){
+   var GA_ID='G-SQ23VQQ0C1',h=location.hostname;
+   if(/localhost|127\.0\.0\.1|192\.168/.test(h))return;
+   window['ga-disable-'+GA_ID]=false;
+   if(document.querySelector('script[src*="'+GA_ID+'"]'))return;
+   window.dataLayer=window.dataLayer||[];
+   if(typeof window.gtag!=='function')window.gtag=function(){dataLayer.push(arguments)};
+   gtag('js',new Date());
+   gtag('config',GA_ID,{anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false});
+   var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);
+  },
+  onDecline:function(){
+   var h=location.hostname;
+   window['ga-disable-G-SQ23VQQ0C1']=true;
+   /* alle GA-cookies, ook _ga_<container> */
+   document.cookie.split(';').map(function(c){return c.split('=')[0].trim()}).filter(function(n){return /^_(ga|gid|gat)/.test(n)}).forEach(function(n){
+    ['','; Domain='+h,'; Domain=.'+h.split('.').slice(-2).join('.')].forEach(function(d){document.cookie=n+'=; Max-Age=0; Path=/'+d});
+   });
+  }
+ }]
+};
+</script>
+<script defer src="../vendor/klaro/klaro.js"></script>
+<script>
+/* Vanuit de app: dezelfde terugweg als goToWorld() in monimentor-ui (apps/my/src/composables/useNativeBridge.ts).
+   Alleen de app-eigen koppelingen tellen, niet het browsertype: dat lijkt ook op de ingebouwde browser van WhatsApp en Instagram.
+   iOS (MoniWorld.swift) zet de message handler 'assignMember' op elke pagina, Android (MoniWebView.kt) zet 'AndroidBridge'. */
+(function(){
+ var w=window,ios=!!(w.webkit&&w.webkit.messageHandlers&&w.webkit.messageHandlers.assignMember),android=!!w.AndroidBridge;
+ if(!ios&&!android)return;
+ document.documentElement.classList.add('in-app');
+ /* De app toont de pagina tot onder de statusbalk en de thuisbalk: met viewport-fit=cover kloppen de safe-area-marges (zoals in my) */
+ var vp=document.querySelector('meta[name=viewport]');if(vp)vp.content+=', viewport-fit=cover';
+ w.terugNaarApp=function(){location.href=android?'http://localhost/world/index.html':'moni://world/index.html'};
+})();
+</script>
+<style>
+/* Klaro in Monimentor-stijl, gelijk aan src/klaro-overrides.css */
+.klaro{--font-family:'Nunito',system-ui,sans-serif}
+.klaro .cookie-notice{background:rgba(31,27,78,.95)!important;backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.15);z-index:999999!important}
+.klaro .cookie-notice .cn-body{z-index:1000000!important}
+.klaro .cookie-notice .cn-body p{color:rgba(255,255,255,.7)}
+.klaro .cookie-notice .cm-btn,.klaro .cookie-modal .cm-btn{border-radius:9999px;font-weight:600;padding:.5rem 1.25rem;transition:all .2s}
+.klaro .cookie-notice .cm-btn.cm-btn-success,.klaro .cookie-modal .cm-btn.cm-btn-success{background:linear-gradient(135deg,#6521c8,#a67de5)!important;border:none;color:#fff}
+.klaro .cookie-notice .cm-btn.cm-btn-success:hover,.klaro .cookie-modal .cm-btn.cm-btn-success:hover{background:linear-gradient(135deg,#7a3dd4,#b594eb)!important}
+.klaro .cookie-notice .cm-btn.cm-btn-danger,.klaro .cookie-modal .cm-btn.cm-btn-danger,.klaro .cookie-notice .cm-btn.cm-btn-info,.klaro .cookie-modal .cm-btn.cm-btn-info{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.8)}
+.klaro .cookie-notice .cm-btn.cm-btn-danger:hover,.klaro .cookie-modal .cm-btn.cm-btn-danger:hover,.klaro .cookie-notice .cm-btn.cm-btn-info:hover,.klaro .cookie-modal .cm-btn.cm-btn-info:hover{background:rgba(255,255,255,.2)!important;color:#fff}
+.klaro .cookie-modal .cm-modal{background:rgba(31,27,78,.98)!important;backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.15);border-radius:1rem;color:#fff}
+.klaro .cookie-modal .cm-modal h1,.klaro .cookie-modal .cm-modal h2{color:#fff;font-family:'Nunito',sans-serif}
+.klaro .cookie-modal .cm-modal p,.klaro .cookie-modal .cm-modal .cm-list-description{color:rgba(255,255,255,.7)}
+.klaro .cookie-modal .cm-list-input:checked + .cm-list-label .slider{background:#6521c8!important}
+.klaro .cookie-notice a,.klaro .cookie-modal a{color:#a67de5}
+.klaro .cookie-notice a:hover,.klaro .cookie-modal a:hover{color:#cea2ff}
+.klaro .context-notice,.klaro .cookie-notice .cn-learn-more{color:rgba(255,255,255,.5)}
+/* Onderbalk met de Moni-knop, zoals BottomTabBar.vue in my: alleen zichtbaar als de pagina in de app draait (class in-app).
+   Onder de spelvensters (z-index 15 en 20), boven de bovenbalk (5). */
+.appbar{display:none}
+.in-app .appbar{display:block;position:fixed;inset-inline:0;bottom:0;z-index:12;background:rgba(31,31,31,.95);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-top:1px solid rgba(255,255,255,.1);padding:6px 8px max(12px,env(safe-area-inset-bottom))}
+.appbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:100%;max-width:120px;margin:0 auto;padding:6px 0;border:0;border-radius:12px;background:none;color:rgba(255,255,255,.65);font:600 11px/1 Nunito,system-ui,sans-serif;transition:background .15s,color .15s}
+.appbar button:active{background:rgba(255,255,255,.1);color:#fff}
+.monisil{width:20px;height:20px;opacity:.8;background:currentColor;-webkit-mask:url(../moni-silhouette.png) center/contain no-repeat;mask:url(../moni-silhouette.png) center/contain no-repeat}
+.in-app body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+.in-app nav{padding-top:max(14px,env(safe-area-inset-top))}
+.in-app .sitelink{display:none}
+/* Klaro's schakelaar heet .round, net als onze spelknoppen: die maten hier terugzetten */
+.klaro .cm-list-label .slider.round{height:auto;box-shadow:none;font-size:inherit;color:inherit}
+.klaro .cm-list-label .slider.round:active{transform:none}
+</style>
+<style>
+@font-face{font-family:Fredoka;font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/fredoka-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/fredoka-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Fredoka;font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/fredoka-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Nunito;font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/nunito-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Nunito;font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/nunito-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Nunito;font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/nunito-latin-800-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff4de,#1b1938);--card:light-dark(#fffdf7,#27244d);--ink:light-dark(#23214a,#fff4de);
+--soft:light-dark(#5b5880,#c9c4ea);--line:light-dark(#f0dfbd,#3a3668);
+--coral:#ff6b4a;--sun:#ffc23c;--sky:#4fb0ec;--berry:#b35bd9;--mint:#3fc4a0;--glass:light-dark(#e8f6ff,#2f3a6a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,ui-rounded,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:Fredoka,ui-rounded,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px);font-weight:700}h2{font-size:clamp(23px,2.6vw,28px);font-weight:600}h3{font-size:19px;font-weight:600}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 22px;padding:14px max(5vw,16px);border-bottom:2px solid var(--line)}
+.logo{font-size:24px;font-weight:700;text-decoration:none}nav a{display:inline-flex;align-items:center;min-height:44px}.alle{color:var(--soft);font-weight:700;margin-inline-start:auto}.alle+.naarsite{margin-inline-start:0}
+.naarsite{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-inline-start:auto;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:800;font-size:16px;text-decoration:none;white-space:nowrap}.naarsite:hover{border-color:var(--coral)}.naarsite span{margin-inline-end:-4px}@media(max-width:600px){nav{gap:10px;flex-wrap:nowrap}.logo{font-size:20px;gap:8px;line-height:1.05}.logo svg{width:30px;height:30px;flex:none}.naarsite{padding:0 14px;font-size:15px;gap:6px}.naarsite span{display:none}}
+@media(max-width:600px){.alle{display:none}.alle+.naarsite{margin-inline-start:auto}}
+main{max-width:1080px;margin:0 auto;padding:clamp(24px,4vw,52px) max(5vw,16px)}
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(22px,4vw,52px);align-items:center}
+.top img{display:block;width:100%;height:auto;border-radius:28px;border:2px solid var(--line)}
+.top p{font-size:19px;color:var(--soft);margin:18px 0 24px}
+.speel{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:999px;background:#d2452a;color:#fff;font-weight:800;font-size:20px;text-decoration:none;box-shadow:0 5px 0 #98301b;transition:transform .12s}
+.speel:active{transform:translateY(3px);box-shadow:0 2px 0 #98301b}
+.top small{display:block;margin-top:16px;font-size:15px;font-weight:700;color:var(--soft)}
+.uitleg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(26px,4vw,44px) clamp(22px,4vw,52px);margin:clamp(36px,5vw,60px) 0}
+.uitleg ol,.uitleg ul{margin:12px 0 0;padding-inline-start:1.3em}.uitleg li{margin:8px 0}.uitleg li::marker{color:#d2452a;font-weight:800}.uitleg p{margin:12px 0 0}
+.weten{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:clamp(20px,3vw,32px)}
+.weten ul{margin:12px 0 0;padding-inline-start:1.3em;columns:2 300px;column-gap:44px}.weten li{margin:0 0 8px;break-inside:avoid}.weten p{margin:14px 0 0}
+.meer{margin-top:clamp(36px,5vw,60px)}.meer ul{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.meer li a{display:block;height:100%;text-decoration:none;background:var(--card);border:2px solid var(--line);border-radius:22px;overflow:hidden}.meer li a:hover{border-color:var(--coral)}
+.meer img{display:block;width:100%;height:auto}.meer h3{padding:12px 16px 16px}
+@media(max-width:600px){.meer ul{grid-template-columns:1fr;gap:12px}.meer li a{display:flex;align-items:center}.meer img{width:120px}.meer h3{padding:8px 16px}.speel{width:100%}}
+@media(prefers-reduced-motion:reduce){.speel{transition:none}}
+footer{padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--soft);font-size:14px;border-top:2px solid var(--line)}
+.privnote{flex-basis:100%;margin:0 0 6px;max-width:70ch;line-height:1.5}.privnote a{font-weight:700}
+</style>
+</head>
+<body>
+<nav aria-label="Navigatie"><a class="logo" href="../">Moni's speelkamer</a><a class="alle" href="../#spellen">Alle spellen</a><a class="naarsite sitelink" href="/" aria-label="Terug naar Monimentor"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6m5-6-6 6 6 6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Terug naar </span>Monimentor</a></nav>
+<main>
+<div class="top">
+<div><h1>Vier op een rij tegen Moni</h1><p>Het bekende spel, nu in een kermiskraam met glazen knikkers. Wie heeft er als eerste vier op een rij: jouw kind of Moni?</p><a class="speel" href="../#spel=boter">Speel Vier op een rij</a><small>Gratis, zonder reclame of account. Leeftijd: 7+</small></div>
+<img src="../beeld/boter.webp" width="640" height="400" alt="Plaatje van het spel Vier op een rij">
+</div>
+<div class="uitleg">
+<section><h2>Zo werkt het</h2><ol><li>Kies hoe goed Moni speelt: makkelijk, normaal of slim.</li><li>Kies een gleuf en laat je knikker vallen.</li><li>Maak een rij van vier: naast elkaar, boven elkaar of schuin.</li></ol></section>
+<section><h2>Dit leert je kind</h2><ul><li>Vooruitkijken en een plan maken.</li><li>Opletten wat de ander van plan is.</li><li>Omgaan met winnen en verliezen.</li></ul></section>
+<section><h2>Samen thuis</h2><p>Laat je kind hardop vertellen waarom het een gleuf kiest. Wissel daarna van rol: jij kiest en je kind geeft raad.</p></section>
+<section><h2>In de klas</h2><p>Geschikt voor een denkhoek of een korte pauze. Een potje duurt maar een paar minuten.</p></section>
+</div>
+<section class="weten"><h2>Goed om te weten</h2>
+<ul><li>Het spel werkt in de browser van een computer, tablet of telefoon. Je hoeft niets te installeren.</li><li>Je kind heeft geen account nodig en vult geen gegevens in.</li><li>Er zijn geen advertenties en er is niets te koop.</li><li>Tijdens het spelen vult de knikkerpot zich. Na twintig minuten is hij vol en stelt Moni voor om iets anders te gaan doen.</li></ul>
+<p>De speelkamer is gemaakt door <a href="/">Monimentor</a>, de gezinsapp waarmee kinderen van 7–12 jaar zelf leren stoppen met hun schermtijd.</p></section>
+<section class="meer"><h2>Ook leuk</h2><ul><li><a href="../schaken/"><img src="../beeld/schaak.webp" width="640" height="400" alt="" loading="lazy"><h3>Schaken met Moni</h3></a></li><li><a href="../gevoelens-memory/"><img src="../beeld/memory.webp" width="640" height="400" alt="" loading="lazy"><h3>Gevoelens-memory</h3></a></li><li><a href="../knikkerslinger/"><img src="../beeld/slinger.webp" width="640" height="400" alt="" loading="lazy"><h3>Knikkerslinger</h3></a></li></ul></section>
+</main>
+<footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we met Google Analytics bezoeken, welke spellen gespeeld of geprint worden en hoe lang, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink">← monimentor.com</a><a href="../bronnen.html">Bronnen en makers</a><span>Moni © Monimentor</span></footer>
+<div class="appbar" role="navigation" aria-label="App"><button type="button" onclick="terugNaarApp()" aria-label="Terug naar Moni's wereld"><span class="monisil" aria-hidden="true"></span>Moni</button></div>
+</body>
+</html>

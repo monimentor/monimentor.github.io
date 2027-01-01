@@ -9,20 +9,24 @@
     "./assets/klaro-CZluPq7x.js"
   ],
   "\u0000plugin-vue:export-helper": [
-    "./assets/_plugin-vue_export-helper-DlAUqK2U.js"
+    "./assets/moni-hoofd-CcdZjR91.webp"
   ],
-  "\u0000vite/modulepreload-polyfill.js": [],
-  "\u0000vite/preload-helper.js": [],
+  "\u0000vite/modulepreload-polyfill.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "\u0000vite/preload-helper.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "../../../../../google-play-badge.png": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "../../../../../images/monimentor-cloudsurfers-boardgame.webp": [
-    "./assets/CloudSurfersPage-CAVLNTod.js"
+    "./assets/CloudSurfersPage-C2RwOdIO.js"
   ],
   "../../../../../images/monimentor-family-playing-cloudsurfers.webp": [
-    "./assets/CloudSurfersPage-CAVLNTod.js"
+    "./assets/CloudSurfersPage-C2RwOdIO.js"
   ],
   "../monimentor-ui/node_modules/@intlify/core-base/dist/core-base.mjs": [
     "./assets/vue-vendor-DXj9gCv1.js"
@@ -76,10 +80,10 @@
     "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue": [
-    "./assets/Button-BiOQt7Px.js"
+    "./assets/Button-Bm3yTM4T.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Button-BiOQt7Px.js"
+    "./assets/Button-Bm3yTM4T.js"
   ],
   "../monimentor-ui/packages/components/src/base/Button.vue?vue&type=style&index=0&scoped=51823b0c&lang.css": [
     "./assets/GlassCard.vue_vue_type_script_setup_true_lang-_lp8XgJN.js",
@@ -93,175 +97,175 @@
     "./assets/three-vendor-DgiBkGqD.js"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/carrier.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/currentScopes.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/debug-build.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/defaultScopes.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/exports.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/scope.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/session.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/is.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/merge.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/misc.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/object.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/string.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/time.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/version.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/gsap/CSSPlugin.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/gsap/gsap-core.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/node_modules/gsap/index.js": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
@@ -298,280 +302,280 @@
     "./assets/three-vendor-DgiBkGqD.js"
   ],
   "../monimentor-world/src/assets/fonts/Poppins-Bold.ttf?url": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/cloudsurfers/activityLook.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/cloudsurfers/game.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/cloudsurfers/timerSound.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/lib/index.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/services/challengeStanding.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/services/jarState.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/services/worldSync.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/sound/voices.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/sound/worldSound.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/adaptiveResolution.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/attachLooseBones.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/brandFont.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/cameraFlight.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createArena.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createChallengeIsland.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createChristmasHat.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createCloudsurfersBoard.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createCloudsurfersIsland.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createColumn.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createConfetti.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createCountdownCalendar.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createGameController.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createJar.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createJarLabel.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createJarSwitchButton.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createMoni.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createNameLetters.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createOrb.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createPlatform.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createPlatformOverflow.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createPodium.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createRocket.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSaucer.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSky.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSmoke.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createSnow.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createTelescope.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/createTv.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/fixedTimestep.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
@@ -581,160 +585,162 @@
     "./assets/poppins-bold.typeface-Ccvz4u5D.js"
   ],
   "../monimentor-world/src/three-objects/islandLook.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/jarShape.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/jarView.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/Moni.glb?url": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/platform_overflow.glb?url": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/rocket.glb?url": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/models/telescope.glb?url": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniAnimationManager.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniBlinkController.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniIdleBreakController.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/moniWorld.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/orbInstances.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/orbManager.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/paintedGeometry.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/physicsInit.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/platformShape.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/random.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/timeOfDay.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/tvPicture.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/useRocketController.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/visibilityRules.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
   "../monimentor-world/src/three-objects/worldLights.ts": [
-    "./assets/index-DmJa1ETI.js",
+    "./assets/index-BOR5eArJ.js",
     "./assets/Poppins-Bold-CdT-0Mts.ttf",
     "./assets/rocket-D6Rtk7R6.glb",
     "./assets/Moni--rlofoea.glb",
     "./assets/telescope-9piW7RrV.glb"
   ],
-  "index.html": [],
+  "index.html": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "node_modules/@heroicons/vue/24/outline/esm/AcademicCapIcon.js": [
     "./assets/AcademicCapIcon-CCU5PTPb.js"
   ],
@@ -748,7 +754,7 @@
     "./assets/ArrowTopRightOnSquareIcon-BYz31i5S.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/BoltIcon.js": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -771,25 +777,25 @@
     "./assets/BuildingLibraryIcon-H8upOOi9.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChatBubbleBottomCenterTextIcon.js": [
-    "./assets/MediacoachPage-c1z22WxG.js"
+    "./assets/MediacoachPage-BI9lcttk.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CheckCircleIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-BpsRIpjK.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-x0ef4zFP.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CheckIcon.js": [
-    "./assets/PersPage-DWmOTIem.js"
+    "./assets/PersPage-B0zaBFfp.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ChevronRightIcon.js": [
-    "./assets/InstagramPage-mZ-bvqnf.js"
+    "./assets/InstagramPage-B-bxA5IU.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ClipboardDocumentCheckIcon.js": [
     "./assets/ClipboardDocumentCheckIcon-DUyPFToW.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ClipboardDocumentIcon.js": [
-    "./assets/PersPage-DWmOTIem.js"
+    "./assets/PersPage-B0zaBFfp.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/CurrencyEuroIcon.js": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -801,7 +807,7 @@
     "./assets/DevicePhoneMobileIcon-C6jXjZDI.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/DocumentArrowDownIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-BpsRIpjK.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-x0ef4zFP.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/EnvelopeIcon.js": [
     "./assets/EnvelopeIcon-B_VP6iy2.js"
@@ -810,15 +816,15 @@
     "./assets/HeartIcon-DjYwlT_s.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/MoonIcon.js": [
-    "./assets/JGZPage-DLOXlf4r.js"
+    "./assets/JGZPage-DlxPEtd-.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/PhoneIcon.js": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/ScaleIcon.js": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -832,12 +838,14 @@
   "node_modules/@heroicons/vue/24/outline/esm/SparklesIcon.js": [
     "./assets/SparklesIcon-C6-t2SWF.js"
   ],
-  "node_modules/@heroicons/vue/24/outline/esm/UserCircleIcon.js": [],
+  "node_modules/@heroicons/vue/24/outline/esm/UserCircleIcon.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "node_modules/@heroicons/vue/24/outline/esm/UserGroupIcon.js": [
     "./assets/UserGroupIcon-3jlhXI-n.js"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/UsersIcon.js": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -846,7 +854,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "node_modules/@heroicons/vue/24/outline/esm/XMarkIcon.js": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-BpsRIpjK.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-x0ef4zFP.js"
   ],
   "node_modules/@intlify/core-base/dist/core-base.mjs": [
     "./assets/vue-vendor-DXj9gCv1.js"
@@ -857,289 +865,855 @@
   "node_modules/@intlify/shared/dist/shared.mjs": [
     "./assets/vue-vendor-DXj9gCv1.js"
   ],
-  "node_modules/@sentry/browser-utils/build/esm/debug-build.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/getNativeImplementation.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/htmlTreeAsString.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/instrument/dom.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/instrument/history.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/instrument/xhr.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/is.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/browserMetrics.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/cls.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/inp.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/instrument.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/lcp.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/resourceTiming.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/utils.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/getCLS.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/getINP.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/getLCP.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/InteractionManager.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/LCPEntryManager.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/LayoutShiftManager.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/bindReporter.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/generateUniqueID.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/getActivationStart.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/getNavigationEntry.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/getVisibilityWatcher.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/globalListeners.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/initMetric.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/initUnique.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/observe.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/onHidden.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/polyfills/interactionCountPolyfill.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/runOnce.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/whenActivated.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/whenIdleOrHidden.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/onFCP.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/onTTFB.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/metrics/webVitalSpans.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/networkUtils.js": [],
-  "node_modules/@sentry/browser-utils/build/esm/types.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/asyncContext/index.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/carrier.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/constants.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/currentScopes.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/debug-build.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/defaultScopes.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/envelope.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/instrument/handlers.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/scope.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/semanticAttributes.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/session.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/dynamicSamplingContext.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/logSpans.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/measurement.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/sampling.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/sentryNonRecordingSpan.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/sentrySpan.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/spans/beforeSendSpan.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/spans/hasSpanStreamingEnabled.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/trace.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/utils.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/baggage.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/browser.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/dsn.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/env.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/envelope.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/is.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/merge.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/misc.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/node.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/object.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/parseSampleRate.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/should-ignore-span.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/stacktrace.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/string.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/supports.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/time.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/url.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/version.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/weakRef.js": [],
-  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/worldwide.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/client.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/debug-build.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/eventbuilder.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/feedbackSync.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/helpers.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/breadcrumbs.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/browserapierrors.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/browsersession.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/culturecontext.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/fetchStreamPerformance.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/globalhandlers.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/httpcontext.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/linkederrors.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/webVitals.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/normalizeStringifyValue.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/sdk.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/stack-parsers.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/backgroundtab.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/browserTracingIntegration.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/linkedTraces.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/request.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/utils.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/transports/fetch.js": [],
-  "node_modules/@sentry/browser/build/npm/esm/prod/utils/detectBrowserExtension.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/api.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/asyncContext/index.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/attributes.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/breadcrumbs.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/carrier.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/client.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/constants.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/currentScopes.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/debug-build.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/defaultScopes.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/envelope.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/eventProcessors.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/exports.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/fetch.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/console.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/fetch.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/globalError.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/globalUnhandledRejection.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/handlers.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integration.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/conversationId.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/dedupe.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/eventFilters.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/functiontostring.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/envelope.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/internal.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metrics/envelope.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metrics/internal.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/scope.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/sdk.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/semanticAttributes.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/session.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/dynamicSamplingContext.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/errors.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/idleSpan.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/logSpans.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/measurement.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sampling.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sentryNonRecordingSpan.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sentrySpan.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/beforeSendSpan.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/captureSpan.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/extractGenAiSpans.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/hasSpanStreamingEnabled.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/spanJsonToStreamedSpan.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/trace.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/utils.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/transports/base.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/aggregate-errors.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/baggage.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/breadcrumb-log-level.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/browser.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/clientreport.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/defaultPiiToCollectionOptions.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/filtering-snippets.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/resolveDataCollectionOptions.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/debug-ids.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/dsn.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/env.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/envelope.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/eventUtils.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/eventbuilder.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/ipAddress.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/is.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/merge.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/misc.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/node.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/normalizationHints.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/normalize.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/object.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/parseSampleRate.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/promisebuffer.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/ratelimit.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/scopeData.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/sdkMetadata.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/severity.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/should-ignore-span.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/stacktrace.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/string.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/supports.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/syncpromise.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/time.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/timer.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/traceData.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/tracing.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/transactionEvent.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/url.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/version.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/weakRef.js": [],
-  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/worldwide.js": [],
-  "node_modules/@sentry/feedback/build/npm/esm/index.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/asyncContext/index.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/carrier.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/currentScopes.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/debug-build.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/defaultScopes.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/feedback.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/integration.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/scope.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/session.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/browser.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/env.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/is.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/merge.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/misc.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/node.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/object.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/string.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/time.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/version.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/weakRef.js": [],
-  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/worldwide.js": [],
-  "node_modules/@sentry/vue/build/esm/browserTracingIntegration.js": [],
-  "node_modules/@sentry/vue/build/esm/constants.js": [],
-  "node_modules/@sentry/vue/build/esm/debug-build.js": [],
-  "node_modules/@sentry/vue/build/esm/errorhandler.js": [],
-  "node_modules/@sentry/vue/build/esm/integration.js": [],
-  "node_modules/@sentry/vue/build/esm/router.js": [],
-  "node_modules/@sentry/vue/build/esm/sdk.js": [],
-  "node_modules/@sentry/vue/build/esm/tracing.js": [],
-  "node_modules/@sentry/vue/build/esm/vendor/components.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/asyncContext/index.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/carrier.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/currentScopes.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/debug-build.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/defaultScopes.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/exports.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/integration.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/scope.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/semanticAttributes.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/session.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/is.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/merge.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/misc.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/object.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/sdkMetadata.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/string.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/time.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/version.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/weakRef.js": [],
-  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/worldwide.js": [],
+  "node_modules/@sentry/browser-utils/build/esm/debug-build.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/getNativeImplementation.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/htmlTreeAsString.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/instrument/dom.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/instrument/history.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/instrument/xhr.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/is.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/browserMetrics.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/cls.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/inp.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/instrument.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/lcp.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/resourceTiming.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/utils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/getCLS.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/getINP.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/getLCP.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/InteractionManager.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/LCPEntryManager.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/LayoutShiftManager.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/bindReporter.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/generateUniqueID.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/getActivationStart.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/getNavigationEntry.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/getVisibilityWatcher.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/globalListeners.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/initMetric.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/initUnique.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/observe.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/onHidden.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/polyfills/interactionCountPolyfill.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/runOnce.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/whenActivated.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/lib/whenIdleOrHidden.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/onFCP.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/web-vitals/onTTFB.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/metrics/webVitalSpans.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/networkUtils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/build/esm/types.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/carrier.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/constants.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/currentScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/debug-build.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/defaultScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/envelope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/instrument/handlers.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/scope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/semanticAttributes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/session.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/dynamicSamplingContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/logSpans.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/measurement.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/sampling.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/sentryNonRecordingSpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/sentrySpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/spans/beforeSendSpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/spans/hasSpanStreamingEnabled.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/trace.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/tracing/utils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/baggage.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/browser.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/dsn.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/env.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/envelope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/is.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/merge.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/misc.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/node.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/object.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/parseSampleRate.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/should-ignore-span.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/stacktrace.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/string.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/supports.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/time.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/url.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/version.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/weakRef.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser-utils/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/client.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/debug-build.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/eventbuilder.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/feedbackSync.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/helpers.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/breadcrumbs.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/browserapierrors.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/browsersession.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/culturecontext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/fetchStreamPerformance.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/globalhandlers.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/httpcontext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/linkederrors.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/integrations/webVitals.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/normalizeStringifyValue.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/sdk.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/stack-parsers.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/backgroundtab.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/browserTracingIntegration.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/linkedTraces.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/request.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/tracing/utils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/transports/fetch.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/build/npm/esm/prod/utils/detectBrowserExtension.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/api.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/attributes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/breadcrumbs.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/carrier.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/client.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/constants.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/currentScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/debug-build.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/defaultScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/envelope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/eventProcessors.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/exports.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/fetch.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/console.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/fetch.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/globalError.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/globalUnhandledRejection.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/instrument/handlers.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integration.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/conversationId.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/dedupe.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/eventFilters.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/integrations/functiontostring.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/envelope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/logs/internal.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metrics/envelope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/metrics/internal.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/scope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/sdk.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/semanticAttributes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/session.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/dynamicSamplingContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/errors.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/idleSpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/logSpans.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/measurement.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sampling.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sentryNonRecordingSpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/sentrySpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/beforeSendSpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/captureSpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/extractGenAiSpans.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/hasSpanStreamingEnabled.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spans/spanJsonToStreamedSpan.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/trace.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/tracing/utils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/transports/base.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/aggregate-errors.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/baggage.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/breadcrumb-log-level.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/browser.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/clientreport.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/defaultPiiToCollectionOptions.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/filtering-snippets.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/data-collection/resolveDataCollectionOptions.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/debug-ids.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/dsn.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/env.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/envelope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/eventUtils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/eventbuilder.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/ipAddress.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/is.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/merge.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/misc.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/node.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/normalizationHints.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/normalize.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/object.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/parseSampleRate.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/promisebuffer.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/ratelimit.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/scopeData.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/sdkMetadata.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/severity.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/should-ignore-span.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/stacktrace.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/string.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/supports.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/syncpromise.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/time.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/timer.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/traceData.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/tracing.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/transactionEvent.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/url.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/version.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/weakRef.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/browser/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/build/npm/esm/index.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/carrier.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/currentScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/debug-build.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/defaultScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/feedback.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/integration.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/scope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/session.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/browser.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/env.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/is.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/isBrowser.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/merge.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/misc.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/node.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/object.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/string.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/time.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/version.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/weakRef.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/feedback/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/browserTracingIntegration.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/constants.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/debug-build.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/errorhandler.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/integration.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/router.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/sdk.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/tracing.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/build/esm/vendor/components.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/asyncContext/index.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/asyncContext/stackStrategy.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/carrier.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/currentScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/debug-build.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/defaultScopes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/exports.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/integration.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/scope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/semanticAttributes.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/session.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/tracing/spanstatus.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/chain-and-copy-promiselike.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/debug-logger.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/hasSpansEnabled.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/is.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/merge.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/misc.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/object.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/prepareEvent.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/propagationContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/randomSafeContext.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/sdkMetadata.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/spanOnScope.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/spanUtils.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/string.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/time.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/version.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/weakRef.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/@sentry/vue/node_modules/@sentry/core/build/esm/utils/worldwide.js": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "node_modules/@unhead/dom/dist/index.mjs": [
     "./assets/vue-vendor-DXj9gCv1.js"
   ],
@@ -1225,7 +1799,7 @@
     "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/fuse.js/dist/fuse.mjs": [
-    "./assets/FAQPage-CHZ3UK91.js"
+    "./assets/FAQPage-BhJ-nwPs.js"
   ],
   "node_modules/hookable/dist/index.mjs": [
     "./assets/vue-vendor-DXj9gCv1.js"
@@ -1234,224 +1808,230 @@
     "./assets/klaro-CZluPq7x.js"
   ],
   "node_modules/linkify-it/index.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/linkify-it/lib/re.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/common/html_blocks.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/common/html_re.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/common/utils.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/helpers/index.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/helpers/parse_link_destination.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/helpers/parse_link_label.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/helpers/parse_link_title.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/index.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/parser_block.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/parser_core.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/parser_inline.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/presets/commonmark.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/presets/default.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/presets/zero.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/renderer.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/ruler.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/blockquote.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/code.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/fence.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/heading.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/hr.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/html_block.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/lheading.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/list.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/paragraph.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/reference.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/state_block.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_block/table.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/block.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/inline.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/linkify.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/normalize.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/replacements.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/smartquotes.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/state_core.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_core/text_join.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/autolink.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/backticks.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/balance_pairs.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/emphasis.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/entity.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/escape.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/fragments_join.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/html_inline.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/image.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/link.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/linkify.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/newline.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/state_inline.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/strikethrough.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/rules_inline/text.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/lib/token.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/decode.js": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/decode_codepoint.js": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/generated/decode-data-html.js": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/markdown-it/node_modules/entities/lib/esm/generated/decode-data-xml.js": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/mdurl/index.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/mdurl/lib/decode.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/mdurl/lib/encode.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/mdurl/lib/format.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/mdurl/lib/parse.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/packrup/dist/index.mjs": [
     "./assets/vue-vendor-DXj9gCv1.js"
   ],
   "node_modules/punycode.js/punycode.es6.js": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/uc.micro/categories/Cc/regex.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/uc.micro/categories/Cf/regex.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/uc.micro/categories/P/regex.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/uc.micro/categories/S/regex.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/uc.micro/categories/Z/regex.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/uc.micro/index.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "node_modules/uc.micro/properties/Any/regex.mjs": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
-  "node_modules/vite-ssg/dist/index.mjs": [],
-  "node_modules/vite-ssg/dist/shared/vite-ssg.C6pK7rvr.mjs": [],
-  "node_modules/vite-ssg/dist/shared/vite-ssg.ETIvV-80.mjs": [],
+  "node_modules/vite-ssg/dist/index.mjs": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/vite-ssg/dist/shared/vite-ssg.C6pK7rvr.mjs": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "node_modules/vite-ssg/dist/shared/vite-ssg.ETIvV-80.mjs": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "node_modules/vite-ssg/node_modules/@unhead/vue/dist/client.mjs": [
     "./assets/vue-vendor-DXj9gCv1.js"
   ],
@@ -1518,8 +2098,12 @@
   "node_modules/vue/dist/vue.runtime.esm-bundler.js": [
     "./assets/vue-vendor-DXj9gCv1.js"
   ],
-  "src/App.vue?vue&type=script&setup=true&lang.ts": [],
-  "src/App.vue?vue&type=style&index=0&lang.css": [],
+  "src/App.vue?vue&type=script&setup=true&lang.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/App.vue?vue&type=style&index=0&lang.css": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/assets/images/Moni_vector.svg": [
     "./assets/Moni_vector-Bllz-kJt.js",
     "./assets/Moni_vector-CgvD_mcn.svg"
@@ -1531,7 +2115,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/about-family-living.avif": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1540,7 +2124,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-living.webp": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1549,7 +2133,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.avif": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1558,7 +2142,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/about-family-table.webp": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1567,7 +2151,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/familie.png": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1576,7 +2160,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/image-partners.webp": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1585,12 +2169,15 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/moni-downloadblok.webp": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
+  "src/assets/images/moni-hoofd.webp": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/assets/images/monimentor-family.avif": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1607,7 +2194,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-family.webp": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1624,7 +2211,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/monimentor-team.webp": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -1633,7 +2220,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/assets/images/screenshots/appstore-download.avif": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1650,7 +2237,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/appstore-download.webp": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1667,7 +2254,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.avif": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1684,7 +2271,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/dashboard-insights.webp": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1701,7 +2288,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.avif": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1718,7 +2305,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-filling.webp": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1735,7 +2322,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.avif": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1752,7 +2339,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/knikkerpot-overflow.webp": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1769,7 +2356,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.avif": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1786,7 +2373,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/assets/images/screenshots/user-selection.webp": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1815,7 +2402,7 @@
     "./assets/aangesloten-bij-Netwerk-Mediawijsheid-BIXC-rAe.png"
   ],
   "src/assets/images/webp/familie.avif": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1824,7 +2411,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/webp/familie.webp": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1833,7 +2420,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_Zelfstandig.svg": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1842,7 +2429,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_connectie.svg": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1851,7 +2438,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/images/website_images_monimentor_toekomst.svg": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -1860,7 +2447,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/assets/videos/monimentor-ouder.mp4": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1877,7 +2464,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/ActiviteitenAanmeldForm.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
@@ -1885,27 +2472,27 @@
     "./assets/AppleAppStoreButton.vue_vue_type_script_setup_true_lang-DMZjgrKx.js"
   ],
   "src/components/ArticleAppBlock.vue": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/components/ArticleAppBlock.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/components/ArticleAppBlock.vue?vue&type=style&index=0&scoped=d703ed4d&lang.css": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/components/BlogShareBar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/components/DeviceVideoFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1922,26 +2509,28 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/DownloadButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-kHcpSNGW.js"
+    "./assets/DownloadButton.vue_vue_type_script_setup_true_lang-COphi99Z.js"
   ],
   "src/components/DownloadModal.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-BpsRIpjK.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-x0ef4zFP.js"
   ],
   "src/components/FAQItem.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-CHZ3UK91.js"
+    "./assets/FAQPage-BhJ-nwPs.js"
   ],
   "src/components/Footer.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/Footer.vue_vue_type_script_setup_true_lang-Cv2jGVsY.js"
+    "./assets/Footer.vue_vue_type_script_setup_true_lang-DUut6RCP.js"
   ],
   "src/components/GooglePlayButton.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-Bn2YQl8X.js"
+    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-BARO_wjY.js"
   ],
   "src/components/GooglePlayIcon.vue": [
-    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-Bn2YQl8X.js"
+    "./assets/GooglePlayButton.vue_vue_type_script_setup_true_lang-BARO_wjY.js"
   ],
-  "src/components/LanguageSwitcher.vue?vue&type=script&setup=true&lang.ts": [],
+  "src/components/LanguageSwitcher.vue?vue&type=script&setup=true&lang.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/components/MoniScene.vue": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1958,7 +2547,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1975,7 +2564,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/MoniScene.vue?vue&type=style&index=0&scoped=debb8b9f&lang.css": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -1991,9 +2580,11 @@
     "./assets/appstore-download-EjIN3eJ6.webp",
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
-  "src/components/NavigationHeader.vue?vue&type=script&setup=true&lang.ts": [],
+  "src/components/NavigationHeader.vue?vue&type=script&setup=true&lang.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/components/PhoneScreenshotFrame.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2010,7 +2601,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2027,7 +2618,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2044,7 +2635,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/PlatformDownloadBanner.vue?vue&type=style&index=0&scoped=ec420967&lang.css": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2060,8 +2651,13 @@
     "./assets/appstore-download-EjIN3eJ6.webp",
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
+  "src/components/RelatedPosts.vue?vue&type=script&setup=true&lang.ts": [
+    "./assets/BlogPostPage-ZLM2JXdT.js",
+    "./assets/BlogPostPage-VKfdJ6wC.css",
+    "./assets/moni-downloadblok-66vxLyUy.webp"
+  ],
   "src/components/RotatingQuotes.vue": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2078,7 +2674,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2095,7 +2691,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/RotatingQuotes.vue?vue&type=style&index=0&scoped=81c0f487&lang.css": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2112,7 +2708,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/components/SectionSidebar.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2128,213 +2724,245 @@
     "./assets/appstore-download-EjIN3eJ6.webp",
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
-  "src/components/SiteLogo.vue?vue&type=script&setup=true&lang.ts": [],
+  "src/components/SiteLogo.vue?vue&type=script&setup=true&lang.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/components/SpeelkamerLink.vue": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/components/SpeelkamerLink.vue?vue&type=script&setup=true&lang.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/components/SpeelkamerLink.vue?vue&type=style&index=0&scoped=1705c836&lang.css": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/components/WaveSection.vue?vue&type=script&setup=true&lang.ts": [
     "./assets/WaveSection.vue_vue_type_script_setup_true_lang-Bm9oY5G9.js"
   ],
-  "src/config/ab-test.ts": [],
-  "src/config/founders.ts": [],
-  "src/config/pricing.ts": [],
+  "src/config/ab-test.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/config/founders.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/config/pricing.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/data/blog/authors.ts": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/index.ts": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/alternatief-voor-family-link.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/alternatief-voor-family-link.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/bereikbaar-zonder-smartphone.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/bereikbaar-zonder-smartphone.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/de-digitale-speeltuin-begeleiding-boven-verbod.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/de-digitale-speeltuin-begeleiding-boven-verbod.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/de-eu-kids-act-waarom-deze-wet-jou-als-ouder-ontlast.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/de-eu-kids-act-waarom-deze-wet-jou-als-ouder-ontlast.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/de-whatsapp-klasgroep-op-de-basisschool.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/de-whatsapp-klasgroep-op-de-basisschool.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-makkelijker-doe-mee-aan-deze-mediawijsheidweek.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-makkelijker-doe-mee-aan-deze-mediawijsheidweek.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-voor-de-eerste-telefoon.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/digitale-opvoeding-voor-de-eerste-telefoon.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/family-link-werkt-niet.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/family-link-werkt-niet.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/fortnite-leeftijd-8-10-jaar.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/fortnite-leeftijd-8-10-jaar.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/hoe-moni-gebaren-leert-en-jij-je-kind-digitaal-begeleidt.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/hoe-moni-gebaren-leert-en-jij-je-kind-digitaal-begeleidt.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/iedereen-heeft-het-verbonden-zonder-eigen-telefoon.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/iedereen-heeft-het-verbonden-zonder-eigen-telefoon.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/ipad-uit-zonder-strijd-kind-leert-zelf-stoppen.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kind-boos-als-tablet-weg-moet-schermtijdstress.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kind-boos-als-tablet-weg-moet-schermtijdstress.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kind-en-chatgpt-ai-basisschool.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kind-en-chatgpt-ai-basisschool.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kind-verveelt-zich-ideeen-zonder-scherm.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kind-verveelt-zich-ideeen-zonder-scherm.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kleurwedstrijd-kleurplaat.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/kleurwedstrijd-kleurplaat.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/minecraft-leeftijd-kind.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/minecraft-leeftijd-kind.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/monitor-mediaopvoeding-2026-stoppen-met-schermen.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/monitor-mediaopvoeding-2026-stoppen-met-schermen.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/nintendo-switch-ouderlijk-toezicht.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/nintendo-switch-ouderlijk-toezicht.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/roblox-herken-de-valkuilen-en-stel-veilige-digitale-grenzen.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/roblox-herken-de-valkuilen-en-stel-veilige-digitale-grenzen.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-afspraken-voorbeeld.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-afspraken-voorbeeld.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-instellen-ipad-iphone-kinderen.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-instellen-ipad-iphone-kinderen.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-instellen-samsung-kind.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-instellen-samsung-kind.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-per-leeftijd-richtlijn.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-per-leeftijd-richtlijn.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-voor-het-slapen-kind.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/schermtijd-voor-het-slapen-kind.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/van-schermpaniek-naar-digitale-rust-zo-bouw-je-weerbaarheid.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/van-schermpaniek-naar-digitale-rust-zo-bouw-je-weerbaarheid.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/wanneer-een-eigen-telefoon-kabinetsrichtlijn-uitgelegd.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/wanneer-een-eigen-telefoon-kabinetsrichtlijn-uitgelegd.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/whatsapp-kinderaccount-leeftijd.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/whatsapp-kinderaccount-leeftijd.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/youtube-shorts-uitzetten-kind.en.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
   "src/data/blog/posts/youtube-shorts-uitzetten-kind.nl.md?raw": [
-    "./assets/authors-CTFe-5j8.js"
+    "./assets/authors-B3J9IqaO.js"
   ],
-  "src/data/blog/slugs.ts": [],
+  "src/data/blog/related.ts": [
+    "./assets/authors-B3J9IqaO.js"
+  ],
+  "src/data/blog/slugs.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/data/downloads.ts": [
-    "./assets/DownloadsPage--ByLqWT2.js"
+    "./assets/DownloadsPage-DvT4tIMB.js"
   ],
   "src/data/press-files.json": [
-    "./assets/PersPage-DWmOTIem.js"
+    "./assets/PersPage-B0zaBFfp.js"
   ],
   "src/data/press.json": [
-    "./assets/PersPage-DWmOTIem.js"
+    "./assets/PersPage-B0zaBFfp.js"
   ],
-  "src/i18n/index.ts": [],
+  "src/i18n/index.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/klaro-config.ts": [
-    "./assets/klaro-config-CHe964JJ.js"
+    "./assets/klaro-config-B9l20Nkh.js"
   ],
-  "src/klaro-overrides.css": [],
-  "src/locales/en.json": [],
-  "src/locales/nl.json": [],
-  "src/main.ts": [],
+  "src/klaro-overrides.css": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/locales/en.json": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/locales/nl.json": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/main.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/pages/AboutPage.vue": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2343,7 +2971,7 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/AboutPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/AboutPage-Bovs6Sao.js",
+    "./assets/AboutPage-Bv5186Ig.js",
     "./assets/monimentor-team-CYQ6NE3q.webp",
     "./assets/about-family-table-CqrddHA5.webp",
     "./assets/about-family-table-DxsHeyZ0.avif",
@@ -2352,52 +2980,52 @@
     "./assets/image-partners-D2LUc1La.webp"
   ],
   "src/pages/BlogPage.vue": [
-    "./assets/BlogPage-qEAPk3TB.js"
+    "./assets/BlogPage-BdSs-oWj.js"
   ],
   "src/pages/BlogPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPage-qEAPk3TB.js"
+    "./assets/BlogPage-BdSs-oWj.js"
   ],
   "src/pages/BlogPostPage.vue": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/pages/BlogPostPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/pages/BlogPostPage.vue?vue&type=style&index=0&lang.css": [
-    "./assets/BlogPostPage-Niw598Tk.js",
+    "./assets/BlogPostPage-ZLM2JXdT.js",
     "./assets/BlogPostPage-VKfdJ6wC.css",
     "./assets/moni-downloadblok-66vxLyUy.webp"
   ],
   "src/pages/CloudSurfersPage.vue": [
-    "./assets/CloudSurfersPage-CAVLNTod.js"
+    "./assets/CloudSurfersPage-C2RwOdIO.js"
   ],
   "src/pages/CloudSurfersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/CloudSurfersPage-CAVLNTod.js"
+    "./assets/CloudSurfersPage-C2RwOdIO.js"
   ],
   "src/pages/ContactPage.vue": [
-    "./assets/ContactPage-BHKSeCze.js"
+    "./assets/ContactPage-BEDf_lid.js"
   ],
   "src/pages/ContactPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/ContactPage-BHKSeCze.js"
+    "./assets/ContactPage-BEDf_lid.js"
   ],
   "src/pages/DownloadsPage.vue": [
-    "./assets/DownloadsPage--ByLqWT2.js"
+    "./assets/DownloadsPage-DvT4tIMB.js"
   ],
   "src/pages/DownloadsPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/DownloadsPage--ByLqWT2.js"
+    "./assets/DownloadsPage-DvT4tIMB.js"
   ],
   "src/pages/FAQPage.vue": [
-    "./assets/FAQPage-CHZ3UK91.js"
+    "./assets/FAQPage-BhJ-nwPs.js"
   ],
   "src/pages/FAQPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/FAQPage-CHZ3UK91.js"
+    "./assets/FAQPage-BhJ-nwPs.js"
   ],
   "src/pages/HomePage.vue": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2414,7 +3042,7 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/HomePage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2431,61 +3059,61 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/pages/InstagramPage.vue": [
-    "./assets/InstagramPage-mZ-bvqnf.js"
+    "./assets/InstagramPage-B-bxA5IU.js"
   ],
   "src/pages/InstagramPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/InstagramPage-mZ-bvqnf.js"
+    "./assets/InstagramPage-B-bxA5IU.js"
   ],
   "src/pages/JGZPage.vue": [
-    "./assets/JGZPage-DLOXlf4r.js"
+    "./assets/JGZPage-DlxPEtd-.js"
   ],
   "src/pages/JGZPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/JGZPage-DLOXlf4r.js"
+    "./assets/JGZPage-DlxPEtd-.js"
   ],
   "src/pages/KleurplaatPage.vue": [
-    "./assets/KleurplaatPage-CPHDoCpg.js"
+    "./assets/KleurplaatPage-BOLgN0Xx.js"
   ],
   "src/pages/KleurplaatPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/KleurplaatPage-CPHDoCpg.js"
+    "./assets/KleurplaatPage-BOLgN0Xx.js"
   ],
   "src/pages/MediacoachPage.vue": [
-    "./assets/MediacoachPage-c1z22WxG.js"
+    "./assets/MediacoachPage-BI9lcttk.js"
   ],
   "src/pages/MediacoachPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/MediacoachPage-c1z22WxG.js"
+    "./assets/MediacoachPage-BI9lcttk.js"
   ],
   "src/pages/NotFoundPage.vue": [
-    "./assets/NotFoundPage-CFB3YyLf.js"
+    "./assets/NotFoundPage-OhJBkAnQ.js"
   ],
   "src/pages/NotFoundPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/NotFoundPage-CFB3YyLf.js"
+    "./assets/NotFoundPage-OhJBkAnQ.js"
   ],
   "src/pages/PartnersPage.vue": [
-    "./assets/PartnersPage-DYQSZ7B_.js"
+    "./assets/PartnersPage-DZMcRYA3.js"
   ],
   "src/pages/PartnersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PartnersPage-DYQSZ7B_.js"
+    "./assets/PartnersPage-DZMcRYA3.js"
   ],
   "src/pages/PersPage.vue": [
-    "./assets/PersPage-DWmOTIem.js"
+    "./assets/PersPage-B0zaBFfp.js"
   ],
   "src/pages/PersPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PersPage-DWmOTIem.js"
+    "./assets/PersPage-B0zaBFfp.js"
   ],
   "src/pages/PricingPage.vue": [
-    "./assets/PricingPage-DmIBk43K.js"
+    "./assets/PricingPage-C0IAf1fg.js"
   ],
   "src/pages/PricingPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/PricingPage-DmIBk43K.js"
+    "./assets/PricingPage-C0IAf1fg.js"
   ],
   "src/pages/SchoolPage.vue": [
-    "./assets/SchoolPage-DYWsJohX.js"
+    "./assets/SchoolPage-DIZHHfl_.js"
   ],
   "src/pages/SchoolPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/SchoolPage-DYWsJohX.js"
+    "./assets/SchoolPage-DIZHHfl_.js"
   ],
   "src/pages/StickerPage.vue": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2494,7 +3122,7 @@
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
   "src/pages/StickerPage.vue?vue&type=script&setup=true&lang.ts": [
-    "./assets/StickerPage-if8YNhw_.js",
+    "./assets/StickerPage-BMtGGQxV.js",
     "./assets/familie-Ccgo9OsD.avif",
     "./assets/familie-DRxrfPuA.webp",
     "./assets/familie-DXWUOqNw.png",
@@ -2502,13 +3130,23 @@
     "./assets/website_images_monimentor_connectie-Cu6lYAmn.svg",
     "./assets/website_images_monimentor_toekomst-q4ASVg7K.svg"
   ],
-  "src/router/index.ts": [],
-  "src/router/route-definitions.ts": [],
-  "src/style.css": [],
-  "src/utils/ab-test.ts": [],
-  "src/utils/analytics.ts": [],
+  "src/router/index.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/router/route-definitions.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/style.css": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/utils/ab-test.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/utils/analytics.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/utils/device.ts": [
-    "./assets/HomePage-DtQrD1l1.js",
+    "./assets/HomePage-B-8SwfOm.js",
     "./assets/HomePage-C4qzlcbk.css",
     "./assets/monimentor-ouder-C7-jEHWb.mp4",
     "./assets/monimentor-family-C1UBztdo.webp",
@@ -2525,16 +3163,20 @@
     "./assets/appstore-download-CLzx7qMg.avif"
   ],
   "src/utils/download.ts": [
-    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-BpsRIpjK.js"
+    "./assets/DownloadModal.vue_vue_type_script_setup_true_lang-x0ef4zFP.js"
   ],
   "src/utils/faq-synonyms.ts": [
-    "./assets/FAQPage-CHZ3UK91.js"
+    "./assets/FAQPage-BhJ-nwPs.js"
   ],
   "src/utils/lead-submission.ts": [
-    "./assets/lead-submission-CS1GPMmo.js"
+    "./assets/lead-submission-Bolyrk7H.js"
   ],
-  "src/utils/localized-path.ts": [],
-  "src/utils/seo.ts": [],
+  "src/utils/localized-path.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
+  "src/utils/seo.ts": [
+    "./assets/moni-hoofd-CcdZjR91.webp"
+  ],
   "src/utils/wave-data.ts": [
     "./assets/WaveSection.vue_vue_type_script_setup_true_lang-Bm9oY5G9.js"
   ]

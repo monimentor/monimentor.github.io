@@ -130,6 +130,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding:14px ma
 nav .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-inline-start:auto}
 nav .links a{color:var(--soft);text-decoration:none;font-weight:700}
 .pot-mini{display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:4px 14px 4px 6px;font-weight:800;font-size:15px}
+.naarsite{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-inline-start:auto;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:800;font-size:16px;text-decoration:none;white-space:nowrap}.naarsite:hover{border-color:var(--coral)}.naarsite span{margin-inline-end:-4px}@media(max-width:600px){nav{gap:10px;flex-wrap:nowrap}.logo{font-size:20px;gap:8px;line-height:1.05}.logo svg{width:30px;height:30px;flex:none}.naarsite{padding:0 14px;font-size:15px;gap:6px}.naarsite span{display:none}}
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .hero p{font-size:19px;color:var(--soft);max-width:34em;margin:18px 0 24px}.hero h1{margin:0 0 22px}.hero .cta2{margin-inline-start:0}
 .bubble{display:inline-block;background:var(--card);border:2px solid var(--line);border-radius:22px 22px 22px 6px;padding:8px 16px;font-weight:800;margin-bottom:16px}
@@ -161,6 +162,8 @@ nav .links a{color:var(--soft);text-decoration:none;font-weight:700}
 .parents .cols div{background:color-mix(in srgb,var(--bg) 9%,transparent);border-radius:22px;padding:20px}
 .parents p{margin:8px 0 0;opacity:.85}
 .quote{font-family:Fredoka,sans-serif;font-size:24px;margin-top:10px}
+.perspel p{color:var(--soft);margin:12px 0 18px;max-width:60ch}.perspel ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.perspel a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:15px;text-decoration:none;color:inherit}.perspel a:hover{border-color:var(--coral)}
 .privnote{flex-basis:100%;margin:0 0 6px;max-width:70ch;line-height:1.5}.privnote a{color:inherit;font-weight:700}
 footer{padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--soft);font-size:14px}
 /* speelvenster */
@@ -321,6 +324,7 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
 
 <nav>
  <a class="logo" href="#top"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><use href="#marble" style="color:var(--coral)"/></svg>Moni's speelkamer</a>
+ <a class="naarsite sitelink" href="/" aria-label="Terug naar Monimentor"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6m5-6-6 6 6 6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Terug naar </span>Monimentor</a>
 </nav>
 
 <header class="band" id="top">
@@ -397,6 +401,33 @@ canvas.play{width:100%;height:auto;display:block;border-radius:20px;background:v
  </div>
 </section>
 
+<section class="band perspel" aria-labelledby="perspelT" style="padding-top:0">
+ <div class="wrap">
+  <h2 id="perspelT">Voor ouders en leerkrachten</h2>
+  <p>Wat leert je kind van een spel, en hoe gebruik je het thuis of in de klas? Lees de uitleg per spel.</p>
+  <ul>
+   <!-- spelpaginas:begin (deze lijst maakt scripts/spelpaginas/bouw.mjs) -->
+   <li><a href="topografie-oefenen/">Moni's Ballonvaart</a></li>
+   <li><a href="geheimschrift/">De geheime kluis</a></li>
+   <li><a href="baas-van-de-app/">Baas van de app</a></li>
+   <li><a href="raad-het-land/">Raad het land</a></li>
+   <li><a href="leren-typen/">Typen met Moni</a></li>
+   <li><a href="speurneus/">Speurneus</a></li>
+   <li><a href="ontdeklab/">Moni's Ontdeklab</a></li>
+   <li><a href="voel-de-tijd/">Voel de tijd</a></li>
+   <li><a href="arrensleerit/">Moni's Arrensleerit</a></li>
+   <li><a href="gevoelens-memory/">Gevoelens-memory</a></li>
+   <li><a href="knikkerregen/">Knikkerregen</a></li>
+   <li><a href="orb-tikken/">Orb-tikken</a></li>
+   <li><a href="rekenraket/">Rekenraket</a></li>
+   <li><a href="dansles/">Moni's dansles</a></li>
+   <li><a href="schaken/">Schaken met Moni</a></li>
+   <li><a href="vier-op-een-rij/">Vier op een rij</a></li>
+   <li><a href="knikkerslinger/">Knikkerslinger</a></li>
+   <!-- spelpaginas:einde -->
+  </ul>
+ </div>
+</section>
 
 <footer><p class="privnote"><b>Privacy en cookies.</b> In de speelkamer staan geen advertenties. Geef je toestemming, dan tellen we met Google Analytics bezoeken, welke spellen gespeeld of geprint worden en hoe lang, zonder iets te personaliseren. Je keuze kun je altijd aanpassen via de <a href="#" onclick="window.klaro&&klaro.show(undefined,true);return false">cookie-instellingen</a>. Meer weten? Lees onze <a href="https://my.monimentor.com/privacy?lang=nl" target="_blank" rel="noopener">privacyvoorwaarden</a>.</p><a href="/" class="sitelink" style="color:inherit">← monimentor.com</a><a href="bronnen.html" style="color:inherit">Bronnen en makers</a><span>Moni © Monimentor</span></footer>
 
@@ -1076,6 +1107,11 @@ hero.appendChild(cv);
 }catch(e){fail(e)}
 </script>
 <script type="module" src="vol.js"></script>
+<script type="module">
+/* Vanaf een spelpagina (/speelkamer/<spel>/): #spel=topo opent dat spel meteen. Daarna gaat het stukje uit het adres, zodat verversen gewoon de speelkamer opent. */
+const id=location.hash.match(/^#spel=([a-z]+)$/)?.[1];
+if(id&&window.KL?.games.some(g=>g.id==id)){history.replaceState(null,'',location.pathname+location.search);window.KL.openGame(id)}
+</script>
 <script type="module" src="print/tafel.js"></script>
 </body>
 </html>
